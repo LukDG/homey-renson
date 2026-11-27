@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Dziennik",
+    "intro": "Co aplikacja robiła od uruchomienia, najnowsze na dole. Tylko w pamięci, więc puste po ponownym uruchomieniu.",
+    "enabled": "Prowadź dziennik",
+    "refresh": "Odśwież",
+    "copy": "Kopiuj",
+    "copied": "Skopiowano",
+    "clear": "Wyczyść",
+    "confirm_clear": "Wyczyścić dziennik?",
+    "empty": "Dziennik jest pusty.",
+    "size": "Użyto __size__ z __max__; najstarsze wiersze są usuwane automatycznie.",
+    "links_title": "Powiązania",
+    "links_intro": "Opcjonalnie: powiąż Sense z Waves w tym samym pomieszczeniu. Dopóki alarm CO₂ Sense jest włączony, aplikacja utrzymuje boost tego Waves i wyłącza go, gdy CO₂ spadnie poniżej progu.",
+    "links_none": "— niepowiązany —",
+    "links_hint": "Poziom i czas trwania boost pochodzą z ustawień Waves.",
+    "links_saved": "Zapisano",
+    "links_no_sense": "Nie dodano jeszcze Sense."
+  },
+  "widget": {
+    "no_waves": "Nie dodano jeszcze Waves",
+    "no_sense": "Nie dodano jeszcze Sense",
+    "not_found": "Nie znaleziono urządzenia",
+    "temperature": "Temp.",
+    "humidity": "Wilgotn.",
+    "rpm": "Obroty",
+    "profile": "Profil wentylacji",
+    "intense": "Intensywny",
+    "boost_start": "Uruchom boost",
+    "boost_active": "Boost aktywny",
+    "boost_stop": "zatrzymaj",
+    "comfort": "Indeks komfortu",
+    "noise": "Hałas",
+    "light": "Światło",
+    "level_low": "Niski",
+    "level_medium": "Średni",
+    "level_high": "Wysoki",
+    "level_critical": "Krytyczny"
+  },
+  "pair": {
+    "title": "Dodaj Renson",
+    "intro": "Wpisz lokalny adres IP urządzenia Renson. Znajdziesz go w routerze.",
+    "ip": "Adres IP",
+    "https": "Użyj HTTPS (port 443)",
+    "search": "Szukaj",
+    "empty_ip": "Wpisz adres IP urządzenia.",
+    "connecting": "Łączenie z __ip__ ...",
+    "found": "Znaleziono: __name__ (nr seryjny __serial__)",
+    "failed": "Niepowodzenie: __error__"
+  },
+  "error": {
+    "wrong_type": "Urządzenie pod __ip__ nie jest __expected__ (__type__)",
+    "unknown": "nieznany",
+    "hhmm": "__label__: użyj GG:MM, na przykład 23:00",
+    "silent_from": "Cicho od",
+    "silent_until": "Cicho do",
+    "nominal_unknown": "Nieznany przepływ nominalny, spróbuj ponownie później"
+  }
+}

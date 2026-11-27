@@ -1,0 +1,54 @@
+{
+  "title": {
+    "en": "Restart device",
+    "nl": "Toestel herstarten",
+    "de": "Gerät neu starten",
+    "fr": "Redémarrer l’appareil",
+    "it": "Riavvia dispositivo",
+    "sv": "Starta om enheten",
+    "no": "Start enheten på nytt",
+    "es": "Reiniciar dispositivo",
+    "da": "Genstart enheden",
+    "ru": "Перезапустить устройство",
+    "pl": "Uruchom ponownie urządzenie",
+    "ko": "기기 재시작",
+    "ar": "إعادة تشغيل الجهاز"
+  },
+  "titleFormatted": {
+    "en": "Restart device",
+    "nl": "Toestel herstarten",
+    "de": "Gerät neu starten",
+    "fr": "Redémarrer l’appareil",
+    "it": "Riavvia dispositivo",
+    "sv": "Starta om enheten",
+    "no": "Start enheten på nytt",
+    "es": "Reiniciar dispositivo",
+    "da": "Genstart enheden",
+    "ru": "Перезапустить устройство",
+    "pl": "Uruchom ponownie urządzenie",
+    "ko": "기기 재시작",
+    "ar": "إعادة تشغيل الجهاز"
+  },
+  "hint": {
+    "en": "Restarts the Renson device. Settings are kept.",
+    "nl": "Herstart het Renson-toestel. De instellingen blijven behouden.",
+    "de": "Startet das Renson-Gerät neu. Die Einstellungen bleiben erhalten.",
+    "fr": "Redémarre l’appareil Renson. Les réglages sont conservés.",
+    "it": "Riavvia il dispositivo Renson. Le impostazioni vengono mantenute.",
+    "sv": "Startar om Renson-enheten. Inställningarna behålls.",
+    "no": "Starter Renson-enheten på nytt. Innstillingene beholdes.",
+    "es": "Reinicia el dispositivo Renson. Se conservan los ajustes.",
+    "da": "Genstarter Renson-enheden. Indstillingerne bevares.",
+    "ru": "Перезапускает устройство Renson. Настройки сохраняются.",
+    "pl": "Uruchamia ponownie urządzenie Renson. Ustawienia zostają zachowane.",
+    "ko": "Renson 기기를 재시작합니다. 설정은 유지됩니다.",
+    "ar": "يعيد تشغيل جهاز Renson. يتم الاحتفاظ بالإعدادات."
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=waves"
+    }
+  ]
+}

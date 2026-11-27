@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Logg",
+    "intro": "Vad appen har gjort sedan start, senaste längst ner. Bara i minnet, så tom efter en omstart.",
+    "enabled": "För logg",
+    "refresh": "Uppdatera",
+    "copy": "Kopiera",
+    "copied": "Kopierat",
+    "clear": "Rensa",
+    "confirm_clear": "Rensa loggen?",
+    "empty": "Loggen är tom.",
+    "size": "__size__ av __max__ används; de äldsta raderna tas bort automatiskt.",
+    "links_title": "Kopplingar",
+    "links_intro": "Valfritt: koppla en Sense till en Waves i samma rum. Så länge Sensens CO₂-larm är på håller appen den Waves på boost och stoppar boosten när CO₂ är under gränsen igen.",
+    "links_none": "— inte kopplad —",
+    "links_hint": "Boostnivå och varaktighet hämtas från Waves egna inställningar.",
+    "links_saved": "Sparat",
+    "links_no_sense": "Ingen Sense tillagd ännu."
+  },
+  "widget": {
+    "no_waves": "Ingen Waves tillagd ännu",
+    "no_sense": "Ingen Sense tillagd ännu",
+    "not_found": "Enheten hittades inte",
+    "temperature": "Temp",
+    "humidity": "Fukt",
+    "rpm": "Varvtal",
+    "profile": "Ventilationsprofil",
+    "intense": "Intensiv",
+    "boost_start": "Starta boost",
+    "boost_active": "Boost aktiv",
+    "boost_stop": "stoppa",
+    "comfort": "Komfortindex",
+    "noise": "Ljud",
+    "light": "Ljus",
+    "level_low": "Låg",
+    "level_medium": "Medium",
+    "level_high": "Hög",
+    "level_critical": "Kritisk"
+  },
+  "pair": {
+    "title": "Lägg till Renson",
+    "intro": "Ange den lokala IP-adressen för din Renson-enhet. Du hittar den i din router.",
+    "ip": "IP-adress",
+    "https": "Använd HTTPS (port 443)",
+    "search": "Sök",
+    "empty_ip": "Ange enhetens IP-adress.",
+    "connecting": "Ansluter till __ip__ ...",
+    "found": "Hittade: __name__ (serienummer __serial__)",
+    "failed": "Misslyckades: __error__"
+  },
+  "error": {
+    "wrong_type": "Enheten på __ip__ är ingen __expected__ (__type__)",
+    "unknown": "okänd",
+    "hhmm": "__label__: använd HH:MM, till exempel 23:00",
+    "silent_from": "Tyst från",
+    "silent_until": "Tyst till",
+    "nominal_unknown": "Nominellt luftflöde okänt, försök igen senare"
+  }
+}

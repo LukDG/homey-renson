@@ -1,0 +1,38 @@
+{
+"2026.1126.0": {
+"en": "First version: local Waves ventilation control (boost, flow, rpm, temperature, humidity, VOC) and Sense air-quality monitoring (CO2, temperature, humidity, VOC, light, noise, comfort index). In-memory log on the settings page. Automatic IP rediscovery after a DHCP change.",
+"nl": "Eerste versie: lokale Waves-ventilatiebediening (boost, debiet, toerental, temperatuur, vocht, VOC) en Sense-luchtkwaliteit (CO2, temperatuur, vocht, VOC, licht, geluid, comfortindex). Logboek in het geheugen op de instellingenpagina. Automatische IP-herontdekking bij DHCP-wissel."
+},
+"2026.1126.1": {
+"en": "New drawn store images, CO2 and light shown without decimals, ventilation profile picker and Flow cards, boost via on/off (Google Home), 10 s polling.",
+"nl": "Nieuwe getekende store-afbeeldingen, CO2 en licht zonder decimalen, keuze ventilatieprofiel en Flow-kaarten, boost via aan/uit (Google Home), polling om de 10 s."
+},
+"2026.1126.2": {
+"en": "CO2 level (EN 16798) and CO2 alarm on the Sense with adjustable limits. Optional link from a Sense to a Waves: boost while the CO2 alarm is on.",
+"nl": "CO2-niveau (EN 16798) en CO2-alarm op de Sense met instelbare grenzen. Optionele koppeling van een Sense aan een Waves: boost zolang het CO2-alarm aan staat."
+},
+"2026.1126.3": {
+"en": "Dashboard widgets: Waves control (profile, boost, flow) and Sense air quality (CO2 gauge, comfort index).",
+"nl": "Dashboardwidgets: Waves-bediening (profiel, boost, debiet) en Sense-luchtkwaliteit (CO2-meter, comfortindex)."
+},
+"2026.1126.4": {
+"en": "Waves ventilation settings in the device settings: extra silent (times, reduction), minimum ventilation level and breeze.",
+"nl": "Ventilatie-instellingen van de Waves in de toestelinstellingen: extra stil (tijden, reductie), minimaal ventilatieniveau en breeze."
+},
+"2026.1126.5": {
+"en": "Installation details (product, serial, warranty, firmware, circuit board, room type, address, uptime) in the device settings.",
+"nl": "Installatiegegevens (product, serienummer, garantie, firmware, printplaat, ruimtetype, adres, uptime) in de toestelinstellingen."
+},
+"2026.1126.6": {
+"en": "Restart a Waves or Sense from Homey (maintenance action and Flow card). Settings are kept.",
+"nl": "Een Waves of Sense herstarten vanuit Homey (onderhoudsactie en Flow-kaart). De instellingen blijven behouden."
+},
+"2026.1126.7": {
+"en": "All 13 Homey languages. Fewer connection errors: one request at a time per device, no keep-alive, one retry on a dropped connection.",
+"nl": "Alle 13 Homey-talen. Minder verbindingsfouten: één verzoek tegelijk per toestel, geen keep-alive, één nieuwe poging bij een verbroken verbinding."
+},
+"2026.1127.0": {
+"en": "Waves boost level adjustable up to 200% (device setting and Flow card).",
+"nl": "Boostniveau van de Waves instelbaar tot 200% (toestelinstelling en Flow-kaart)."
+}
+}

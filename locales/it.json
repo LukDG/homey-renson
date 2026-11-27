@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Registro",
+    "intro": "Cosa ha fatto l’app dall’avvio, i più recenti in basso. Solo in memoria, quindi vuoto dopo un riavvio.",
+    "enabled": "Tieni un registro",
+    "refresh": "Aggiorna",
+    "copy": "Copia",
+    "copied": "Copiato",
+    "clear": "Cancella",
+    "confirm_clear": "Cancellare il registro?",
+    "empty": "Il registro è vuoto.",
+    "size": "__size__ di __max__ usati; le righe più vecchie vengono rimosse automaticamente.",
+    "links_title": "Collegamenti",
+    "links_intro": "Facoltativo: collega un Sense a un Waves nella stessa stanza. Finché l’allarme CO₂ del Sense è attivo, l’app mantiene quel Waves in boost e lo ferma quando la CO₂ torna sotto il limite.",
+    "links_none": "— non collegato —",
+    "links_hint": "Livello e durata del boost provengono dalle impostazioni del Waves.",
+    "links_saved": "Salvato",
+    "links_no_sense": "Nessun Sense aggiunto."
+  },
+  "widget": {
+    "no_waves": "Nessun Waves aggiunto",
+    "no_sense": "Nessun Sense aggiunto",
+    "not_found": "Dispositivo non trovato",
+    "temperature": "Temp.",
+    "humidity": "Umidità",
+    "rpm": "Velocità",
+    "profile": "Profilo di ventilazione",
+    "intense": "Intenso",
+    "boost_start": "Avvia boost",
+    "boost_active": "Boost attivo",
+    "boost_stop": "ferma",
+    "comfort": "Indice di comfort",
+    "noise": "Rumore",
+    "light": "Luce",
+    "level_low": "Basso",
+    "level_medium": "Medio",
+    "level_high": "Alto",
+    "level_critical": "Critico"
+  },
+  "pair": {
+    "title": "Aggiungi Renson",
+    "intro": "Inserisci l’indirizzo IP locale del tuo dispositivo Renson. Lo trovi nel tuo router.",
+    "ip": "Indirizzo IP",
+    "https": "Usa HTTPS (porta 443)",
+    "search": "Cerca",
+    "empty_ip": "Inserisci l’indirizzo IP del dispositivo.",
+    "connecting": "Connessione a __ip__ ...",
+    "found": "Trovato: __name__ (n. di serie __serial__)",
+    "failed": "Non riuscito: __error__"
+  },
+  "error": {
+    "wrong_type": "Il dispositivo a __ip__ non è un __expected__ (__type__)",
+    "unknown": "sconosciuto",
+    "hhmm": "__label__: usa HH:MM, ad esempio 23:00",
+    "silent_from": "Silenzioso dalle",
+    "silent_until": "Silenzioso fino alle",
+    "nominal_unknown": "Portata nominale sconosciuta, riprova più tardi"
+  }
+}

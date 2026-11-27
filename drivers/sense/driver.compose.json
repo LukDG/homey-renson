@@ -1,0 +1,533 @@
+{
+  "name": {
+    "en": "Renson Sense",
+    "nl": "Renson Sense",
+    "de": "Renson Sense",
+    "fr": "Renson Sense",
+    "it": "Renson Sense",
+    "sv": "Renson Sense",
+    "no": "Renson Sense",
+    "es": "Renson Sense",
+    "da": "Renson Sense",
+    "ru": "Renson Sense",
+    "pl": "Renson Sense",
+    "ko": "Renson Sense",
+    "ar": "Renson Sense"
+  },
+  "class": "sensor",
+  "capabilities": [
+    "measure_co2",
+    "alarm_co2",
+    "level_co2",
+    "measure_temperature",
+    "measure_humidity",
+    "measure_voc_raw",
+    "measure_luminance",
+    "measure_noise",
+    "measure_comfort",
+    "button.restart"
+  ],
+  "images": {
+    "small": "/drivers/sense/assets/images/small.png",
+    "large": "/drivers/sense/assets/images/large.png",
+    "xlarge": "/drivers/sense/assets/images/xlarge.png"
+  },
+  "settings": [
+    {
+      "id": "ip",
+      "type": "text",
+      "value": "",
+      "label": {
+        "en": "IP address",
+        "nl": "IP-adres",
+        "de": "IP-Adresse",
+        "fr": "Adresse IP",
+        "it": "Indirizzo IP",
+        "sv": "IP-adress",
+        "no": "IP-adresse",
+        "es": "Dirección IP",
+        "da": "IP-adresse",
+        "ru": "IP-адрес",
+        "pl": "Adres IP",
+        "ko": "IP 주소",
+        "ar": "عنوان IP"
+      }
+    },
+    {
+      "id": "useHttps",
+      "type": "checkbox",
+      "value": false,
+      "label": {
+        "en": "Use HTTPS",
+        "nl": "HTTPS gebruiken",
+        "de": "HTTPS verwenden",
+        "fr": "Utiliser HTTPS",
+        "it": "Usa HTTPS",
+        "sv": "Använd HTTPS",
+        "no": "Bruk HTTPS",
+        "es": "Usar HTTPS",
+        "da": "Brug HTTPS",
+        "ru": "Использовать HTTPS",
+        "pl": "Użyj HTTPS",
+        "ko": "HTTPS 사용",
+        "ar": "استخدام HTTPS"
+      }
+    },
+    {
+      "id": "poll_interval",
+      "type": "number",
+      "value": 10,
+      "min": 5,
+      "max": 3600,
+      "units": "s",
+      "label": {
+        "en": "Poll interval",
+        "nl": "Polling-interval",
+        "de": "Abfrageintervall",
+        "fr": "Intervalle d’interrogation",
+        "it": "Intervallo di polling",
+        "sv": "Avläsningsintervall",
+        "no": "Avlesningsintervall",
+        "es": "Intervalo de sondeo",
+        "da": "Aflæsningsinterval",
+        "ru": "Интервал опроса",
+        "pl": "Interwał odpytywania",
+        "ko": "폴링 간격",
+        "ar": "فاصل الاستعلام"
+      }
+    },
+    {
+      "type": "group",
+      "id": "co2_thresholds",
+      "label": {
+        "en": "CO₂ levels (EN 16798)",
+        "nl": "CO₂-niveaus (EN 16798)",
+        "de": "CO₂-Stufen (EN 16798)",
+        "fr": "Niveaux de CO₂ (EN 16798)",
+        "it": "Livelli di CO₂ (EN 16798)",
+        "sv": "CO₂-nivåer (EN 16798)",
+        "no": "CO₂-nivåer (EN 16798)",
+        "es": "Niveles de CO₂ (EN 16798)",
+        "da": "CO₂-niveauer (EN 16798)",
+        "ru": "Уровни CO₂ (EN 16798)",
+        "pl": "Poziomy CO₂ (EN 16798)",
+        "ko": "CO₂ 수준 (EN 16798)",
+        "ar": "مستويات CO₂ (EN 16798)"
+      },
+      "children": [
+        {
+          "id": "co2_medium",
+          "type": "number",
+          "value": 950,
+          "min": 400,
+          "max": 5000,
+          "units": "ppm",
+          "label": {
+            "en": "Medium from",
+            "nl": "Gemiddeld vanaf",
+            "de": "Mittel ab",
+            "fr": "Moyen à partir de",
+            "it": "Medio da",
+            "sv": "Medel från",
+            "no": "Middels fra",
+            "es": "Intermedio desde",
+            "da": "Medium fra",
+            "ru": "Средний от",
+            "pl": "Średni od",
+            "ko": "보통 기준",
+            "ar": "متوسط من"
+          },
+          "hint": {
+            "en": "Category I up to 950 ppm.",
+            "nl": "Klasse I tot 950 ppm.",
+            "de": "Kategorie I bis 950 ppm.",
+            "fr": "Catégorie I jusqu’à 950 ppm.",
+            "it": "Categoria I fino a 950 ppm.",
+            "sv": "Kategori I upp till 950 ppm.",
+            "no": "Kategori I opptil 950 ppm.",
+            "es": "Categoría I hasta 950 ppm.",
+            "da": "Kategori I op til 950 ppm.",
+            "ru": "Категория I до 950 ppm.",
+            "pl": "Kategoria I do 950 ppm.",
+            "ko": "범주 I: 950 ppm까지.",
+            "ar": "الفئة I حتى 950 ppm."
+          }
+        },
+        {
+          "id": "co2_high",
+          "type": "number",
+          "value": 1200,
+          "min": 400,
+          "max": 5000,
+          "units": "ppm",
+          "label": {
+            "en": "High from (alarm)",
+            "nl": "Hoog vanaf (alarm)",
+            "de": "Hoch ab (Alarm)",
+            "fr": "Élevé à partir de (alarme)",
+            "it": "Alto da (allarme)",
+            "sv": "Hög från (larm)",
+            "no": "Høy fra (alarm)",
+            "es": "Alto desde (alarma)",
+            "da": "Høj fra (alarm)",
+            "ru": "Высокий от (тревога)",
+            "pl": "Wysoki od (alarm)",
+            "ko": "높음 기준(알람)",
+            "ar": "مرتفع من (إنذار)"
+          },
+          "hint": {
+            "en": "1200 ppm: upper limit for acceptable indoor air quality. The CO₂ alarm switches on from here.",
+            "nl": "1200 ppm: bovengrens voor aanvaardbare binnenluchtkwaliteit. Vanaf hier gaat het CO₂-alarm aan.",
+            "de": "1200 ppm: Obergrenze für akzeptable Innenraumluftqualität. Ab hier schaltet sich der CO₂-Alarm ein.",
+            "fr": "1200 ppm : limite supérieure d’une qualité d’air intérieur acceptable. L’alarme CO₂ s’active à partir d’ici.",
+            "it": "1200 ppm: limite superiore per una qualità dell’aria interna accettabile. Da qui si attiva l’allarme CO₂.",
+            "sv": "1200 ppm: övre gräns för acceptabel inomhusluft. Härifrån slås CO₂-larmet på.",
+            "no": "1200 ppm: øvre grense for akseptabel inneluft. Herfra slås CO₂-alarmen på.",
+            "es": "1200 ppm: límite superior de una calidad del aire interior aceptable. A partir de aquí se activa la alarma de CO₂.",
+            "da": "1200 ppm: øvre grænse for acceptabel indeluft. Herfra slås CO₂-alarmen til.",
+            "ru": "1200 ppm: верхняя граница приемлемого качества воздуха в помещении. С этого уровня включается тревога CO₂.",
+            "pl": "1200 ppm: górna granica akceptowalnej jakości powietrza wewnętrznego. Od tego poziomu włącza się alarm CO₂.",
+            "ko": "1200 ppm: 허용 가능한 실내 공기질의 상한. 이 값부터 CO₂ 알람이 켜집니다.",
+            "ar": "1200 ppm: الحد الأعلى لجودة هواء داخلي مقبولة. من هنا يتم تشغيل إنذار CO₂."
+          }
+        },
+        {
+          "id": "co2_critical",
+          "type": "number",
+          "value": 1750,
+          "min": 400,
+          "max": 10000,
+          "units": "ppm",
+          "label": {
+            "en": "Critical from",
+            "nl": "Kritiek vanaf",
+            "de": "Kritisch ab",
+            "fr": "Critique à partir de",
+            "it": "Critico da",
+            "sv": "Kritisk från",
+            "no": "Kritisk fra",
+            "es": "Crítico desde",
+            "da": "Kritisk fra",
+            "ru": "Критический от",
+            "pl": "Krytyczny od",
+            "ko": "위험 기준",
+            "ar": "حرج من"
+          },
+          "hint": {
+            "en": "Above 1750 ppm: category IV, low indoor air quality.",
+            "nl": "Boven 1750 ppm: klasse IV, lage binnenluchtkwaliteit.",
+            "de": "Über 1750 ppm: Kategorie IV, niedrige Innenraumluftqualität.",
+            "fr": "Au-delà de 1750 ppm : catégorie IV, faible qualité de l’air intérieur.",
+            "it": "Oltre 1750 ppm: categoria IV, bassa qualità dell’aria interna.",
+            "sv": "Över 1750 ppm: kategori IV, låg inomhusluftkvalitet.",
+            "no": "Over 1750 ppm: kategori IV, lav inneluftkvalitet.",
+            "es": "Por encima de 1750 ppm: categoría IV, baja calidad del aire interior.",
+            "da": "Over 1750 ppm: kategori IV, lav indeluftkvalitet.",
+            "ru": "Выше 1750 ppm: категория IV, низкое качество воздуха.",
+            "pl": "Powyżej 1750 ppm: kategoria IV, niska jakość powietrza.",
+            "ko": "1750 ppm 초과: 범주 IV, 낮은 실내 공기질.",
+            "ar": "أعلى من 1750 ppm: الفئة IV، جودة هواء داخلي منخفضة."
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "installation",
+      "label": {
+        "en": "Installation details",
+        "nl": "Installatiegegevens",
+        "de": "Installationsdetails",
+        "fr": "Détails de l’installation",
+        "it": "Dettagli dell’installazione",
+        "sv": "Installationsuppgifter",
+        "no": "Installasjonsdetaljer",
+        "es": "Detalles de la instalación",
+        "da": "Installationsoplysninger",
+        "ru": "Сведения об установке",
+        "pl": "Szczegóły instalacji",
+        "ko": "설치 정보",
+        "ar": "تفاصيل التركيب"
+      },
+      "children": [
+        {
+          "id": "info_product",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Product",
+            "nl": "Product",
+            "de": "Produkt",
+            "fr": "Produit",
+            "it": "Prodotto",
+            "sv": "Produkt",
+            "no": "Produkt",
+            "es": "Producto",
+            "da": "Produkt",
+            "ru": "Изделие",
+            "pl": "Produkt",
+            "ko": "제품",
+            "ar": "المنتج"
+          }
+        },
+        {
+          "id": "info_serial",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Serial number",
+            "nl": "Serienummer",
+            "de": "Seriennummer",
+            "fr": "Numéro de série",
+            "it": "Numero di serie",
+            "sv": "Serienummer",
+            "no": "Serienummer",
+            "es": "Número de serie",
+            "da": "Serienummer",
+            "ru": "Серийный номер",
+            "pl": "Numer seryjny",
+            "ko": "일련번호",
+            "ar": "الرقم التسلسلي"
+          }
+        },
+        {
+          "id": "info_warranty",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Warranty number",
+            "nl": "Garantienummer",
+            "de": "Garantienummer",
+            "fr": "Numéro de garantie",
+            "it": "Numero di garanzia",
+            "sv": "Garantinummer",
+            "no": "Garantinummer",
+            "es": "Número de garantía",
+            "da": "Garantinummer",
+            "ru": "Номер гарантии",
+            "pl": "Numer gwarancji",
+            "ko": "보증 번호",
+            "ar": "رقم الضمان"
+          }
+        },
+        {
+          "id": "info_sales_ref",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Sales reference",
+            "nl": "Verkoopreferentie",
+            "de": "Verkaufsreferenz",
+            "fr": "Référence commerciale",
+            "it": "Riferimento commerciale",
+            "sv": "Försäljningsreferens",
+            "no": "Salgsreferanse",
+            "es": "Referencia comercial",
+            "da": "Salgsreference",
+            "ru": "Артикул",
+            "pl": "Numer katalogowy",
+            "ko": "판매 참조 번호",
+            "ar": "مرجع البيع"
+          }
+        },
+        {
+          "id": "info_firmware",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Firmware",
+            "nl": "Firmware",
+            "de": "Firmware",
+            "fr": "Firmware",
+            "it": "Firmware",
+            "sv": "Firmware",
+            "no": "Firmware",
+            "es": "Firmware",
+            "da": "Firmware",
+            "ru": "Firmware",
+            "pl": "Firmware",
+            "ko": "Firmware",
+            "ar": "Firmware"
+          }
+        },
+        {
+          "id": "info_pcb",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Circuit board",
+            "nl": "Printplaat",
+            "de": "Platine",
+            "fr": "Carte électronique",
+            "it": "Scheda elettronica",
+            "sv": "Kretskort",
+            "no": "Kretskort",
+            "es": "Placa de circuito",
+            "da": "Printplade",
+            "ru": "Плата",
+            "pl": "Płytka drukowana",
+            "ko": "회로 기판",
+            "ar": "لوحة الدوائر"
+          }
+        },
+        {
+          "id": "info_room",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Room type",
+            "nl": "Ruimtetype",
+            "de": "Raumtyp",
+            "fr": "Type de pièce",
+            "it": "Tipo di stanza",
+            "sv": "Rumstyp",
+            "no": "Romtype",
+            "es": "Tipo de estancia",
+            "da": "Rumtype",
+            "ru": "Тип помещения",
+            "pl": "Typ pomieszczenia",
+            "ko": "공간 유형",
+            "ar": "نوع الغرفة"
+          }
+        },
+        {
+          "id": "info_building",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Building type",
+            "nl": "Gebouwtype",
+            "de": "Gebäudetyp",
+            "fr": "Type de bâtiment",
+            "it": "Tipo di edificio",
+            "sv": "Byggnadstyp",
+            "no": "Bygningstype",
+            "es": "Tipo de edificio",
+            "da": "Bygningstype",
+            "ru": "Тип здания",
+            "pl": "Typ budynku",
+            "ko": "건물 유형",
+            "ar": "نوع المبنى"
+          }
+        },
+        {
+          "id": "info_address",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Address",
+            "nl": "Adres",
+            "de": "Adresse",
+            "fr": "Adresse",
+            "it": "Indirizzo",
+            "sv": "Adress",
+            "no": "Adresse",
+            "es": "Dirección",
+            "da": "Adresse",
+            "ru": "Адрес",
+            "pl": "Adres",
+            "ko": "주소",
+            "ar": "العنوان"
+          }
+        },
+        {
+          "id": "info_uptime",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Uptime",
+            "nl": "Uptime",
+            "de": "Uptime",
+            "fr": "Uptime",
+            "it": "Uptime",
+            "sv": "Uptime",
+            "no": "Uptime",
+            "es": "Uptime",
+            "da": "Uptime",
+            "ru": "Uptime",
+            "pl": "Uptime",
+            "ko": "Uptime",
+            "ar": "Uptime"
+          }
+        },
+        {
+          "id": "info_state",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Device state",
+            "nl": "Toestelstatus",
+            "de": "Gerätestatus",
+            "fr": "État de l’appareil",
+            "it": "Stato del dispositivo",
+            "sv": "Enhetsstatus",
+            "no": "Enhetsstatus",
+            "es": "Estado del dispositivo",
+            "da": "Enhedsstatus",
+            "ru": "Состояние устройства",
+            "pl": "Stan urządzenia",
+            "ko": "기기 상태",
+            "ar": "حالة الجهاز"
+          }
+        }
+      ]
+    }
+  ],
+  "pair": [
+    {
+      "id": "enter_ip"
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "capabilitiesOptions": {
+    "measure_co2": {
+      "decimals": 0
+    },
+    "measure_luminance": {
+      "decimals": 0
+    },
+    "button.restart": {
+      "maintenanceAction": true,
+      "title": {
+        "en": "Restart device",
+        "nl": "Toestel herstarten",
+        "de": "Gerät neu starten",
+        "fr": "Redémarrer l’appareil",
+        "it": "Riavvia dispositivo",
+        "sv": "Starta om enheten",
+        "no": "Start enheten på nytt",
+        "es": "Reiniciar dispositivo",
+        "da": "Genstart enheden",
+        "ru": "Перезапустить устройство",
+        "pl": "Uruchom ponownie urządzenie",
+        "ko": "기기 재시작",
+        "ar": "إعادة تشغيل الجهاز"
+      },
+      "desc": {
+        "en": "Restarts the device. Settings are kept.",
+        "nl": "Herstart het toestel. De instellingen blijven behouden.",
+        "de": "Startet das Gerät neu. Die Einstellungen bleiben erhalten.",
+        "fr": "Redémarre l’appareil. Les réglages sont conservés.",
+        "it": "Riavvia il dispositivo. Le impostazioni vengono mantenute.",
+        "sv": "Startar om enheten. Inställningarna behålls.",
+        "no": "Starter enheten på nytt. Innstillingene beholdes.",
+        "es": "Reinicia el dispositivo. Se conservan los ajustes.",
+        "da": "Genstarter enheden. Indstillingerne bevares.",
+        "ru": "Перезапускает устройство. Настройки сохраняются.",
+        "pl": "Uruchamia ponownie urządzenie. Ustawienia zostają zachowane.",
+        "ko": "기기를 재시작합니다. 설정은 유지됩니다.",
+        "ar": "يعيد تشغيل الجهاز. يتم الاحتفاظ بالإعدادات."
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "title": {
+    "en": "Set ventilation profile",
+    "nl": "Zet ventilatieprofiel",
+    "de": "Lüftungsprofil einstellen",
+    "fr": "Définir le profil de ventilation",
+    "it": "Imposta profilo di ventilazione",
+    "sv": "Ställ in ventilationsprofil",
+    "no": "Angi ventilasjonsprofil",
+    "es": "Establecer perfil de ventilación",
+    "da": "Indstil ventilationsprofil",
+    "ru": "Установить профиль вентиляции",
+    "pl": "Ustaw profil wentylacji",
+    "ko": "환기 프로필 설정",
+    "ar": "تعيين ملف التهوية"
+  },
+  "titleFormatted": {
+    "en": "Set ventilation profile to [[profile]]",
+    "nl": "Zet ventilatieprofiel op [[profile]]",
+    "de": "Lüftungsprofil auf [[profile]] einstellen",
+    "fr": "Définir le profil de ventilation sur [[profile]]",
+    "it": "Imposta il profilo di ventilazione su [[profile]]",
+    "sv": "Ställ in ventilationsprofil på [[profile]]",
+    "no": "Angi ventilasjonsprofil til [[profile]]",
+    "es": "Establecer el perfil de ventilación en [[profile]]",
+    "da": "Indstil ventilationsprofil til [[profile]]",
+    "ru": "Установить профиль вентиляции [[profile]]",
+    "pl": "Ustaw profil wentylacji na [[profile]]",
+    "ko": "환기 프로필을 [[profile]](으)로 설정",
+    "ar": "تعيين ملف التهوية إلى [[profile]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=waves"
+    },
+    {
+      "type": "autocomplete",
+      "name": "profile",
+      "title": {
+        "en": "Profile",
+        "nl": "Profiel",
+        "de": "Profil",
+        "fr": "Profil",
+        "it": "Profilo",
+        "sv": "Profil",
+        "no": "Profil",
+        "es": "Perfil",
+        "da": "Profil",
+        "ru": "Профиль",
+        "pl": "Profil",
+        "ko": "프로필",
+        "ar": "الملف"
+      },
+      "placeholder": {
+        "en": "Choose a profile",
+        "nl": "Kies een profiel",
+        "de": "Profil wählen",
+        "fr": "Choisir un profil",
+        "it": "Scegli un profilo",
+        "sv": "Välj en profil",
+        "no": "Velg en profil",
+        "es": "Elegir un perfil",
+        "da": "Vælg en profil",
+        "ru": "Выберите профиль",
+        "pl": "Wybierz profil",
+        "ko": "프로필 선택",
+        "ar": "اختر ملفًا"
+      }
+    }
+  ]
+}

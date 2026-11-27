@@ -1,0 +1,38 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Noise",
+    "nl": "Geluid",
+    "de": "Lautstärke",
+    "fr": "Bruit",
+    "it": "Rumore",
+    "sv": "Ljud",
+    "no": "Støy",
+    "es": "Ruido",
+    "da": "Støj",
+    "ru": "Шум",
+    "pl": "Hałas",
+    "ko": "소음",
+    "ar": "الضوضاء"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "units": {
+    "en": "dB",
+    "de": "dB",
+    "fr": "dB",
+    "it": "dB",
+    "sv": "dB",
+    "no": "dB",
+    "es": "dB",
+    "da": "dB",
+    "ru": "dB",
+    "pl": "dB",
+    "ko": "dB",
+    "ar": "dB"
+  },
+  "decimals": 0,
+  "icon": "/assets/cap/noise.svg",
+  "insights": true
+}

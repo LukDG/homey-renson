@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Log",
+    "intro": "What the app did since it started, newest at the bottom. Kept in memory only, so it is empty after a restart.",
+    "enabled": "Keep a log",
+    "refresh": "Refresh",
+    "copy": "Copy",
+    "copied": "Copied",
+    "clear": "Clear",
+    "confirm_clear": "Clear the log?",
+    "empty": "The log is empty.",
+    "size": "__size__ of __max__ used; the oldest lines are removed automatically.",
+    "links_title": "Links",
+    "links_intro": "Optional: link a Sense to a Waves in the same room. While the Sense’s CO₂ alarm is on, the app keeps that Waves boosting, and stops the boost once CO₂ is back below the limit.",
+    "links_none": "— not linked —",
+    "links_hint": "Boost level and duration come from the Waves’ own settings.",
+    "links_saved": "Saved",
+    "links_no_sense": "No Sense added yet."
+  },
+  "widget": {
+    "no_waves": "No Waves added yet",
+    "no_sense": "No Sense added yet",
+    "not_found": "Device not found",
+    "temperature": "Temp",
+    "humidity": "Humidity",
+    "rpm": "Fan speed",
+    "profile": "Ventilation profile",
+    "intense": "Intense",
+    "boost_start": "Start boost",
+    "boost_active": "Boost active",
+    "boost_stop": "stop",
+    "comfort": "Comfort index",
+    "noise": "Noise",
+    "light": "Light",
+    "level_low": "Low",
+    "level_medium": "Medium",
+    "level_high": "High",
+    "level_critical": "Critical"
+  },
+  "pair": {
+    "title": "Add Renson",
+    "intro": "Enter the local IP address of your Renson device. You can find it in your router.",
+    "ip": "IP address",
+    "https": "Use HTTPS (port 443)",
+    "search": "Search",
+    "empty_ip": "Enter the IP address of the device.",
+    "connecting": "Connecting to __ip__ ...",
+    "found": "Found: __name__ (serial __serial__)",
+    "failed": "Failed: __error__"
+  },
+  "error": {
+    "wrong_type": "The device at __ip__ is not a __expected__ (__type__)",
+    "unknown": "unknown",
+    "hhmm": "__label__: use HH:MM, for example 23:00",
+    "silent_from": "Silent from",
+    "silent_until": "Silent until",
+    "nominal_unknown": "Nominal air flow unknown, please try again later"
+  }
+}

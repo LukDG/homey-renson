@@ -1,0 +1,38 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Air flow",
+    "nl": "Luchtdebiet",
+    "de": "Luftmenge",
+    "fr": "Débit d’air",
+    "it": "Portata d’aria",
+    "sv": "Luftflöde",
+    "no": "Luftmengde",
+    "es": "Caudal de aire",
+    "da": "Luftmængde",
+    "ru": "Расход воздуха",
+    "pl": "Przepływ powietrza",
+    "ko": "풍량",
+    "ar": "تدفق الهواء"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "units": {
+    "en": "m³/h",
+    "de": "m³/h",
+    "fr": "m³/h",
+    "it": "m³/h",
+    "sv": "m³/h",
+    "no": "m³/h",
+    "es": "m³/h",
+    "da": "m³/h",
+    "ru": "m³/h",
+    "pl": "m³/h",
+    "ko": "m³/h",
+    "ar": "m³/h"
+  },
+  "decimals": 0,
+  "icon": "/assets/cap/flow.svg",
+  "insights": true
+}

@@ -1,0 +1,71 @@
+{
+  "id": "be.lukdg.renson",
+  "version": "2026.1127.0",
+  "compatibility": ">=12.3.0",
+  "sdk": 3,
+  "platforms": [
+    "local"
+  ],
+  "name": {
+    "en": "Renson Waves & Sense",
+    "nl": "Renson Waves & Sense",
+    "de": "Renson Waves & Sense",
+    "fr": "Renson Waves & Sense",
+    "it": "Renson Waves & Sense",
+    "sv": "Renson Waves & Sense",
+    "no": "Renson Waves & Sense",
+    "es": "Renson Waves & Sense",
+    "da": "Renson Waves & Sense",
+    "ru": "Renson Waves & Sense",
+    "pl": "Renson Waves & Sense",
+    "ko": "Renson Waves & Sense",
+    "ar": "Renson Waves & Sense"
+  },
+  "description": {
+    "en": "Local control and monitoring of Renson Waves ventilation and Renson Sense air-quality sensors.",
+    "nl": "Lokale bediening en monitoring van Renson Waves-ventilatie en Renson Sense-luchtkwaliteitssensoren.",
+    "de": "Lokale Steuerung und Überwachung der Renson Waves-Lüftung und der Renson Sense-Luftqualitätssensoren.",
+    "fr": "Contrôle et surveillance locaux de la ventilation Renson Waves et des capteurs de qualité de l’air Renson Sense.",
+    "it": "Controllo e monitoraggio locale della ventilazione Renson Waves e dei sensori di qualità dell’aria Renson Sense.",
+    "sv": "Lokal styrning och övervakning av Renson Waves-ventilation och Renson Sense-luftkvalitetssensorer.",
+    "no": "Lokal styring og overvåking av Renson Waves-ventilasjon og Renson Sense-luftkvalitetssensorer.",
+    "es": "Control y supervisión local de la ventilación Renson Waves y de los sensores de calidad del aire Renson Sense.",
+    "da": "Lokal styring og overvågning af Renson Waves-ventilation og Renson Sense-luftkvalitetssensorer.",
+    "ru": "Локальное управление и мониторинг вентиляции Renson Waves и датчиков качества воздуха Renson Sense.",
+    "pl": "Lokalne sterowanie i monitorowanie wentylacji Renson Waves oraz czujników jakości powietrza Renson Sense.",
+    "ko": "Renson Waves 환기 장치와 Renson Sense 공기질 센서의 로컬 제어 및 모니터링.",
+    "ar": "تحكم ومراقبة محلية لتهوية Renson Waves وأجهزة استشعار جودة الهواء Renson Sense."
+  },
+  "category": [
+    "climate"
+  ],
+  "permissions": [],
+  "author": {
+    "name": "Luk De Groote",
+    "email": "lukdg@users.noreply.github.com"
+  },
+  "brandColor": "#1b9e8a",
+  "images": {
+    "small": "/assets/images/small.png",
+    "large": "/assets/images/large.png",
+    "xlarge": "/assets/images/xlarge.png"
+  },
+  "api": {
+    "getLog": {
+      "method": "GET",
+      "path": "/log"
+    },
+    "clearLog": {
+      "method": "DELETE",
+      "path": "/log"
+    },
+    "getLinks": {
+      "method": "GET",
+      "path": "/links"
+    },
+    "setLinks": {
+      "method": "PUT",
+      "path": "/links"
+    }
+  }
+}

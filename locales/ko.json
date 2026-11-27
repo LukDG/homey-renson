@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "로그",
+    "intro": "앱이 시작된 이후 수행한 작업이며 최신 항목이 아래에 표시됩니다. 메모리에만 보관되므로 재시작 후에는 비어 있습니다.",
+    "enabled": "로그 기록",
+    "refresh": "새로고침",
+    "copy": "복사",
+    "copied": "복사됨",
+    "clear": "지우기",
+    "confirm_clear": "로그를 지울까요?",
+    "empty": "로그가 비어 있습니다.",
+    "size": "__max__ 중 __size__ 사용됨. 가장 오래된 줄은 자동으로 삭제됩니다.",
+    "links_title": "연결",
+    "links_intro": "선택 사항: 같은 공간의 Waves에 Sense를 연결합니다. Sense의 CO₂ 알람이 켜져 있는 동안 앱이 해당 Waves를 부스트 상태로 유지하고, CO₂가 기준 아래로 내려가면 부스트를 멈춥니다.",
+    "links_none": "— 연결 안 됨 —",
+    "links_hint": "부스트 레벨과 지속 시간은 Waves 자체 설정을 따릅니다.",
+    "links_saved": "저장됨",
+    "links_no_sense": "아직 추가된 Sense가 없습니다."
+  },
+  "widget": {
+    "no_waves": "아직 추가된 Waves가 없습니다",
+    "no_sense": "아직 추가된 Sense가 없습니다",
+    "not_found": "기기를 찾을 수 없습니다",
+    "temperature": "온도",
+    "humidity": "습도",
+    "rpm": "회전수",
+    "profile": "환기 프로필",
+    "intense": "강력",
+    "boost_start": "부스트 시작",
+    "boost_active": "부스트 작동 중",
+    "boost_stop": "중지",
+    "comfort": "쾌적 지수",
+    "noise": "소음",
+    "light": "조도",
+    "level_low": "낮음",
+    "level_medium": "보통",
+    "level_high": "높음",
+    "level_critical": "위험"
+  },
+  "pair": {
+    "title": "Renson 추가",
+    "intro": "Renson 기기의 로컬 IP 주소를 입력하세요. 공유기에서 확인할 수 있습니다.",
+    "ip": "IP 주소",
+    "https": "HTTPS 사용 (포트 443)",
+    "search": "검색",
+    "empty_ip": "기기의 IP 주소를 입력하세요.",
+    "connecting": "__ip__에 연결 중 ...",
+    "found": "찾음: __name__ (일련번호 __serial__)",
+    "failed": "실패: __error__"
+  },
+  "error": {
+    "wrong_type": "__ip__의 기기는 __expected__이(가) 아닙니다 (__type__)",
+    "unknown": "알 수 없음",
+    "hhmm": "__label__: HH:MM 형식을 사용하세요 (예: 23:00)",
+    "silent_from": "저소음 시작",
+    "silent_until": "저소음 종료",
+    "nominal_unknown": "정격 풍량을 알 수 없습니다. 나중에 다시 시도하세요"
+  }
+}

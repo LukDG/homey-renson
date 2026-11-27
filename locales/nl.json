@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Logboek",
+    "intro": "Wat de app deed sinds de start, nieuwste onderaan. Enkel in het geheugen, dus leeg na een herstart.",
+    "enabled": "Logboek bijhouden",
+    "refresh": "Vernieuwen",
+    "copy": "Kopiëren",
+    "copied": "Gekopieerd",
+    "clear": "Wissen",
+    "confirm_clear": "Logboek wissen?",
+    "empty": "Het logboek is leeg.",
+    "size": "__size__ van __max__ gebruikt; de oudste regels verdwijnen automatisch.",
+    "links_title": "Koppelingen",
+    "links_intro": "Optioneel: koppel een Sense aan een Waves in dezelfde ruimte. Zolang het CO₂-alarm van de Sense aan staat, houdt de app die Waves op boost, en stopt de boost zodra de CO₂ weer onder de grens is.",
+    "links_none": "— niet gekoppeld —",
+    "links_hint": "Boost-niveau en -duur komen uit de instellingen van de Waves zelf.",
+    "links_saved": "Opgeslagen",
+    "links_no_sense": "Nog geen Sense toegevoegd."
+  },
+  "widget": {
+    "no_waves": "Nog geen Waves toegevoegd",
+    "no_sense": "Nog geen Sense toegevoegd",
+    "not_found": "Toestel niet gevonden",
+    "temperature": "Temp",
+    "humidity": "Vocht",
+    "rpm": "Toerental",
+    "profile": "Ventilatieprofiel",
+    "intense": "Intens",
+    "boost_start": "Boost starten",
+    "boost_active": "Boost actief",
+    "boost_stop": "stoppen",
+    "comfort": "Comfortindex",
+    "noise": "Geluid",
+    "light": "Licht",
+    "level_low": "Laag",
+    "level_medium": "Gemiddeld",
+    "level_high": "Hoog",
+    "level_critical": "Kritiek"
+  },
+  "pair": {
+    "title": "Renson toevoegen",
+    "intro": "Geef het lokale IP-adres van je Renson-toestel. Dit vind je in je router.",
+    "ip": "IP-adres",
+    "https": "HTTPS gebruiken (poort 443)",
+    "search": "Zoeken",
+    "empty_ip": "Geef het IP-adres van het toestel in.",
+    "connecting": "Verbinden met __ip__ ...",
+    "found": "Gevonden: __name__ (serienummer __serial__)",
+    "failed": "Mislukt: __error__"
+  },
+  "error": {
+    "wrong_type": "Het toestel op __ip__ is geen __expected__ (__type__)",
+    "unknown": "onbekend",
+    "hhmm": "__label__: gebruik UU:MM, bijvoorbeeld 23:00",
+    "silent_from": "Stil vanaf",
+    "silent_until": "Stil tot",
+    "nominal_unknown": "Nominaal debiet onbekend, probeer later opnieuw"
+  }
+}

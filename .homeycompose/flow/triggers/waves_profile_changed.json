@@ -1,0 +1,75 @@
+{
+  "title": {
+    "en": "Ventilation profile changed",
+    "nl": "Ventilatieprofiel veranderd",
+    "de": "Lüftungsprofil geändert",
+    "fr": "Le profil de ventilation a changé",
+    "it": "Il profilo di ventilazione è cambiato",
+    "sv": "Ventilationsprofilen ändrades",
+    "no": "Ventilasjonsprofilen ble endret",
+    "es": "El perfil de ventilación ha cambiado",
+    "da": "Ventilationsprofilen blev ændret",
+    "ru": "Профиль вентиляции изменён",
+    "pl": "Profil wentylacji zmienił się",
+    "ko": "환기 프로필 변경됨",
+    "ar": "تغيّر ملف التهوية"
+  },
+  "tokens": [
+    {
+      "name": "profile",
+      "type": "string",
+      "title": {
+        "en": "Profile",
+        "nl": "Profiel",
+        "de": "Profil",
+        "fr": "Profil",
+        "it": "Profilo",
+        "sv": "Profil",
+        "no": "Profil",
+        "es": "Perfil",
+        "da": "Profil",
+        "ru": "Профиль",
+        "pl": "Profil",
+        "ko": "프로필",
+        "ar": "الملف"
+      },
+      "example": {
+        "en": "health",
+        "nl": "health",
+        "de": "health",
+        "fr": "health",
+        "it": "health",
+        "sv": "health",
+        "no": "health",
+        "es": "health",
+        "da": "health",
+        "ru": "health",
+        "pl": "health",
+        "ko": "health",
+        "ar": "health"
+      }
+    }
+  ],
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=waves"
+    }
+  ],
+  "titleFormatted": {
+    "en": "Ventilation profile changed",
+    "nl": "Ventilatieprofiel veranderd",
+    "de": "Lüftungsprofil geändert",
+    "fr": "Le profil de ventilation a changé",
+    "it": "Il profilo di ventilazione è cambiato",
+    "sv": "Ventilationsprofilen ändrades",
+    "no": "Ventilasjonsprofilen ble endret",
+    "es": "El perfil de ventilación ha cambiado",
+    "da": "Ventilationsprofilen blev ændret",
+    "ru": "Профиль вентиляции изменён",
+    "pl": "Profil wentylacji zmienił się",
+    "ko": "환기 프로필 변경됨",
+    "ar": "تغيّر ملف التهوية"
+  }
+}

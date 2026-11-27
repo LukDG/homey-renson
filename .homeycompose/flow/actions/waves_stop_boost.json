@@ -1,0 +1,39 @@
+{
+  "title": {
+    "en": "Stop boost",
+    "nl": "Stop boost",
+    "de": "Boost stoppen",
+    "fr": "Arrêter le boost",
+    "it": "Ferma boost",
+    "sv": "Stoppa boost",
+    "no": "Stopp boost",
+    "es": "Detener boost",
+    "da": "Stop boost",
+    "ru": "Остановить буст",
+    "pl": "Zatrzymaj boost",
+    "ko": "부스트 중지",
+    "ar": "إيقاف التعزيز"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=waves"
+    }
+  ],
+  "titleFormatted": {
+    "en": "Stop boost",
+    "nl": "Stop boost",
+    "de": "Boost stoppen",
+    "fr": "Arrêter le boost",
+    "it": "Ferma boost",
+    "sv": "Stoppa boost",
+    "no": "Stopp boost",
+    "es": "Detener boost",
+    "da": "Stop boost",
+    "ru": "Остановить буст",
+    "pl": "Zatrzymaj boost",
+    "ko": "부스트 중지",
+    "ar": "إيقاف التعزيز"
+  }
+}

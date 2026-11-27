@@ -1,0 +1,24 @@
+{
+  "type": "number",
+  "title": {
+    "en": "VOC (raw)",
+    "nl": "VOC (ruw)",
+    "de": "VOC (roh)",
+    "fr": "COV (brut)",
+    "it": "COV (grezzo)",
+    "sv": "VOC (rå)",
+    "no": "VOC (rå)",
+    "es": "COV (bruto)",
+    "da": "VOC (rå)",
+    "ru": "ЛОС (исходное)",
+    "pl": "LZO (surowe)",
+    "ko": "VOC (원시값)",
+    "ar": "المركبات العضوية المتطايرة (خام)"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "decimals": 0,
+  "icon": "/assets/cap/voc.svg",
+  "insights": true
+}

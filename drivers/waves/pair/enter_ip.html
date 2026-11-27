@@ -1,0 +1,37 @@
+<script type="text/javascript">
+  function pair() {
+    var ip = document.getElementById('ip').value.trim();
+    var useHttps = document.getElementById('https').checked;
+    var status = document.getElementById('status');
+    var btn = document.getElementById('btn');
+    if (!ip) { status.textContent = Homey.__('pair.empty_ip'); return; }
+    status.textContent = Homey.__('pair.connecting', { ip: ip });
+    btn.disabled = true;
+    Homey.emit('check_ip', { ip: ip, useHttps: useHttps })
+      .then(function (res) {
+        status.textContent = Homey.__('pair.found', { name: res.name, serial: res.serial || '?' });
+        Homey.showView('list_devices');
+      })
+      .catch(function (err) {
+        btn.disabled = false;
+        status.textContent = Homey.__('pair.failed', { error: err && err.message ? err.message : err });
+      });
+  }
+  Homey.setTitle(Homey.__('pair.title'));
+</script>
+<style>
+  .f { padding: 16px; font-family: sans-serif; }
+  .f label { display:block; margin: 10px 0 4px; font-weight: 600; }
+  .f input[type=text] { width: 100%; padding: 8px; box-sizing: border-box; }
+  .f .row { margin-top: 12px; }
+  .f button { margin-top: 16px; padding: 10px 18px; }
+  #status { margin-top: 14px; color: #444; }
+</style>
+<div class="f">
+  <p data-i18n="pair.intro"></p>
+  <label for="ip" data-i18n="pair.ip"></label>
+  <input type="text" id="ip" placeholder="192.168.1.50" />
+  <div class="row"><label><input type="checkbox" id="https" /> <span data-i18n="pair.https"></span></label></div>
+  <button id="btn" onclick="pair()" data-i18n="pair.search"></button>
+  <div id="status"></div>
+</div>

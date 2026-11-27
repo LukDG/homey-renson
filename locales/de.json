@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Protokoll",
+    "intro": "Was die App seit dem Start getan hat, das Neueste unten. Nur im Arbeitsspeicher, daher nach einem Neustart leer.",
+    "enabled": "Protokoll führen",
+    "refresh": "Aktualisieren",
+    "copy": "Kopieren",
+    "copied": "Kopiert",
+    "clear": "Leeren",
+    "confirm_clear": "Protokoll leeren?",
+    "empty": "Das Protokoll ist leer.",
+    "size": "__size__ von __max__ belegt; die ältesten Zeilen werden automatisch entfernt.",
+    "links_title": "Verknüpfungen",
+    "links_intro": "Optional: Verknüpfe einen Sense mit einem Waves im selben Raum. Solange der CO₂-Alarm des Sense aktiv ist, hält die App diesen Waves im Boost und beendet den Boost, sobald CO₂ wieder unter dem Grenzwert liegt.",
+    "links_none": "— nicht verknüpft —",
+    "links_hint": "Boost-Stufe und -Dauer stammen aus den Einstellungen des Waves.",
+    "links_saved": "Gespeichert",
+    "links_no_sense": "Noch kein Sense hinzugefügt."
+  },
+  "widget": {
+    "no_waves": "Noch kein Waves hinzugefügt",
+    "no_sense": "Noch kein Sense hinzugefügt",
+    "not_found": "Gerät nicht gefunden",
+    "temperature": "Temp.",
+    "humidity": "Feuchte",
+    "rpm": "Drehzahl",
+    "profile": "Lüftungsprofil",
+    "intense": "Intensiv",
+    "boost_start": "Boost starten",
+    "boost_active": "Boost aktiv",
+    "boost_stop": "stoppen",
+    "comfort": "Komfortindex",
+    "noise": "Lautstärke",
+    "light": "Licht",
+    "level_low": "Niedrig",
+    "level_medium": "Mittel",
+    "level_high": "Hoch",
+    "level_critical": "Kritisch"
+  },
+  "pair": {
+    "title": "Renson hinzufügen",
+    "intro": "Gib die lokale IP-Adresse deines Renson-Geräts ein. Du findest sie in deinem Router.",
+    "ip": "IP-Adresse",
+    "https": "HTTPS verwenden (Port 443)",
+    "search": "Suchen",
+    "empty_ip": "Gib die IP-Adresse des Geräts ein.",
+    "connecting": "Verbinde mit __ip__ ...",
+    "found": "Gefunden: __name__ (Seriennummer __serial__)",
+    "failed": "Fehlgeschlagen: __error__"
+  },
+  "error": {
+    "wrong_type": "Das Gerät unter __ip__ ist kein __expected__ (__type__)",
+    "unknown": "unbekannt",
+    "hhmm": "__label__: HH:MM verwenden, zum Beispiel 23:00",
+    "silent_from": "Leise ab",
+    "silent_until": "Leise bis",
+    "nominal_unknown": "Nennluftmenge unbekannt, bitte später erneut versuchen"
+  }
+}

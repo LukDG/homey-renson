@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Journal",
+    "intro": "Ce que l’app a fait depuis son démarrage, le plus récent en bas. Conservé en mémoire uniquement, donc vide après un redémarrage.",
+    "enabled": "Tenir un journal",
+    "refresh": "Actualiser",
+    "copy": "Copier",
+    "copied": "Copié",
+    "clear": "Effacer",
+    "confirm_clear": "Effacer le journal ?",
+    "empty": "Le journal est vide.",
+    "size": "__size__ sur __max__ utilisés ; les lignes les plus anciennes sont supprimées automatiquement.",
+    "links_title": "Liaisons",
+    "links_intro": "Facultatif : liez un Sense à un Waves de la même pièce. Tant que l’alarme CO₂ du Sense est active, l’app maintient ce Waves en boost, puis l’arrête dès que le CO₂ repasse sous la limite.",
+    "links_none": "— non lié —",
+    "links_hint": "Le niveau et la durée du boost proviennent des réglages du Waves.",
+    "links_saved": "Enregistré",
+    "links_no_sense": "Aucun Sense ajouté."
+  },
+  "widget": {
+    "no_waves": "Aucun Waves ajouté",
+    "no_sense": "Aucun Sense ajouté",
+    "not_found": "Appareil introuvable",
+    "temperature": "Temp.",
+    "humidity": "Humidité",
+    "rpm": "Vitesse",
+    "profile": "Profil de ventilation",
+    "intense": "Intense",
+    "boost_start": "Démarrer le boost",
+    "boost_active": "Boost actif",
+    "boost_stop": "arrêter",
+    "comfort": "Indice de confort",
+    "noise": "Bruit",
+    "light": "Lumière",
+    "level_low": "Faible",
+    "level_medium": "Moyen",
+    "level_high": "Élevé",
+    "level_critical": "Critique"
+  },
+  "pair": {
+    "title": "Ajouter Renson",
+    "intro": "Saisissez l’adresse IP locale de votre appareil Renson. Vous la trouverez dans votre routeur.",
+    "ip": "Adresse IP",
+    "https": "Utiliser HTTPS (port 443)",
+    "search": "Rechercher",
+    "empty_ip": "Saisissez l’adresse IP de l’appareil.",
+    "connecting": "Connexion à __ip__ ...",
+    "found": "Trouvé : __name__ (n° de série __serial__)",
+    "failed": "Échec : __error__"
+  },
+  "error": {
+    "wrong_type": "L’appareil à __ip__ n’est pas un __expected__ (__type__)",
+    "unknown": "inconnu",
+    "hhmm": "__label__ : utilisez HH:MM, par exemple 23:00",
+    "silent_from": "Silencieux à partir de",
+    "silent_until": "Silencieux jusqu’à",
+    "nominal_unknown": "Débit nominal inconnu, réessayez plus tard"
+  }
+}

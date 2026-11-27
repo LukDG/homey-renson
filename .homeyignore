@@ -1,0 +1,11 @@
+apk/
+dumps/
+tools/
+*-results.txt
+_old_app.json
+SPEC.md
+api-findings.md
+node_modules/
+.git/
+_icons_preview.png
+_repo.tar

@@ -1,0 +1,10 @@
+node_modules/
+.homeybuild/
+apk/
+dumps/
+tools/
+*-results.txt
+api-findings.md
+_old_app.json
+_icons_preview.png
+_repo.tar

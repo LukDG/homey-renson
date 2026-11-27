@@ -1,0 +1,688 @@
+{
+  "name": {
+    "en": "Renson Waves",
+    "nl": "Renson Waves",
+    "de": "Renson Waves",
+    "fr": "Renson Waves",
+    "it": "Renson Waves",
+    "sv": "Renson Waves",
+    "no": "Renson Waves",
+    "es": "Renson Waves",
+    "da": "Renson Waves",
+    "ru": "Renson Waves",
+    "pl": "Renson Waves",
+    "ko": "Renson Waves",
+    "ar": "Renson Waves"
+  },
+  "class": "fan",
+  "capabilities": [
+    "onoff",
+    "renson_profile",
+    "measure_flow_rate",
+    "measure_rpm",
+    "measure_temperature",
+    "measure_humidity",
+    "measure_voc_raw",
+    "button.restart"
+  ],
+  "images": {
+    "small": "/drivers/waves/assets/images/small.png",
+    "large": "/drivers/waves/assets/images/large.png",
+    "xlarge": "/drivers/waves/assets/images/xlarge.png"
+  },
+  "settings": [
+    {
+      "id": "ip",
+      "type": "text",
+      "value": "",
+      "label": {
+        "en": "IP address",
+        "nl": "IP-adres",
+        "de": "IP-Adresse",
+        "fr": "Adresse IP",
+        "it": "Indirizzo IP",
+        "sv": "IP-adress",
+        "no": "IP-adresse",
+        "es": "Dirección IP",
+        "da": "IP-adresse",
+        "ru": "IP-адрес",
+        "pl": "Adres IP",
+        "ko": "IP 주소",
+        "ar": "عنوان IP"
+      }
+    },
+    {
+      "id": "useHttps",
+      "type": "checkbox",
+      "value": false,
+      "label": {
+        "en": "Use HTTPS",
+        "nl": "HTTPS gebruiken",
+        "de": "HTTPS verwenden",
+        "fr": "Utiliser HTTPS",
+        "it": "Usa HTTPS",
+        "sv": "Använd HTTPS",
+        "no": "Bruk HTTPS",
+        "es": "Usar HTTPS",
+        "da": "Brug HTTPS",
+        "ru": "Использовать HTTPS",
+        "pl": "Użyj HTTPS",
+        "ko": "HTTPS 사용",
+        "ar": "استخدام HTTPS"
+      }
+    },
+    {
+      "id": "poll_interval",
+      "type": "number",
+      "value": 10,
+      "min": 5,
+      "max": 3600,
+      "units": "s",
+      "label": {
+        "en": "Poll interval",
+        "nl": "Polling-interval",
+        "de": "Abfrageintervall",
+        "fr": "Intervalle d’interrogation",
+        "it": "Intervallo di polling",
+        "sv": "Avläsningsintervall",
+        "no": "Avlesningsintervall",
+        "es": "Intervalo de sondeo",
+        "da": "Aflæsningsinterval",
+        "ru": "Интервал опроса",
+        "pl": "Interwał odpytywania",
+        "ko": "폴링 간격",
+        "ar": "فاصل الاستعلام"
+      }
+    },
+    {
+      "id": "boost_level",
+      "type": "number",
+      "value": 100,
+      "min": 10,
+      "max": 200,
+      "units": "%",
+      "label": {
+        "en": "Boost level",
+        "nl": "Boost-niveau",
+        "de": "Boost-Stufe",
+        "fr": "Niveau du boost",
+        "it": "Livello boost",
+        "sv": "Boostnivå",
+        "no": "Boostnivå",
+        "es": "Nivel de boost",
+        "da": "Boostniveau",
+        "ru": "Уровень буста",
+        "pl": "Poziom boost",
+        "ko": "부스트 레벨",
+        "ar": "مستوى التعزيز"
+      }
+    },
+    {
+      "id": "boost_timeout",
+      "type": "number",
+      "value": 1800,
+      "min": 60,
+      "max": 7200,
+      "units": "s",
+      "label": {
+        "en": "Boost duration",
+        "nl": "Boost-duur",
+        "de": "Boost-Dauer",
+        "fr": "Durée du boost",
+        "it": "Durata boost",
+        "sv": "Boostens varaktighet",
+        "no": "Boostvarighet",
+        "es": "Duración del boost",
+        "da": "Boostvarighed",
+        "ru": "Длительность буста",
+        "pl": "Czas trwania boost",
+        "ko": "부스트 지속 시간",
+        "ar": "مدة التعزيز"
+      }
+    },
+    {
+      "type": "group",
+      "id": "renson_ventilation",
+      "label": {
+        "en": "Ventilation settings (on the Waves)",
+        "nl": "Ventilatie-instellingen (op de Waves)",
+        "de": "Lüftungseinstellungen (am Waves)",
+        "fr": "Réglages de ventilation (sur le Waves)",
+        "it": "Impostazioni di ventilazione (sul Waves)",
+        "sv": "Ventilationsinställningar (på Waves)",
+        "no": "Ventilasjonsinnstillinger (på Waves)",
+        "es": "Ajustes de ventilación (en el Waves)",
+        "da": "Ventilationsindstillinger (på Waves)",
+        "ru": "Настройки вентиляции (на Waves)",
+        "pl": "Ustawienia wentylacji (na Waves)",
+        "ko": "환기 설정 (Waves 기기)",
+        "ar": "إعدادات التهوية (على Waves)"
+      },
+      "children": [
+        {
+          "id": "silent_enable",
+          "type": "checkbox",
+          "value": false,
+          "label": {
+            "en": "Extra silent",
+            "nl": "Extra stil",
+            "de": "Extra leise",
+            "fr": "Extra silencieux",
+            "it": "Extra silenzioso",
+            "sv": "Extra tyst",
+            "no": "Ekstra stille",
+            "es": "Extra silencioso",
+            "da": "Ekstra stille",
+            "ru": "Особо тихий",
+            "pl": "Bardzo cichy",
+            "ko": "초저소음",
+            "ar": "هادئ جدًا"
+          },
+          "hint": {
+            "en": "Reduces the ventilation during the period below.",
+            "nl": "Vermindert de ventilatie tijdens de periode hieronder.",
+            "de": "Reduziert die Lüftung im unten angegebenen Zeitraum.",
+            "fr": "Réduit la ventilation pendant la période ci-dessous.",
+            "it": "Riduce la ventilazione nel periodo indicato sotto.",
+            "sv": "Minskar ventilationen under perioden nedan.",
+            "no": "Reduserer ventilasjonen i perioden nedenfor.",
+            "es": "Reduce la ventilación durante el periodo indicado abajo.",
+            "da": "Reducerer ventilationen i perioden nedenfor.",
+            "ru": "Снижает вентиляцию в указанный ниже период.",
+            "pl": "Zmniejsza wentylację w poniższym okresie.",
+            "ko": "아래 기간 동안 환기를 줄입니다.",
+            "ar": "يقلل التهوية خلال الفترة أدناه."
+          }
+        },
+        {
+          "id": "silent_start",
+          "type": "text",
+          "value": "23:00",
+          "label": {
+            "en": "Silent from (HH:MM)",
+            "nl": "Stil vanaf (UU:MM)",
+            "de": "Leise ab (HH:MM)",
+            "fr": "Silencieux à partir de (HH:MM)",
+            "it": "Silenzioso dalle (HH:MM)",
+            "sv": "Tyst från (HH:MM)",
+            "no": "Stille fra (TT:MM)",
+            "es": "Silencioso desde (HH:MM)",
+            "da": "Stille fra (TT:MM)",
+            "ru": "Тихо с (ЧЧ:ММ)",
+            "pl": "Cicho od (GG:MM)",
+            "ko": "저소음 시작 (HH:MM)",
+            "ar": "هادئ من (HH:MM)"
+          },
+          "hint": {
+            "en": "Applied to every day of the week.",
+            "nl": "Geldt voor elke dag van de week.",
+            "de": "Gilt für jeden Wochentag.",
+            "fr": "S’applique à tous les jours de la semaine.",
+            "it": "Vale per tutti i giorni della settimana.",
+            "sv": "Gäller alla veckans dagar.",
+            "no": "Gjelder alle ukedager.",
+            "es": "Se aplica a todos los días de la semana.",
+            "da": "Gælder alle ugens dage.",
+            "ru": "Применяется ко всем дням недели.",
+            "pl": "Dotyczy każdego dnia tygodnia.",
+            "ko": "매일 적용됩니다.",
+            "ar": "يُطبّق على كل أيام الأسبوع."
+          }
+        },
+        {
+          "id": "silent_stop",
+          "type": "text",
+          "value": "04:00",
+          "label": {
+            "en": "Silent until (HH:MM)",
+            "nl": "Stil tot (UU:MM)",
+            "de": "Leise bis (HH:MM)",
+            "fr": "Silencieux jusqu’à (HH:MM)",
+            "it": "Silenzioso fino alle (HH:MM)",
+            "sv": "Tyst till (HH:MM)",
+            "no": "Stille til (TT:MM)",
+            "es": "Silencioso hasta (HH:MM)",
+            "da": "Stille til (TT:MM)",
+            "ru": "Тихо до (ЧЧ:ММ)",
+            "pl": "Cicho do (GG:MM)",
+            "ko": "저소음 종료 (HH:MM)",
+            "ar": "هادئ حتى (HH:MM)"
+          }
+        },
+        {
+          "id": "silent_reduction",
+          "type": "number",
+          "value": 5,
+          "min": 0,
+          "max": 60,
+          "units": "%",
+          "label": {
+            "en": "Reduction level",
+            "nl": "Reductieniveau",
+            "de": "Reduktionsstufe",
+            "fr": "Niveau de réduction",
+            "it": "Livello di riduzione",
+            "sv": "Reduktionsnivå",
+            "no": "Reduksjonsnivå",
+            "es": "Nivel de reducción",
+            "da": "Reduktionsniveau",
+            "ru": "Уровень снижения",
+            "pl": "Poziom redukcji",
+            "ko": "감소 수준",
+            "ar": "مستوى التخفيض"
+          }
+        },
+        {
+          "id": "minimum_pct",
+          "type": "number",
+          "value": 10,
+          "min": 0,
+          "max": 100,
+          "units": "%",
+          "label": {
+            "en": "Minimum ventilation level",
+            "nl": "Minimaal ventilatieniveau",
+            "de": "Minimale Lüftungsstufe",
+            "fr": "Niveau de ventilation minimal",
+            "it": "Livello minimo di ventilazione",
+            "sv": "Minsta ventilationsnivå",
+            "no": "Minste ventilasjonsnivå",
+            "es": "Nivel mínimo de ventilación",
+            "da": "Minimalt ventilationsniveau",
+            "ru": "Минимальный уровень вентиляции",
+            "pl": "Minimalny poziom wentylacji",
+            "ko": "최소 환기 수준",
+            "ar": "الحد الأدنى للتهوية"
+          },
+          "hint": {
+            "en": "Percentage of the nominal air flow of this room.",
+            "nl": "Percentage van het nominale debiet van deze ruimte.",
+            "de": "Prozentsatz der Nennluftmenge dieses Raums.",
+            "fr": "Pourcentage du débit nominal de cette pièce.",
+            "it": "Percentuale della portata nominale di questa stanza.",
+            "sv": "Procent av rummets nominella luftflöde.",
+            "no": "Prosent av rommets nominelle luftmengde.",
+            "es": "Porcentaje del caudal nominal de esta estancia.",
+            "da": "Procent af rummets nominelle luftmængde.",
+            "ru": "Процент от номинального расхода воздуха этого помещения.",
+            "pl": "Procent nominalnego przepływu powietrza w tym pomieszczeniu.",
+            "ko": "이 공간의 정격 풍량 대비 백분율.",
+            "ar": "نسبة مئوية من التدفق الاسمي لهذه الغرفة."
+          }
+        },
+        {
+          "id": "breeze_enable",
+          "type": "checkbox",
+          "value": false,
+          "label": {
+            "en": "Breeze (night cooling)",
+            "nl": "Breeze (nachtkoeling)",
+            "de": "Breeze (Nachtkühlung)",
+            "fr": "Breeze (refroidissement nocturne)",
+            "it": "Breeze (raffrescamento notturno)",
+            "sv": "Breeze (nattkylning)",
+            "no": "Breeze (nattkjøling)",
+            "es": "Breeze (enfriamiento nocturno)",
+            "da": "Breeze (natkøling)",
+            "ru": "Breeze (ночное охлаждение)",
+            "pl": "Breeze (chłodzenie nocne)",
+            "ko": "Breeze (야간 냉각)",
+            "ar": "Breeze (تبريد ليلي)"
+          }
+        },
+        {
+          "id": "breeze_temp",
+          "type": "number",
+          "value": 30,
+          "min": 15,
+          "max": 40,
+          "units": "°C",
+          "label": {
+            "en": "Breeze from indoor temperature",
+            "nl": "Breeze vanaf binnentemperatuur",
+            "de": "Breeze ab Innentemperatur",
+            "fr": "Breeze à partir de la température intérieure",
+            "it": "Breeze dalla temperatura interna",
+            "sv": "Breeze från inomhustemperatur",
+            "no": "Breeze fra innetemperatur",
+            "es": "Breeze a partir de la temperatura interior",
+            "da": "Breeze fra indetemperatur",
+            "ru": "Breeze от температуры в помещении",
+            "pl": "Breeze od temperatury wewnętrznej",
+            "ko": "Breeze 실내 온도 기준",
+            "ar": "Breeze بدءًا من درجة الحرارة الداخلية"
+          }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "installation",
+      "label": {
+        "en": "Installation details",
+        "nl": "Installatiegegevens",
+        "de": "Installationsdetails",
+        "fr": "Détails de l’installation",
+        "it": "Dettagli dell’installazione",
+        "sv": "Installationsuppgifter",
+        "no": "Installasjonsdetaljer",
+        "es": "Detalles de la instalación",
+        "da": "Installationsoplysninger",
+        "ru": "Сведения об установке",
+        "pl": "Szczegóły instalacji",
+        "ko": "설치 정보",
+        "ar": "تفاصيل التركيب"
+      },
+      "children": [
+        {
+          "id": "info_product",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Product",
+            "nl": "Product",
+            "de": "Produkt",
+            "fr": "Produit",
+            "it": "Prodotto",
+            "sv": "Produkt",
+            "no": "Produkt",
+            "es": "Producto",
+            "da": "Produkt",
+            "ru": "Изделие",
+            "pl": "Produkt",
+            "ko": "제품",
+            "ar": "المنتج"
+          }
+        },
+        {
+          "id": "info_serial",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Serial number",
+            "nl": "Serienummer",
+            "de": "Seriennummer",
+            "fr": "Numéro de série",
+            "it": "Numero di serie",
+            "sv": "Serienummer",
+            "no": "Serienummer",
+            "es": "Número de serie",
+            "da": "Serienummer",
+            "ru": "Серийный номер",
+            "pl": "Numer seryjny",
+            "ko": "일련번호",
+            "ar": "الرقم التسلسلي"
+          }
+        },
+        {
+          "id": "info_warranty",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Warranty number",
+            "nl": "Garantienummer",
+            "de": "Garantienummer",
+            "fr": "Numéro de garantie",
+            "it": "Numero di garanzia",
+            "sv": "Garantinummer",
+            "no": "Garantinummer",
+            "es": "Número de garantía",
+            "da": "Garantinummer",
+            "ru": "Номер гарантии",
+            "pl": "Numer gwarancji",
+            "ko": "보증 번호",
+            "ar": "رقم الضمان"
+          }
+        },
+        {
+          "id": "info_sales_ref",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Sales reference",
+            "nl": "Verkoopreferentie",
+            "de": "Verkaufsreferenz",
+            "fr": "Référence commerciale",
+            "it": "Riferimento commerciale",
+            "sv": "Försäljningsreferens",
+            "no": "Salgsreferanse",
+            "es": "Referencia comercial",
+            "da": "Salgsreference",
+            "ru": "Артикул",
+            "pl": "Numer katalogowy",
+            "ko": "판매 참조 번호",
+            "ar": "مرجع البيع"
+          }
+        },
+        {
+          "id": "info_firmware",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Firmware",
+            "nl": "Firmware",
+            "de": "Firmware",
+            "fr": "Firmware",
+            "it": "Firmware",
+            "sv": "Firmware",
+            "no": "Firmware",
+            "es": "Firmware",
+            "da": "Firmware",
+            "ru": "Firmware",
+            "pl": "Firmware",
+            "ko": "Firmware",
+            "ar": "Firmware"
+          }
+        },
+        {
+          "id": "info_pcb",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Circuit board",
+            "nl": "Printplaat",
+            "de": "Platine",
+            "fr": "Carte électronique",
+            "it": "Scheda elettronica",
+            "sv": "Kretskort",
+            "no": "Kretskort",
+            "es": "Placa de circuito",
+            "da": "Printplade",
+            "ru": "Плата",
+            "pl": "Płytka drukowana",
+            "ko": "회로 기판",
+            "ar": "لوحة الدوائر"
+          }
+        },
+        {
+          "id": "info_room",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Room type",
+            "nl": "Ruimtetype",
+            "de": "Raumtyp",
+            "fr": "Type de pièce",
+            "it": "Tipo di stanza",
+            "sv": "Rumstyp",
+            "no": "Romtype",
+            "es": "Tipo de estancia",
+            "da": "Rumtype",
+            "ru": "Тип помещения",
+            "pl": "Typ pomieszczenia",
+            "ko": "공간 유형",
+            "ar": "نوع الغرفة"
+          }
+        },
+        {
+          "id": "info_nominal",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Nominal air flow",
+            "nl": "Nominaal debiet",
+            "de": "Nennluftmenge",
+            "fr": "Débit nominal",
+            "it": "Portata nominale",
+            "sv": "Nominellt luftflöde",
+            "no": "Nominell luftmengde",
+            "es": "Caudal nominal",
+            "da": "Nominel luftmængde",
+            "ru": "Номинальный расход",
+            "pl": "Przepływ nominalny",
+            "ko": "정격 풍량",
+            "ar": "التدفق الاسمي"
+          }
+        },
+        {
+          "id": "info_motor",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Motor",
+            "nl": "Motor",
+            "de": "Motor",
+            "fr": "Moteur",
+            "it": "Motore",
+            "sv": "Motor",
+            "no": "Motor",
+            "es": "Motor",
+            "da": "Motor",
+            "ru": "Двигатель",
+            "pl": "Silnik",
+            "ko": "모터",
+            "ar": "المحرك"
+          }
+        },
+        {
+          "id": "info_address",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Address",
+            "nl": "Adres",
+            "de": "Adresse",
+            "fr": "Adresse",
+            "it": "Indirizzo",
+            "sv": "Adress",
+            "no": "Adresse",
+            "es": "Dirección",
+            "da": "Adresse",
+            "ru": "Адрес",
+            "pl": "Adres",
+            "ko": "주소",
+            "ar": "العنوان"
+          }
+        },
+        {
+          "id": "info_uptime",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Uptime",
+            "nl": "Uptime",
+            "de": "Uptime",
+            "fr": "Uptime",
+            "it": "Uptime",
+            "sv": "Uptime",
+            "no": "Uptime",
+            "es": "Uptime",
+            "da": "Uptime",
+            "ru": "Uptime",
+            "pl": "Uptime",
+            "ko": "Uptime",
+            "ar": "Uptime"
+          }
+        },
+        {
+          "id": "info_state",
+          "type": "label",
+          "value": "",
+          "label": {
+            "en": "Device state",
+            "nl": "Toestelstatus",
+            "de": "Gerätestatus",
+            "fr": "État de l’appareil",
+            "it": "Stato del dispositivo",
+            "sv": "Enhetsstatus",
+            "no": "Enhetsstatus",
+            "es": "Estado del dispositivo",
+            "da": "Enhedsstatus",
+            "ru": "Состояние устройства",
+            "pl": "Stan urządzenia",
+            "ko": "기기 상태",
+            "ar": "حالة الجهاز"
+          }
+        }
+      ]
+    }
+  ],
+  "pair": [
+    {
+      "id": "enter_ip"
+    },
+    {
+      "id": "list_devices",
+      "template": "list_devices",
+      "navigation": {
+        "next": "add_devices"
+      }
+    },
+    {
+      "id": "add_devices",
+      "template": "add_devices"
+    }
+  ],
+  "capabilitiesOptions": {
+    "onoff": {
+      "title": {
+        "en": "Boost",
+        "nl": "Boost",
+        "de": "Boost",
+        "fr": "Boost",
+        "it": "Boost",
+        "sv": "Boost",
+        "no": "Boost",
+        "es": "Boost",
+        "da": "Boost",
+        "ru": "Boost",
+        "pl": "Boost",
+        "ko": "Boost",
+        "ar": "Boost"
+      }
+    },
+    "button.restart": {
+      "maintenanceAction": true,
+      "title": {
+        "en": "Restart device",
+        "nl": "Toestel herstarten",
+        "de": "Gerät neu starten",
+        "fr": "Redémarrer l’appareil",
+        "it": "Riavvia dispositivo",
+        "sv": "Starta om enheten",
+        "no": "Start enheten på nytt",
+        "es": "Reiniciar dispositivo",
+        "da": "Genstart enheden",
+        "ru": "Перезапустить устройство",
+        "pl": "Uruchom ponownie urządzenie",
+        "ko": "기기 재시작",
+        "ar": "إعادة تشغيل الجهاز"
+      },
+      "desc": {
+        "en": "Restarts the device. Settings are kept.",
+        "nl": "Herstart het toestel. De instellingen blijven behouden.",
+        "de": "Startet das Gerät neu. Die Einstellungen bleiben erhalten.",
+        "fr": "Redémarre l’appareil. Les réglages sont conservés.",
+        "it": "Riavvia il dispositivo. Le impostazioni vengono mantenute.",
+        "sv": "Startar om enheten. Inställningarna behålls.",
+        "no": "Starter enheten på nytt. Innstillingene beholdes.",
+        "es": "Reinicia el dispositivo. Se conservan los ajustes.",
+        "da": "Genstarter enheden. Indstillingerne bevares.",
+        "ru": "Перезапускает устройство. Настройки сохраняются.",
+        "pl": "Uruchamia ponownie urządzenie. Ustawienia zostają zachowane.",
+        "ko": "기기를 재시작합니다. 설정은 유지됩니다.",
+        "ar": "يعيد تشغيل الجهاز. يتم الاحتفاظ بالإعدادات."
+      }
+    }
+  }
+}

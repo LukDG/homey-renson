@@ -1,0 +1,39 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Comfort index",
+    "nl": "Comfortindex",
+    "de": "Komfortindex",
+    "fr": "Indice de confort",
+    "it": "Indice di comfort",
+    "sv": "Komfortindex",
+    "no": "Komfortindeks",
+    "es": "Índice de confort",
+    "da": "Komfortindeks",
+    "ru": "Индекс комфорта",
+    "pl": "Indeks komfortu",
+    "ko": "쾌적 지수",
+    "ar": "مؤشر الراحة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "units": {
+    "en": "/100",
+    "nl": "/100",
+    "de": "/100",
+    "fr": "/100",
+    "it": "/100",
+    "sv": "/100",
+    "no": "/100",
+    "es": "/100",
+    "da": "/100",
+    "ru": "/100",
+    "pl": "/100",
+    "ko": "/100",
+    "ar": "/100"
+  },
+  "decimals": 0,
+  "icon": "/assets/cap/comfort.svg",
+  "insights": true
+}

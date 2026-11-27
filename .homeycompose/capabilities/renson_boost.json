@@ -1,0 +1,53 @@
+{
+  "type": "boolean",
+  "title": {
+    "en": "Boost",
+    "nl": "Boost",
+    "de": "Boost",
+    "fr": "Boost",
+    "it": "Boost",
+    "sv": "Boost",
+    "no": "Boost",
+    "es": "Boost",
+    "da": "Boost",
+    "ru": "Boost",
+    "pl": "Boost",
+    "ko": "Boost",
+    "ar": "Boost"
+  },
+  "getable": true,
+  "setable": true,
+  "uiComponent": "toggle",
+  "icon": "/assets/cap/boost.svg",
+  "insights": true,
+  "insightsTitleTrue": {
+    "en": "Boost on",
+    "nl": "Boost aan",
+    "de": "Boost an",
+    "fr": "Boost activé",
+    "it": "Boost attivo",
+    "sv": "Boost på",
+    "no": "Boost på",
+    "es": "Boost activado",
+    "da": "Boost til",
+    "ru": "Буст вкл.",
+    "pl": "Boost wł.",
+    "ko": "부스트 켜짐",
+    "ar": "التعزيز مفعّل"
+  },
+  "insightsTitleFalse": {
+    "en": "Boost off",
+    "nl": "Boost uit",
+    "de": "Boost aus",
+    "fr": "Boost désactivé",
+    "it": "Boost disattivo",
+    "sv": "Boost av",
+    "no": "Boost av",
+    "es": "Boost desactivado",
+    "da": "Boost fra",
+    "ru": "Буст выкл.",
+    "pl": "Boost wył.",
+    "ko": "부스트 꺼짐",
+    "ar": "التعزيز متوقف"
+  }
+}

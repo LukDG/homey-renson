@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Registro",
+    "intro": "Lo que hizo la app desde el inicio, lo más reciente abajo. Solo en memoria, así que vacío tras un reinicio.",
+    "enabled": "Mantener un registro",
+    "refresh": "Actualizar",
+    "copy": "Copiar",
+    "copied": "Copiado",
+    "clear": "Borrar",
+    "confirm_clear": "¿Borrar el registro?",
+    "empty": "El registro está vacío.",
+    "size": "__size__ de __max__ usados; las líneas más antiguas se eliminan automáticamente.",
+    "links_title": "Vínculos",
+    "links_intro": "Opcional: vincula un Sense a un Waves de la misma estancia. Mientras la alarma de CO₂ del Sense esté activa, la app mantiene ese Waves en boost y lo detiene cuando el CO₂ vuelve a estar por debajo del límite.",
+    "links_none": "— sin vincular —",
+    "links_hint": "El nivel y la duración del boost vienen de los ajustes del propio Waves.",
+    "links_saved": "Guardado",
+    "links_no_sense": "Aún no se ha añadido ningún Sense."
+  },
+  "widget": {
+    "no_waves": "Aún no se ha añadido ningún Waves",
+    "no_sense": "Aún no se ha añadido ningún Sense",
+    "not_found": "Dispositivo no encontrado",
+    "temperature": "Temp.",
+    "humidity": "Humedad",
+    "rpm": "Velocidad",
+    "profile": "Perfil de ventilación",
+    "intense": "Intenso",
+    "boost_start": "Iniciar boost",
+    "boost_active": "Boost activo",
+    "boost_stop": "detener",
+    "comfort": "Índice de confort",
+    "noise": "Ruido",
+    "light": "Luz",
+    "level_low": "Bajo",
+    "level_medium": "Intermedio",
+    "level_high": "Alto",
+    "level_critical": "Crítico"
+  },
+  "pair": {
+    "title": "Añadir Renson",
+    "intro": "Introduce la dirección IP local de tu dispositivo Renson. La encontrarás en tu router.",
+    "ip": "Dirección IP",
+    "https": "Usar HTTPS (puerto 443)",
+    "search": "Buscar",
+    "empty_ip": "Introduce la dirección IP del dispositivo.",
+    "connecting": "Conectando con __ip__ ...",
+    "found": "Encontrado: __name__ (n.º de serie __serial__)",
+    "failed": "Error: __error__"
+  },
+  "error": {
+    "wrong_type": "El dispositivo en __ip__ no es un __expected__ (__type__)",
+    "unknown": "desconocido",
+    "hhmm": "__label__: usa HH:MM, por ejemplo 23:00",
+    "silent_from": "Silencioso desde",
+    "silent_until": "Silencioso hasta",
+    "nominal_unknown": "Caudal nominal desconocido, inténtalo más tarde"
+  }
+}

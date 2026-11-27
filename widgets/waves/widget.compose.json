@@ -1,0 +1,50 @@
+{
+  "name": {
+    "en": "Renson Waves",
+    "nl": "Renson Waves",
+    "de": "Renson Waves",
+    "fr": "Renson Waves",
+    "it": "Renson Waves",
+    "sv": "Renson Waves",
+    "no": "Renson Waves",
+    "es": "Renson Waves",
+    "da": "Renson Waves",
+    "ru": "Renson Waves",
+    "pl": "Renson Waves",
+    "ko": "Renson Waves",
+    "ar": "Renson Waves"
+  },
+  "height": 260,
+  "transparent": false,
+  "settings": [
+    {
+      "id": "device",
+      "type": "autocomplete",
+      "title": {
+        "en": "Waves",
+        "nl": "Waves",
+        "de": "Waves",
+        "fr": "Waves",
+        "it": "Waves",
+        "sv": "Waves",
+        "no": "Waves",
+        "es": "Waves",
+        "da": "Waves",
+        "ru": "Waves",
+        "pl": "Waves",
+        "ko": "Waves",
+        "ar": "Waves"
+      }
+    }
+  ],
+  "api": {
+    "getState": {
+      "method": "GET",
+      "path": "/state"
+    },
+    "action": {
+      "method": "POST",
+      "path": "/action"
+    }
+  }
+}

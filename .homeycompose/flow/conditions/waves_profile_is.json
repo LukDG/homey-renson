@@ -1,0 +1,114 @@
+{
+  "title": {
+    "en": "Ventilation profile is...",
+    "nl": "Ventilatieprofiel is...",
+    "de": "Lüftungsprofil ist ...",
+    "fr": "Le profil de ventilation est...",
+    "it": "Il profilo di ventilazione è...",
+    "sv": "Ventilationsprofilen är...",
+    "no": "Ventilasjonsprofilen er...",
+    "es": "El perfil de ventilación es...",
+    "da": "Ventilationsprofilen er...",
+    "ru": "Профиль вентиляции...",
+    "pl": "Profil wentylacji to...",
+    "ko": "환기 프로필이...",
+    "ar": "ملف التهوية هو..."
+  },
+  "titleFormatted": {
+    "en": "Ventilation profile !{{is|is not}} [[profile]]",
+    "nl": "Ventilatieprofiel !{{is|is niet}} [[profile]]",
+    "de": "Lüftungsprofil !{{ist|ist nicht}} [[profile]]",
+    "fr": "Le profil de ventilation !{{est|n’est pas}} [[profile]]",
+    "it": "Il profilo di ventilazione !{{è|non è}} [[profile]]",
+    "sv": "Ventilationsprofilen !{{är|är inte}} [[profile]]",
+    "no": "Ventilasjonsprofilen !{{er|er ikke}} [[profile]]",
+    "es": "El perfil de ventilación !{{es|no es}} [[profile]]",
+    "da": "Ventilationsprofilen !{{er|er ikke}} [[profile]]",
+    "ru": "Профиль вентиляции !{{—|не}} [[profile]]",
+    "pl": "Profil wentylacji !{{to|to nie}} [[profile]]",
+    "ko": "환기 프로필이 [[profile]]!{{임|이(가) 아님}}",
+    "ar": "ملف التهوية !{{هو|ليس}} [[profile]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=waves"
+    },
+    {
+      "type": "dropdown",
+      "name": "profile",
+      "title": {
+        "en": "Profile",
+        "nl": "Profiel",
+        "de": "Profil",
+        "fr": "Profil",
+        "it": "Profilo",
+        "sv": "Profil",
+        "no": "Profil",
+        "es": "Perfil",
+        "da": "Profil",
+        "ru": "Профиль",
+        "pl": "Profil",
+        "ko": "프로필",
+        "ar": "الملف"
+      },
+      "values": [
+        {
+          "id": "eco",
+          "label": {
+            "en": "Eco",
+            "nl": "Eco",
+            "de": "Eco",
+            "fr": "Eco",
+            "it": "Eco",
+            "sv": "Eco",
+            "no": "Eco",
+            "es": "Eco",
+            "da": "Eco",
+            "ru": "Eco",
+            "pl": "Eco",
+            "ko": "Eco",
+            "ar": "Eco"
+          }
+        },
+        {
+          "id": "health",
+          "label": {
+            "en": "Health",
+            "nl": "Health",
+            "de": "Health",
+            "fr": "Health",
+            "it": "Health",
+            "sv": "Health",
+            "no": "Health",
+            "es": "Health",
+            "da": "Health",
+            "ru": "Health",
+            "pl": "Health",
+            "ko": "Health",
+            "ar": "Health"
+          }
+        },
+        {
+          "id": "intense",
+          "label": {
+            "en": "Intense",
+            "nl": "Intens",
+            "de": "Intensiv",
+            "fr": "Intense",
+            "it": "Intenso",
+            "sv": "Intensiv",
+            "no": "Intensiv",
+            "es": "Intenso",
+            "da": "Intensiv",
+            "ru": "Интенсивный",
+            "pl": "Intensywny",
+            "ko": "강력",
+            "ar": "مكثف"
+          }
+        }
+      ]
+    }
+  ]
+}

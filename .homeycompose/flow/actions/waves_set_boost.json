@@ -1,0 +1,101 @@
+{
+  "title": {
+    "en": "Start boost",
+    "nl": "Start boost",
+    "de": "Boost starten",
+    "fr": "Démarrer le boost",
+    "it": "Avvia boost",
+    "sv": "Starta boost",
+    "no": "Start boost",
+    "es": "Iniciar boost",
+    "da": "Start boost",
+    "ru": "Запустить буст",
+    "pl": "Uruchom boost",
+    "ko": "부스트 시작",
+    "ar": "بدء التعزيز"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=waves"
+    },
+    {
+      "type": "range",
+      "name": "level",
+      "min": 10,
+      "max": 200,
+      "step": 5,
+      "value": 100,
+      "label": "%",
+      "labelMultiplier": 1,
+      "title": {
+        "en": "Level",
+        "nl": "Niveau",
+        "de": "Stufe",
+        "fr": "Niveau",
+        "it": "Livello",
+        "sv": "Nivå",
+        "no": "Nivå",
+        "es": "Nivel",
+        "da": "Niveau",
+        "ru": "Уровень",
+        "pl": "Poziom",
+        "ko": "레벨",
+        "ar": "المستوى"
+      }
+    },
+    {
+      "type": "number",
+      "name": "minutes",
+      "min": 1,
+      "max": 120,
+      "step": 1,
+      "placeholder": {
+        "en": "Minutes",
+        "nl": "Minuten",
+        "de": "Minuten",
+        "fr": "Minutes",
+        "it": "Minuti",
+        "sv": "Minuter",
+        "no": "Minutter",
+        "es": "Minutos",
+        "da": "Minutter",
+        "ru": "Минуты",
+        "pl": "Minuty",
+        "ko": "분",
+        "ar": "دقائق"
+      },
+      "title": {
+        "en": "Duration (min)",
+        "nl": "Duur (min)",
+        "de": "Dauer (Min.)",
+        "fr": "Durée (min)",
+        "it": "Durata (min)",
+        "sv": "Varaktighet (min)",
+        "no": "Varighet (min)",
+        "es": "Duración (min)",
+        "da": "Varighed (min)",
+        "ru": "Длительность (мин)",
+        "pl": "Czas trwania (min)",
+        "ko": "지속 시간(분)",
+        "ar": "المدة (دقيقة)"
+      }
+    }
+  ],
+  "titleFormatted": {
+    "en": "Start boost at [[level]]% for [[minutes]] minutes",
+    "nl": "Start boost op [[level]]% gedurende [[minutes]] minuten",
+    "de": "Boost mit [[level]]% für [[minutes]] Minuten starten",
+    "fr": "Démarrer le boost à [[level]]% pendant [[minutes]] minutes",
+    "it": "Avvia boost al [[level]]% per [[minutes]] minuti",
+    "sv": "Starta boost på [[level]]% i [[minutes]] minuter",
+    "no": "Start boost på [[level]]% i [[minutes]] minutter",
+    "es": "Iniciar boost al [[level]]% durante [[minutes]] minutos",
+    "da": "Start boost på [[level]]% i [[minutes]] minutter",
+    "ru": "Запустить буст [[level]]% на [[minutes]] мин",
+    "pl": "Uruchom boost [[level]]% na [[minutes]] minut",
+    "ko": "[[level]]%로 [[minutes]]분 동안 부스트 시작",
+    "ar": "بدء التعزيز بنسبة [[level]]% لمدة [[minutes]] دقيقة"
+  }
+}

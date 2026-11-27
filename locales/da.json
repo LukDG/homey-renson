@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Log",
+    "intro": "Hvad appen har gjort siden start, nyeste nederst. Kun i hukommelsen, så tom efter en genstart.",
+    "enabled": "Før log",
+    "refresh": "Opdater",
+    "copy": "Kopiér",
+    "copied": "Kopieret",
+    "clear": "Ryd",
+    "confirm_clear": "Ryd loggen?",
+    "empty": "Loggen er tom.",
+    "size": "__size__ af __max__ brugt; de ældste linjer fjernes automatisk.",
+    "links_title": "Koblinger",
+    "links_intro": "Valgfrit: kobl en Sense til en Waves i samme rum. Så længe Sensens CO₂-alarm er til, holder appen den Waves på boost og stopper boosten, når CO₂ igen er under grænsen.",
+    "links_none": "— ikke koblet —",
+    "links_hint": "Boostniveau og varighed hentes fra Waves’ egne indstillinger.",
+    "links_saved": "Gemt",
+    "links_no_sense": "Ingen Sense tilføjet endnu."
+  },
+  "widget": {
+    "no_waves": "Ingen Waves tilføjet endnu",
+    "no_sense": "Ingen Sense tilføjet endnu",
+    "not_found": "Enheden blev ikke fundet",
+    "temperature": "Temp",
+    "humidity": "Fugt",
+    "rpm": "Omdrejninger",
+    "profile": "Ventilationsprofil",
+    "intense": "Intensiv",
+    "boost_start": "Start boost",
+    "boost_active": "Boost aktiv",
+    "boost_stop": "stop",
+    "comfort": "Komfortindeks",
+    "noise": "Støj",
+    "light": "Lys",
+    "level_low": "Lavt",
+    "level_medium": "Medium",
+    "level_high": "Højt",
+    "level_critical": "Kritisk"
+  },
+  "pair": {
+    "title": "Tilføj Renson",
+    "intro": "Indtast den lokale IP-adresse på din Renson-enhed. Du finder den i din router.",
+    "ip": "IP-adresse",
+    "https": "Brug HTTPS (port 443)",
+    "search": "Søg",
+    "empty_ip": "Indtast enhedens IP-adresse.",
+    "connecting": "Forbinder til __ip__ ...",
+    "found": "Fundet: __name__ (serienummer __serial__)",
+    "failed": "Mislykkedes: __error__"
+  },
+  "error": {
+    "wrong_type": "Enheden på __ip__ er ikke en __expected__ (__type__)",
+    "unknown": "ukendt",
+    "hhmm": "__label__: brug TT:MM, for eksempel 23:00",
+    "silent_from": "Stille fra",
+    "silent_until": "Stille til",
+    "nominal_unknown": "Nominel luftmængde ukendt, prøv igen senere"
+  }
+}

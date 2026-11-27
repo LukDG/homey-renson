@@ -1,0 +1,59 @@
+{
+  "settings": {
+    "title": "Logg",
+    "intro": "Hva appen har gjort siden start, nyeste nederst. Bare i minnet, så tom etter en omstart.",
+    "enabled": "Før logg",
+    "refresh": "Oppdater",
+    "copy": "Kopier",
+    "copied": "Kopiert",
+    "clear": "Tøm",
+    "confirm_clear": "Tømme loggen?",
+    "empty": "Loggen er tom.",
+    "size": "__size__ av __max__ brukt; de eldste linjene fjernes automatisk.",
+    "links_title": "Koblinger",
+    "links_intro": "Valgfritt: koble en Sense til en Waves i samme rom. Så lenge Sensens CO₂-alarm er på, holder appen den Waves på boost og stopper boosten når CO₂ er under grensen igjen.",
+    "links_none": "— ikke koblet —",
+    "links_hint": "Boostnivå og varighet hentes fra Waves’ egne innstillinger.",
+    "links_saved": "Lagret",
+    "links_no_sense": "Ingen Sense lagt til ennå."
+  },
+  "widget": {
+    "no_waves": "Ingen Waves lagt til ennå",
+    "no_sense": "Ingen Sense lagt til ennå",
+    "not_found": "Enheten ble ikke funnet",
+    "temperature": "Temp",
+    "humidity": "Fukt",
+    "rpm": "Turtall",
+    "profile": "Ventilasjonsprofil",
+    "intense": "Intensiv",
+    "boost_start": "Start boost",
+    "boost_active": "Boost aktiv",
+    "boost_stop": "stopp",
+    "comfort": "Komfortindeks",
+    "noise": "Støy",
+    "light": "Lys",
+    "level_low": "Lavt",
+    "level_medium": "Middels",
+    "level_high": "Høyt",
+    "level_critical": "Kritisk"
+  },
+  "pair": {
+    "title": "Legg til Renson",
+    "intro": "Skriv inn den lokale IP-adressen til Renson-enheten. Du finner den i ruteren.",
+    "ip": "IP-adresse",
+    "https": "Bruk HTTPS (port 443)",
+    "search": "Søk",
+    "empty_ip": "Skriv inn enhetens IP-adresse.",
+    "connecting": "Kobler til __ip__ ...",
+    "found": "Funnet: __name__ (serienummer __serial__)",
+    "failed": "Mislyktes: __error__"
+  },
+  "error": {
+    "wrong_type": "Enheten på __ip__ er ikke en __expected__ (__type__)",
+    "unknown": "ukjent",
+    "hhmm": "__label__: bruk TT:MM, for eksempel 23:00",
+    "silent_from": "Stille fra",
+    "silent_until": "Stille til",
+    "nominal_unknown": "Nominell luftmengde ukjent, prøv igjen senere"
+  }
+}

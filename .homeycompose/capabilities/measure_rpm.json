@@ -1,0 +1,38 @@
+{
+  "type": "number",
+  "title": {
+    "en": "Fan speed",
+    "nl": "Ventilatortoerental",
+    "de": "Lüfterdrehzahl",
+    "fr": "Vitesse du ventilateur",
+    "it": "Velocità ventola",
+    "sv": "Fläkthastighet",
+    "no": "Viftehastighet",
+    "es": "Velocidad del ventilador",
+    "da": "Blæserhastighed",
+    "ru": "Скорость вентилятора",
+    "pl": "Prędkość wentylatora",
+    "ko": "팬 속도",
+    "ar": "سرعة المروحة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "units": {
+    "en": "rpm",
+    "de": "rpm",
+    "fr": "rpm",
+    "it": "rpm",
+    "sv": "rpm",
+    "no": "rpm",
+    "es": "rpm",
+    "da": "rpm",
+    "ru": "rpm",
+    "pl": "rpm",
+    "ko": "rpm",
+    "ar": "rpm"
+  },
+  "decimals": 0,
+  "icon": "/assets/cap/rpm.svg",
+  "insights": true
+}

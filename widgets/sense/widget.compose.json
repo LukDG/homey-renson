@@ -1,0 +1,46 @@
+{
+  "name": {
+    "en": "Renson Sense air quality",
+    "nl": "Renson Sense luchtkwaliteit",
+    "de": "Renson Sense Luftqualität",
+    "fr": "Qualité de l’air Renson Sense",
+    "it": "Qualità dell’aria Renson Sense",
+    "sv": "Renson Sense luftkvalitet",
+    "no": "Renson Sense luftkvalitet",
+    "es": "Calidad del aire Renson Sense",
+    "da": "Renson Sense luftkvalitet",
+    "ru": "Качество воздуха Renson Sense",
+    "pl": "Jakość powietrza Renson Sense",
+    "ko": "Renson Sense 공기질",
+    "ar": "جودة الهواء Renson Sense"
+  },
+  "height": 330,
+  "transparent": false,
+  "settings": [
+    {
+      "id": "device",
+      "type": "autocomplete",
+      "title": {
+        "en": "Sense",
+        "nl": "Sense",
+        "de": "Sense",
+        "fr": "Sense",
+        "it": "Sense",
+        "sv": "Sense",
+        "no": "Sense",
+        "es": "Sense",
+        "da": "Sense",
+        "ru": "Sense",
+        "pl": "Sense",
+        "ko": "Sense",
+        "ar": "Sense"
+      }
+    }
+  ],
+  "api": {
+    "getState": {
+      "method": "GET",
+      "path": "/state"
+    }
+  }
+}

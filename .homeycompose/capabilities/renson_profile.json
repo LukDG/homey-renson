@@ -1,0 +1,78 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "Ventilation profile",
+    "nl": "Ventilatieprofiel",
+    "de": "Lüftungsprofil",
+    "fr": "Profil de ventilation",
+    "it": "Profilo di ventilazione",
+    "sv": "Ventilationsprofil",
+    "no": "Ventilasjonsprofil",
+    "es": "Perfil de ventilación",
+    "da": "Ventilationsprofil",
+    "ru": "Профиль вентиляции",
+    "pl": "Profil wentylacji",
+    "ko": "환기 프로필",
+    "ar": "ملف التهوية"
+  },
+  "getable": true,
+  "setable": true,
+  "uiComponent": "picker",
+  "icon": "/assets/cap/flow.svg",
+  "values": [
+    {
+      "id": "eco",
+      "title": {
+        "en": "Eco",
+        "nl": "Eco",
+        "de": "Eco",
+        "fr": "Eco",
+        "it": "Eco",
+        "sv": "Eco",
+        "no": "Eco",
+        "es": "Eco",
+        "da": "Eco",
+        "ru": "Eco",
+        "pl": "Eco",
+        "ko": "Eco",
+        "ar": "Eco"
+      }
+    },
+    {
+      "id": "health",
+      "title": {
+        "en": "Health",
+        "nl": "Health",
+        "de": "Health",
+        "fr": "Health",
+        "it": "Health",
+        "sv": "Health",
+        "no": "Health",
+        "es": "Health",
+        "da": "Health",
+        "ru": "Health",
+        "pl": "Health",
+        "ko": "Health",
+        "ar": "Health"
+      }
+    },
+    {
+      "id": "intense",
+      "title": {
+        "en": "Intense",
+        "nl": "Intens",
+        "de": "Intensiv",
+        "fr": "Intense",
+        "it": "Intenso",
+        "sv": "Intensiv",
+        "no": "Intensiv",
+        "es": "Intenso",
+        "da": "Intensiv",
+        "ru": "Интенсивный",
+        "pl": "Intensywny",
+        "ko": "강력",
+        "ar": "مكثف"
+      }
+    }
+  ]
+}
