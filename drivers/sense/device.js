@@ -2,12 +2,18 @@
 const Homey = require('homey');
 const RensonApi = require('../../lib/RensonApi');
 const { readInstall, applyInstall } = require('../../lib/Install');
+const { applyQuality } = require('../../lib/Quality');
 
 class SenseDevice extends Homey.Device {
   async onInit() {
     const { ip, useHttps } = this.getSettings();
     this.api = new RensonApi(ip, { useHttps: !!useHttps });
-    for (const cap of ['level_co2', 'alarm_co2']) {
+    if (this.hasCapability('measure_voc_raw')) await this.removeCapability('measure_voc_raw').catch(this.error);
+    // CO2 limits: old EN 16798 defaults -> limits from the Renson app (900 / 1300), plus Homey's extra 'critical'
+    if (this.getSetting('co2_medium') === 950 && this.getSetting('co2_high') === 1200 && this.getSetting('co2_critical') === 1750) {
+      await this.setSettings({ co2_medium: 900, co2_high: 1300, co2_critical: 2000 }).catch(this.error);
+    }
+    for (const cap of ['level_co2', 'alarm_co2', 'measure_voc']) {
       if (!this.hasCapability(cap)) await this.addCapability(cap).catch(this.error);
     }
     if (!this.hasCapability('button.restart')) await this.addCapability('button.restart').catch(this.error);
@@ -47,7 +53,8 @@ class SenseDevice extends Homey.Device {
       await this._applyCo2Level(s.co2.concentration);
     if (s.temp && 'temperature' in s.temp) await this._set('measure_temperature', s.temp.temperature);
     if (s.rh && 'humidity' in s.rh) await this._set('measure_humidity', s.rh.humidity);
-    if (s.avoc && 'raw' in s.avoc) await this._set('measure_voc_raw', s.avoc.raw);
+    const voc = s.avoc && 'voc_calc_embedded' in s.avoc ? s.avoc.voc_calc_embedded : null;
+    if (voc !== null) await this._set('measure_voc', Math.round(voc));
     if (s.light && 'lux' in s.light && s.light.lux >= 0) await this._set('measure_luminance', Math.round(s.light.lux));
     if (s.sound && 'average_level' in s.sound) await this._set('measure_noise', s.sound.average_level);
 
@@ -62,6 +69,14 @@ class SenseDevice extends Homey.Device {
       }
     }
     if (comfort !== undefined) await this._set('measure_comfort', comfort);
+    await applyQuality(this, 'sense', {
+      rh: s.rh ? s.rh.humidity : null,
+      temp: s.temp ? s.temp.temperature : null,
+      voc,
+      light: s.light && s.light.lux >= 0 ? s.light.lux : null,
+      sound: s.sound ? s.sound.average_level : null,
+      comfort: comfort === undefined ? null : comfort,
+    }).catch((e) => this.error(`kwaliteit mislukt: ${e.message}`));
   }
 
   /** On connection loss, find the device again on the LAN by serial and update its IP. */
@@ -99,11 +114,11 @@ class SenseDevice extends Homey.Device {
     this.setUnavailable(err.message).catch(this.error);
   }
 
-  /** CO2 level per EN 16798 categories (I <950, II <1200, III <1750, IV above). Thresholds in settings. */
+  /** CO2 level with the Renson app limits (low <900, medium <1300, high, extra critical). Thresholds in settings. */
   async _applyCo2Level(ppm) {
-    const medium = this.getSetting('co2_medium') || 950;
-    const high = this.getSetting('co2_high') || 1200;
-    const critical = this.getSetting('co2_critical') || 1750;
+    const medium = this.getSetting('co2_medium') || 900;
+    const high = this.getSetting('co2_high') || 1300;
+    const critical = this.getSetting('co2_critical') || 2000;
     let level = 'low';
     if (ppm >= critical) level = 'critical';
     else if (ppm >= high) level = 'high';

@@ -4,6 +4,9 @@ const RensonApi = require('../../lib/RensonApi');
 
 class SenseDriver extends Homey.Driver {
   async onInit() {
+    this.homey.flow.getConditionCard('sense_quality_is').registerRunListener(async (args) => (
+      args.device.getCapabilityValue(`renson_quality_${args.sensor}`) === args.level
+    ));
     this.homey.flow.getActionCard('sense_restart').registerRunListener(async (args) => args.device.restartDevice());
   }
 

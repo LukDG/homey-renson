@@ -1,0 +1,78 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "Light – quality",
+    "nl": "Licht – kwaliteit",
+    "de": "Licht – Qualität",
+    "fr": "Lumière – qualité",
+    "it": "Luce – qualità",
+    "sv": "Ljus – kvalitet",
+    "no": "Lys – kvalitet",
+    "es": "Luz – calidad",
+    "da": "Lys – kvalitet",
+    "ru": "Свет – качество",
+    "pl": "Światło – jakość",
+    "ko": "조도 품질",
+    "ar": "الإضاءة – الجودة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/cap/comfort.svg",
+  "values": [
+    {
+      "id": "good",
+      "title": {
+        "en": "Good",
+        "nl": "Goed",
+        "de": "Gut",
+        "fr": "Bon",
+        "it": "Buono",
+        "sv": "Bra",
+        "no": "Bra",
+        "es": "Bueno",
+        "da": "God",
+        "ru": "Хорошо",
+        "pl": "Dobry",
+        "ko": "좋음",
+        "ar": "جيد"
+      }
+    },
+    {
+      "id": "medium",
+      "title": {
+        "en": "Medium",
+        "nl": "Medium",
+        "de": "Mittel",
+        "fr": "Moyen",
+        "it": "Medio",
+        "sv": "Medel",
+        "no": "Middels",
+        "es": "Medio",
+        "da": "Middel",
+        "ru": "Средний",
+        "pl": "Średni",
+        "ko": "보통",
+        "ar": "متوسط"
+      }
+    },
+    {
+      "id": "high",
+      "title": {
+        "en": "High",
+        "nl": "Hoog",
+        "de": "Hoch",
+        "fr": "Élevé",
+        "it": "Alto",
+        "sv": "Hög",
+        "no": "Høy",
+        "es": "Alto",
+        "da": "Høj",
+        "ru": "Высокий",
+        "pl": "Wysoki",
+        "ko": "높음",
+        "ar": "مرتفع"
+      }
+    }
+  ]
+}

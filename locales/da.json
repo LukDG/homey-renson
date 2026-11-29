@@ -15,7 +15,15 @@
     "links_none": "— ikke koblet —",
     "links_hint": "Boostniveau og varighed hentes fra Waves’ egne indstillinger.",
     "links_saved": "Gemt",
-    "links_no_sense": "Ingen Sense tilføjet endnu."
+    "links_no_sense": "Ingen Sense tilføjet endnu.",
+    "tab_devices": "Enheder",
+    "tab_settings": "Indstillinger",
+    "devices_none": "Ingen enheder tilføjet endnu.",
+    "online": "Online",
+    "offline": "Offline",
+    "on": "Til",
+    "off": "Fra",
+    "flow": "Luftmængde"
   },
   "widget": {
     "no_waves": "Ingen Waves tilføjet endnu",
@@ -55,5 +63,23 @@
     "silent_from": "Stille fra",
     "silent_until": "Stille til",
     "nominal_unknown": "Nominel luftmængde ukendt, prøv igen senere"
+  },
+  "quality": {
+    "sensor_rh": "Fugt",
+    "sensor_temp": "Temperatur",
+    "sensor_voc": "VOC",
+    "sensor_light": "Lys",
+    "sensor_sound": "Støj",
+    "sensor_comfort": "Komfortindeks",
+    "level_too_low": "For lav",
+    "level_medium_low": "Middel lav",
+    "level_normal": "Normal",
+    "level_medium_high": "Middel høj",
+    "level_too_high": "For høj",
+    "level_low": "Lav",
+    "level_medium": "Middel",
+    "level_high": "Høj",
+    "level_good": "God",
+    "level_bad": "Dårlig"
   }
 }

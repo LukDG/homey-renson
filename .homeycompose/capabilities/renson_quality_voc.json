@@ -1,0 +1,78 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "VOC – quality",
+    "nl": "VOC – kwaliteit",
+    "de": "VOC – Qualität",
+    "fr": "COV – qualité",
+    "it": "COV – qualità",
+    "sv": "VOC – kvalitet",
+    "no": "VOC – kvalitet",
+    "es": "COV – calidad",
+    "da": "VOC – kvalitet",
+    "ru": "ЛОС – качество",
+    "pl": "LZO – jakość",
+    "ko": "VOC 품질",
+    "ar": "المركبات العضوية المتطايرة – الجودة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/cap/voc.svg",
+  "values": [
+    {
+      "id": "low",
+      "title": {
+        "en": "Low",
+        "nl": "Laag",
+        "de": "Niedrig",
+        "fr": "Faible",
+        "it": "Basso",
+        "sv": "Låg",
+        "no": "Lav",
+        "es": "Bajo",
+        "da": "Lav",
+        "ru": "Низкий",
+        "pl": "Niski",
+        "ko": "낮음",
+        "ar": "منخفض"
+      }
+    },
+    {
+      "id": "medium",
+      "title": {
+        "en": "Medium",
+        "nl": "Medium",
+        "de": "Mittel",
+        "fr": "Moyen",
+        "it": "Medio",
+        "sv": "Medel",
+        "no": "Middels",
+        "es": "Medio",
+        "da": "Middel",
+        "ru": "Средний",
+        "pl": "Średni",
+        "ko": "보통",
+        "ar": "متوسط"
+      }
+    },
+    {
+      "id": "high",
+      "title": {
+        "en": "High",
+        "nl": "Hoog",
+        "de": "Hoch",
+        "fr": "Élevé",
+        "it": "Alto",
+        "sv": "Hög",
+        "no": "Høy",
+        "es": "Alto",
+        "da": "Høj",
+        "ru": "Высокий",
+        "pl": "Wysoki",
+        "ko": "높음",
+        "ar": "مرتفع"
+      }
+    }
+  ]
+}

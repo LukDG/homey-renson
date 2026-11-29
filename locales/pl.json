@@ -15,7 +15,15 @@
     "links_none": "— niepowiązany —",
     "links_hint": "Poziom i czas trwania boost pochodzą z ustawień Waves.",
     "links_saved": "Zapisano",
-    "links_no_sense": "Nie dodano jeszcze Sense."
+    "links_no_sense": "Nie dodano jeszcze Sense.",
+    "tab_devices": "Urządzenia",
+    "tab_settings": "Ustawienia",
+    "devices_none": "Nie dodano jeszcze urządzeń.",
+    "online": "Online",
+    "offline": "Offline",
+    "on": "Wł.",
+    "off": "Wył.",
+    "flow": "Przepływ powietrza"
   },
   "widget": {
     "no_waves": "Nie dodano jeszcze Waves",
@@ -55,5 +63,23 @@
     "silent_from": "Cicho od",
     "silent_until": "Cicho do",
     "nominal_unknown": "Nieznany przepływ nominalny, spróbuj ponownie później"
+  },
+  "quality": {
+    "sensor_rh": "Wilgotność",
+    "sensor_temp": "Temperatura",
+    "sensor_voc": "LZO",
+    "sensor_light": "Światło",
+    "sensor_sound": "Hałas",
+    "sensor_comfort": "Indeks komfortu",
+    "level_too_low": "Za nisko",
+    "level_medium_low": "Średnio niski",
+    "level_normal": "Normalny",
+    "level_medium_high": "Średnio wysoki",
+    "level_too_high": "Za wysoko",
+    "level_low": "Niski",
+    "level_medium": "Średni",
+    "level_high": "Wysoki",
+    "level_good": "Dobry",
+    "level_bad": "Zły"
   }
 }

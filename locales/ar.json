@@ -15,7 +15,15 @@
     "links_none": "— غير مرتبط —",
     "links_hint": "يأتي مستوى التعزيز ومدته من إعدادات Waves نفسه.",
     "links_saved": "تم الحفظ",
-    "links_no_sense": "لم تتم إضافة أي Sense بعد."
+    "links_no_sense": "لم تتم إضافة أي Sense بعد.",
+    "tab_devices": "الأجهزة",
+    "tab_settings": "الإعدادات",
+    "devices_none": "لم تتم إضافة أي أجهزة بعد.",
+    "online": "متصل",
+    "offline": "غير متصل",
+    "on": "مفعّل",
+    "off": "متوقف",
+    "flow": "تدفق الهواء"
   },
   "widget": {
     "no_waves": "لم تتم إضافة أي Waves بعد",
@@ -55,5 +63,23 @@
     "silent_from": "هادئ من",
     "silent_until": "هادئ حتى",
     "nominal_unknown": "التدفق الاسمي غير معروف، حاول مرة أخرى لاحقًا"
+  },
+  "quality": {
+    "sensor_rh": "الرطوبة",
+    "sensor_temp": "درجة الحرارة",
+    "sensor_voc": "المركبات العضوية المتطايرة",
+    "sensor_light": "الإضاءة",
+    "sensor_sound": "الضوضاء",
+    "sensor_comfort": "مؤشر الراحة",
+    "level_too_low": "منخفض جدًا",
+    "level_medium_low": "منخفض قليلًا",
+    "level_normal": "طبيعي",
+    "level_medium_high": "مرتفع قليلًا",
+    "level_too_high": "مرتفع جدًا",
+    "level_low": "منخفض",
+    "level_medium": "متوسط",
+    "level_high": "مرتفع",
+    "level_good": "جيد",
+    "level_bad": "سيئ"
   }
 }

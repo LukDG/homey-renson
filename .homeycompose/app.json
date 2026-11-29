@@ -1,6 +1,6 @@
 {
   "id": "be.lukdg.renson",
-  "version": "2026.1127.0",
+  "version": "2026.1129.2",
   "compatibility": ">=12.3.0",
   "sdk": 3,
   "platforms": [
@@ -51,6 +51,10 @@
     "xlarge": "/assets/images/xlarge.png"
   },
   "api": {
+    "getStatus": {
+      "method": "GET",
+      "path": "/status"
+    },
     "getLog": {
       "method": "GET",
       "path": "/log"

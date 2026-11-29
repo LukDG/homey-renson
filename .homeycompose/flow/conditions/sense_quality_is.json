@@ -1,0 +1,369 @@
+{
+  "title": {
+    "en": "Quality of a sensor is...",
+    "nl": "Kwaliteit van een sensor is...",
+    "de": "Qualität eines Sensors ist ...",
+    "fr": "La qualité d’un capteur est...",
+    "it": "La qualità di un sensore è...",
+    "sv": "Kvaliteten för en sensor är...",
+    "no": "Kvaliteten for en sensor er...",
+    "es": "La calidad de un sensor es...",
+    "da": "Kvaliteten for en sensor er...",
+    "ru": "Качество датчика...",
+    "pl": "Jakość czujnika to...",
+    "ko": "센서 품질이...",
+    "ar": "جودة المستشعر هي..."
+  },
+  "titleFormatted": {
+    "en": "Quality of [[sensor]] !{{is|is not}} [[level]]",
+    "nl": "Kwaliteit van [[sensor]] !{{is|is niet}} [[level]]",
+    "de": "Qualität von [[sensor]] !{{ist|ist nicht}} [[level]]",
+    "fr": "La qualité de [[sensor]] !{{est|n’est pas}} [[level]]",
+    "it": "La qualità di [[sensor]] !{{è|non è}} [[level]]",
+    "sv": "Kvaliteten för [[sensor]] !{{är|är inte}} [[level]]",
+    "no": "Kvaliteten for [[sensor]] !{{er|er ikke}} [[level]]",
+    "es": "La calidad de [[sensor]] !{{es|no es}} [[level]]",
+    "da": "Kvaliteten for [[sensor]] !{{er|er ikke}} [[level]]",
+    "ru": "Качество [[sensor]] !{{—|не}} [[level]]",
+    "pl": "Jakość [[sensor]] !{{to|to nie}} [[level]]",
+    "ko": "[[sensor]] 품질이 [[level]]!{{임|이(가) 아님}}",
+    "ar": "جودة [[sensor]] !{{هي|ليست}} [[level]]"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=sense"
+    },
+    {
+      "type": "dropdown",
+      "name": "sensor",
+      "title": {
+        "en": "Sensor",
+        "nl": "Sensor",
+        "de": "Sensor",
+        "fr": "Capteur",
+        "it": "Sensore",
+        "sv": "Sensor",
+        "no": "Sensor",
+        "es": "Sensor",
+        "da": "Sensor",
+        "ru": "Датчик",
+        "pl": "Czujnik",
+        "ko": "센서",
+        "ar": "المستشعر"
+      },
+      "values": [
+        {
+          "id": "rh",
+          "label": {
+            "en": "Humidity",
+            "nl": "Vocht",
+            "de": "Feuchte",
+            "fr": "Humidité",
+            "it": "Umidità",
+            "sv": "Fukt",
+            "no": "Fukt",
+            "es": "Humedad",
+            "da": "Fugt",
+            "ru": "Влажность",
+            "pl": "Wilgotność",
+            "ko": "습도",
+            "ar": "الرطوبة"
+          }
+        },
+        {
+          "id": "temp",
+          "label": {
+            "en": "Temperature",
+            "nl": "Temperatuur",
+            "de": "Temperatur",
+            "fr": "Température",
+            "it": "Temperatura",
+            "sv": "Temperatur",
+            "no": "Temperatur",
+            "es": "Temperatura",
+            "da": "Temperatur",
+            "ru": "Температура",
+            "pl": "Temperatura",
+            "ko": "온도",
+            "ar": "درجة الحرارة"
+          }
+        },
+        {
+          "id": "voc",
+          "label": {
+            "en": "VOC",
+            "nl": "VOC",
+            "de": "VOC",
+            "fr": "COV",
+            "it": "COV",
+            "sv": "VOC",
+            "no": "VOC",
+            "es": "COV",
+            "da": "VOC",
+            "ru": "ЛОС",
+            "pl": "LZO",
+            "ko": "VOC",
+            "ar": "المركبات العضوية المتطايرة"
+          }
+        },
+        {
+          "id": "light",
+          "label": {
+            "en": "Light",
+            "nl": "Licht",
+            "de": "Licht",
+            "fr": "Lumière",
+            "it": "Luce",
+            "sv": "Ljus",
+            "no": "Lys",
+            "es": "Luz",
+            "da": "Lys",
+            "ru": "Свет",
+            "pl": "Światło",
+            "ko": "조도",
+            "ar": "الإضاءة"
+          }
+        },
+        {
+          "id": "sound",
+          "label": {
+            "en": "Noise",
+            "nl": "Geluid",
+            "de": "Lautstärke",
+            "fr": "Bruit",
+            "it": "Rumore",
+            "sv": "Ljud",
+            "no": "Støy",
+            "es": "Ruido",
+            "da": "Støj",
+            "ru": "Шум",
+            "pl": "Hałas",
+            "ko": "소음",
+            "ar": "الضوضاء"
+          }
+        },
+        {
+          "id": "comfort",
+          "label": {
+            "en": "Comfort index",
+            "nl": "Comfortindex",
+            "de": "Komfortindex",
+            "fr": "Indice de confort",
+            "it": "Indice di comfort",
+            "sv": "Komfortindex",
+            "no": "Komfortindeks",
+            "es": "Índice de confort",
+            "da": "Komfortindeks",
+            "ru": "Индекс комфорта",
+            "pl": "Indeks komfortu",
+            "ko": "쾌적 지수",
+            "ar": "مؤشر الراحة"
+          }
+        }
+      ]
+    },
+    {
+      "type": "dropdown",
+      "name": "level",
+      "title": {
+        "en": "Quality",
+        "nl": "Kwaliteit",
+        "de": "Qualität",
+        "fr": "Qualité",
+        "it": "Qualità",
+        "sv": "Kvalitet",
+        "no": "Kvalitet",
+        "es": "Calidad",
+        "da": "Kvalitet",
+        "ru": "Качество",
+        "pl": "Jakość",
+        "ko": "품질",
+        "ar": "الجودة"
+      },
+      "values": [
+        {
+          "id": "too_low",
+          "label": {
+            "en": "Too low",
+            "nl": "Te laag",
+            "de": "Zu niedrig",
+            "fr": "Trop bas",
+            "it": "Troppo basso",
+            "sv": "För låg",
+            "no": "For lav",
+            "es": "Demasiado bajo",
+            "da": "For lav",
+            "ru": "Слишком низко",
+            "pl": "Za nisko",
+            "ko": "너무 낮음",
+            "ar": "منخفض جدًا"
+          }
+        },
+        {
+          "id": "medium_low",
+          "label": {
+            "en": "Medium low",
+            "nl": "Medium laag",
+            "de": "Mittel niedrig",
+            "fr": "Moyen bas",
+            "it": "Medio basso",
+            "sv": "Medel låg",
+            "no": "Middels lav",
+            "es": "Medio bajo",
+            "da": "Middel lav",
+            "ru": "Ниже нормы",
+            "pl": "Średnio niski",
+            "ko": "다소 낮음",
+            "ar": "منخفض قليلًا"
+          }
+        },
+        {
+          "id": "normal",
+          "label": {
+            "en": "Normal",
+            "nl": "Normaal",
+            "de": "Normal",
+            "fr": "Normal",
+            "it": "Normale",
+            "sv": "Normal",
+            "no": "Normal",
+            "es": "Normal",
+            "da": "Normal",
+            "ru": "Норма",
+            "pl": "Normalny",
+            "ko": "정상",
+            "ar": "طبيعي"
+          }
+        },
+        {
+          "id": "medium_high",
+          "label": {
+            "en": "Medium high",
+            "nl": "Medium hoog",
+            "de": "Mittel hoch",
+            "fr": "Moyen haut",
+            "it": "Medio alto",
+            "sv": "Medel hög",
+            "no": "Middels høy",
+            "es": "Medio alto",
+            "da": "Middel høj",
+            "ru": "Выше нормы",
+            "pl": "Średnio wysoki",
+            "ko": "다소 높음",
+            "ar": "مرتفع قليلًا"
+          }
+        },
+        {
+          "id": "too_high",
+          "label": {
+            "en": "Too high",
+            "nl": "Te hoog",
+            "de": "Zu hoch",
+            "fr": "Trop haut",
+            "it": "Troppo alto",
+            "sv": "För hög",
+            "no": "For høy",
+            "es": "Demasiado alto",
+            "da": "For høj",
+            "ru": "Слишком высоко",
+            "pl": "Za wysoko",
+            "ko": "너무 높음",
+            "ar": "مرتفع جدًا"
+          }
+        },
+        {
+          "id": "low",
+          "label": {
+            "en": "Low",
+            "nl": "Laag",
+            "de": "Niedrig",
+            "fr": "Faible",
+            "it": "Basso",
+            "sv": "Låg",
+            "no": "Lav",
+            "es": "Bajo",
+            "da": "Lav",
+            "ru": "Низкий",
+            "pl": "Niski",
+            "ko": "낮음",
+            "ar": "منخفض"
+          }
+        },
+        {
+          "id": "medium",
+          "label": {
+            "en": "Medium",
+            "nl": "Medium",
+            "de": "Mittel",
+            "fr": "Moyen",
+            "it": "Medio",
+            "sv": "Medel",
+            "no": "Middels",
+            "es": "Medio",
+            "da": "Middel",
+            "ru": "Средний",
+            "pl": "Średni",
+            "ko": "보통",
+            "ar": "متوسط"
+          }
+        },
+        {
+          "id": "high",
+          "label": {
+            "en": "High",
+            "nl": "Hoog",
+            "de": "Hoch",
+            "fr": "Élevé",
+            "it": "Alto",
+            "sv": "Hög",
+            "no": "Høy",
+            "es": "Alto",
+            "da": "Høj",
+            "ru": "Высокий",
+            "pl": "Wysoki",
+            "ko": "높음",
+            "ar": "مرتفع"
+          }
+        },
+        {
+          "id": "good",
+          "label": {
+            "en": "Good",
+            "nl": "Goed",
+            "de": "Gut",
+            "fr": "Bon",
+            "it": "Buono",
+            "sv": "Bra",
+            "no": "Bra",
+            "es": "Bueno",
+            "da": "God",
+            "ru": "Хорошо",
+            "pl": "Dobry",
+            "ko": "좋음",
+            "ar": "جيد"
+          }
+        },
+        {
+          "id": "bad",
+          "label": {
+            "en": "Bad",
+            "nl": "Slecht",
+            "de": "Schlecht",
+            "fr": "Mauvais",
+            "it": "Scarso",
+            "sv": "Dålig",
+            "no": "Dårlig",
+            "es": "Malo",
+            "da": "Dårlig",
+            "ru": "Плохо",
+            "pl": "Zły",
+            "ko": "나쁨",
+            "ar": "سيئ"
+          }
+        }
+      ]
+    }
+  ]
+}

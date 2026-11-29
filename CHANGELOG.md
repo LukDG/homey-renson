@@ -1,5 +1,22 @@
 # Changelog
 
+## 2026.1129.2 — 2026-11-29
+- Tabblad **Toestellen** op de instellingenpagina toont nu het kwaliteitsniveau naast elke waarde, als gekleurd label in de Renson-kleuren (blauw = goed, oranje = matig, rood = slecht).
+- Sense-kaart toont nu ook VOC, licht en geluid.
+- CO₂-niveau in het overzicht gebruikt dezelfde Renson-kleuren.
+
+## 2026.1129.1 — 2026-11-29
+- Kwaliteitsniveau per sensor met de grenzen uit de info-pop-ups van de Renson-app, per toestel instelbaar:
+  - Waves: vocht (20/30/70/80 %) en temperatuur (18/20/27/28 °C), elk in 5 klassen.
+  - Sense: vocht (20/25/60/70 %), temperatuur (18/20/27/28 °C), VOC (1250/2000), licht (6500/30000 lux), geluid (75/85 dB), comfortindex (60/80).
+- Infoteksten van de Renson-app als tip (ⓘ) bij de grenswaarden, in alle 13 talen (nl/en/de/fr/ru officieel uit de app).
+- Flow-kaarten: "Kwaliteit van een sensor veranderd" en "Kwaliteit van [sensor] is [niveau]".
+- Sense: CO₂-niveau gebruikt nu de grenzen van de Renson-app (laag <900, gemiddeld 900–1300, hoog vanaf 1300 ppm, alarm vanaf 1300); "kritiek" (2000) blijft als extra Homey-trap. Bestaande toestellen met de oude standaardwaarden worden automatisch omgezet.
+- Sense: VOC is nu de door het toestel berekende waarde (zoals in de Renson-app) in plaats van de ruwe sensorwaarde.
+
+## 2026.1129.0 — 2026-11-29
+- Instellingenpagina van de app opgedeeld in tabs, zoals bij de Noxon-app: **Toestellen** (nieuw statusoverzicht van alle Waves en Sense met online-status, kernwaarden en firmware), **Koppelingen**, **Instellingen** (logboek aan/uit) en **Logboek**.
+
 ## 2026.1127.0 — 2026-11-27
 - Boostniveau van de Waves instelbaar tot 200% (toestelinstelling en Flow-kaart); was 120%.
 

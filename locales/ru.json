@@ -15,7 +15,15 @@
     "links_none": "— не связано —",
     "links_hint": "Уровень и длительность буста берутся из настроек самого Waves.",
     "links_saved": "Сохранено",
-    "links_no_sense": "Sense ещё не добавлен."
+    "links_no_sense": "Sense ещё не добавлен.",
+    "tab_devices": "Устройства",
+    "tab_settings": "Настройки",
+    "devices_none": "Устройства ещё не добавлены.",
+    "online": "В сети",
+    "offline": "Не в сети",
+    "on": "Вкл.",
+    "off": "Выкл.",
+    "flow": "Расход воздуха"
   },
   "widget": {
     "no_waves": "Waves ещё не добавлен",
@@ -55,5 +63,23 @@
     "silent_from": "Тихо с",
     "silent_until": "Тихо до",
     "nominal_unknown": "Номинальный расход неизвестен, повторите позже"
+  },
+  "quality": {
+    "sensor_rh": "Влажность",
+    "sensor_temp": "Температура",
+    "sensor_voc": "ЛОС",
+    "sensor_light": "Свет",
+    "sensor_sound": "Шум",
+    "sensor_comfort": "Индекс комфорта",
+    "level_too_low": "Слишком низко",
+    "level_medium_low": "Ниже нормы",
+    "level_normal": "Норма",
+    "level_medium_high": "Выше нормы",
+    "level_too_high": "Слишком высоко",
+    "level_low": "Низкий",
+    "level_medium": "Средний",
+    "level_high": "Высокий",
+    "level_good": "Хорошо",
+    "level_bad": "Плохо"
   }
 }

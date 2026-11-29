@@ -1,0 +1,114 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "Temperature – quality",
+    "nl": "Temperatuur – kwaliteit",
+    "de": "Temperatur – Qualität",
+    "fr": "Température – qualité",
+    "it": "Temperatura – qualità",
+    "sv": "Temperatur – kvalitet",
+    "no": "Temperatur – kvalitet",
+    "es": "Temperatura – calidad",
+    "da": "Temperatur – kvalitet",
+    "ru": "Температура – качество",
+    "pl": "Temperatura – jakość",
+    "ko": "온도 품질",
+    "ar": "درجة الحرارة – الجودة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/cap/comfort.svg",
+  "values": [
+    {
+      "id": "too_low",
+      "title": {
+        "en": "Too low",
+        "nl": "Te laag",
+        "de": "Zu niedrig",
+        "fr": "Trop bas",
+        "it": "Troppo basso",
+        "sv": "För låg",
+        "no": "For lav",
+        "es": "Demasiado bajo",
+        "da": "For lav",
+        "ru": "Слишком низко",
+        "pl": "Za nisko",
+        "ko": "너무 낮음",
+        "ar": "منخفض جدًا"
+      }
+    },
+    {
+      "id": "medium_low",
+      "title": {
+        "en": "Medium low",
+        "nl": "Medium laag",
+        "de": "Mittel niedrig",
+        "fr": "Moyen bas",
+        "it": "Medio basso",
+        "sv": "Medel låg",
+        "no": "Middels lav",
+        "es": "Medio bajo",
+        "da": "Middel lav",
+        "ru": "Ниже нормы",
+        "pl": "Średnio niski",
+        "ko": "다소 낮음",
+        "ar": "منخفض قليلًا"
+      }
+    },
+    {
+      "id": "normal",
+      "title": {
+        "en": "Normal",
+        "nl": "Normaal",
+        "de": "Normal",
+        "fr": "Normal",
+        "it": "Normale",
+        "sv": "Normal",
+        "no": "Normal",
+        "es": "Normal",
+        "da": "Normal",
+        "ru": "Норма",
+        "pl": "Normalny",
+        "ko": "정상",
+        "ar": "طبيعي"
+      }
+    },
+    {
+      "id": "medium_high",
+      "title": {
+        "en": "Medium high",
+        "nl": "Medium hoog",
+        "de": "Mittel hoch",
+        "fr": "Moyen haut",
+        "it": "Medio alto",
+        "sv": "Medel hög",
+        "no": "Middels høy",
+        "es": "Medio alto",
+        "da": "Middel høj",
+        "ru": "Выше нормы",
+        "pl": "Średnio wysoki",
+        "ko": "다소 높음",
+        "ar": "مرتفع قليلًا"
+      }
+    },
+    {
+      "id": "too_high",
+      "title": {
+        "en": "Too high",
+        "nl": "Te hoog",
+        "de": "Zu hoch",
+        "fr": "Trop haut",
+        "it": "Troppo alto",
+        "sv": "För hög",
+        "no": "For høy",
+        "es": "Demasiado alto",
+        "da": "For høj",
+        "ru": "Слишком высоко",
+        "pl": "Za wysoko",
+        "ko": "너무 높음",
+        "ar": "مرتفع جدًا"
+      }
+    }
+  ]
+}

@@ -15,7 +15,15 @@
     "links_none": "— nicht verknüpft —",
     "links_hint": "Boost-Stufe und -Dauer stammen aus den Einstellungen des Waves.",
     "links_saved": "Gespeichert",
-    "links_no_sense": "Noch kein Sense hinzugefügt."
+    "links_no_sense": "Noch kein Sense hinzugefügt.",
+    "tab_devices": "Geräte",
+    "tab_settings": "Einstellungen",
+    "devices_none": "Noch keine Geräte hinzugefügt.",
+    "online": "Online",
+    "offline": "Offline",
+    "on": "An",
+    "off": "Aus",
+    "flow": "Luftmenge"
   },
   "widget": {
     "no_waves": "Noch kein Waves hinzugefügt",
@@ -55,5 +63,23 @@
     "silent_from": "Leise ab",
     "silent_until": "Leise bis",
     "nominal_unknown": "Nennluftmenge unbekannt, bitte später erneut versuchen"
+  },
+  "quality": {
+    "sensor_rh": "Feuchte",
+    "sensor_temp": "Temperatur",
+    "sensor_voc": "VOC",
+    "sensor_light": "Licht",
+    "sensor_sound": "Lautstärke",
+    "sensor_comfort": "Komfortindex",
+    "level_too_low": "Zu niedrig",
+    "level_medium_low": "Mittel niedrig",
+    "level_normal": "Normal",
+    "level_medium_high": "Mittel hoch",
+    "level_too_high": "Zu hoch",
+    "level_low": "Niedrig",
+    "level_medium": "Mittel",
+    "level_high": "Hoch",
+    "level_good": "Gut",
+    "level_bad": "Schlecht"
   }
 }

@@ -2,6 +2,7 @@
 const Homey = require('homey');
 const RensonApi = require('../../lib/RensonApi');
 const { readInstall, applyInstall } = require('../../lib/Install');
+const { applyQuality } = require('../../lib/Quality');
 
 class WavesDevice extends Homey.Device {
   async onInit() {
@@ -67,6 +68,10 @@ class WavesDevice extends Homey.Device {
     if (s.temp && 'temperature' in s.temp) await this._set('measure_temperature', s.temp.temperature);
     if (s.rh && 'humidity' in s.rh) await this._set('measure_humidity', s.rh.humidity);
     if (s.avoc && 'raw' in s.avoc) await this._set('measure_voc_raw', s.avoc.raw);
+    await applyQuality(this, 'waves', {
+      rh: s.rh ? s.rh.humidity : null,
+      temp: s.temp ? s.temp.temperature : null,
+    }).catch((e) => this.error(`kwaliteit mislukt: ${e.message}`));
 
     // actuator 0 = fan controller
     const fan = actuators && actuators['0'] && actuators['0'].parameter;

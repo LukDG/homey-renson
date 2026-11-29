@@ -14,7 +14,8 @@ Everything runs **locally** on your network, straight to the device's own `/v1` 
 
 **Renson Sense**
 - CO₂, temperature, humidity, VOC, light, noise and the Renson comfort index
-- CO₂ level (Low / Medium / High / Critical, EN 16798) and CO₂ alarm with adjustable limits
+- CO₂ level (limits from the Renson app: 900 / 1300 ppm) and CO₂ alarm
+- Quality level per sensor (humidity, temperature, VOC, light, noise, comfort) with the Renson app limits, adjustable per device, with the Renson info texts as tips
 - Optional link to a Waves in the same room: boost while the CO₂ alarm is on
 
 **General**

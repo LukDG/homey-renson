@@ -15,7 +15,15 @@
     "links_none": "— niet gekoppeld —",
     "links_hint": "Boost-niveau en -duur komen uit de instellingen van de Waves zelf.",
     "links_saved": "Opgeslagen",
-    "links_no_sense": "Nog geen Sense toegevoegd."
+    "links_no_sense": "Nog geen Sense toegevoegd.",
+    "tab_devices": "Toestellen",
+    "tab_settings": "Instellingen",
+    "devices_none": "Nog geen toestellen toegevoegd.",
+    "online": "Online",
+    "offline": "Offline",
+    "on": "Aan",
+    "off": "Uit",
+    "flow": "Luchtdebiet"
   },
   "widget": {
     "no_waves": "Nog geen Waves toegevoegd",
@@ -55,5 +63,23 @@
     "silent_from": "Stil vanaf",
     "silent_until": "Stil tot",
     "nominal_unknown": "Nominaal debiet onbekend, probeer later opnieuw"
+  },
+  "quality": {
+    "sensor_rh": "Vocht",
+    "sensor_temp": "Temperatuur",
+    "sensor_voc": "VOC",
+    "sensor_light": "Licht",
+    "sensor_sound": "Geluid",
+    "sensor_comfort": "Comfortindex",
+    "level_too_low": "Te laag",
+    "level_medium_low": "Medium laag",
+    "level_normal": "Normaal",
+    "level_medium_high": "Medium hoog",
+    "level_too_high": "Te hoog",
+    "level_low": "Laag",
+    "level_medium": "Medium",
+    "level_high": "Hoog",
+    "level_good": "Goed",
+    "level_bad": "Slecht"
   }
 }

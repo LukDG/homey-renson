@@ -1,7 +1,7 @@
 {
   "_comment": "This file is generated. Please edit .homeycompose/app.json instead.",
   "id": "be.lukdg.renson",
-  "version": "2026.1127.0",
+  "version": "2026.1129.2",
   "compatibility": ">=12.3.0",
   "sdk": 3,
   "platforms": [
@@ -52,6 +52,10 @@
     "xlarge": "/assets/images/xlarge.png"
   },
   "api": {
+    "getStatus": {
+      "method": "GET",
+      "path": "/status"
+    },
     "getLog": {
       "method": "GET",
       "path": "/log"
@@ -71,6 +75,92 @@
   },
   "flow": {
     "triggers": [
+      {
+        "title": {
+          "en": "A sensor’s quality changed",
+          "nl": "Kwaliteit van een sensor veranderd",
+          "de": "Qualität eines Sensors geändert",
+          "fr": "La qualité d’un capteur a changé",
+          "it": "La qualità di un sensore è cambiata",
+          "sv": "Kvaliteten för en sensor ändrades",
+          "no": "Kvaliteten til en sensor endret seg",
+          "es": "Cambió la calidad de un sensor",
+          "da": "Kvaliteten for en sensor ændrede sig",
+          "ru": "Качество по датчику изменилось",
+          "pl": "Zmieniła się jakość czujnika",
+          "ko": "센서 품질이 변경됨",
+          "ar": "تغيّرت جودة أحد المستشعرات"
+        },
+        "titleFormatted": {
+          "en": "A sensor’s quality changed",
+          "nl": "Kwaliteit van een sensor veranderd",
+          "de": "Qualität eines Sensors geändert",
+          "fr": "La qualité d’un capteur a changé",
+          "it": "La qualità di un sensore è cambiata",
+          "sv": "Kvaliteten för en sensor ändrades",
+          "no": "Kvaliteten til en sensor endret seg",
+          "es": "Cambió la calidad de un sensor",
+          "da": "Kvaliteten for en sensor ændrede sig",
+          "ru": "Качество по датчику изменилось",
+          "pl": "Zmieniła się jakość czujnika",
+          "ko": "센서 품질이 변경됨",
+          "ar": "تغيّرت جودة أحد المستشعرات"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=sense"
+          }
+        ],
+        "tokens": [
+          {
+            "name": "sensor",
+            "type": "string",
+            "title": {
+              "en": "Sensor",
+              "nl": "Sensor",
+              "de": "Sensor",
+              "fr": "Capteur",
+              "it": "Sensore",
+              "sv": "Sensor",
+              "no": "Sensor",
+              "es": "Sensor",
+              "da": "Sensor",
+              "ru": "Датчик",
+              "pl": "Czujnik",
+              "ko": "센서",
+              "ar": "المستشعر"
+            },
+            "example": {
+              "en": "Humidity"
+            }
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "title": {
+              "en": "Quality",
+              "nl": "Kwaliteit",
+              "de": "Qualität",
+              "fr": "Qualité",
+              "it": "Qualità",
+              "sv": "Kvalitet",
+              "no": "Kvalitet",
+              "es": "Calidad",
+              "da": "Kvalitet",
+              "ru": "Качество",
+              "pl": "Jakość",
+              "ko": "품질",
+              "ar": "الجودة"
+            },
+            "example": {
+              "en": "Normal"
+            }
+          }
+        ],
+        "id": "sense_quality_changed"
+      },
       {
         "title": {
           "en": "Ventilation profile changed",
@@ -146,9 +236,465 @@
           "ar": "تغيّر ملف التهوية"
         },
         "id": "waves_profile_changed"
+      },
+      {
+        "title": {
+          "en": "A sensor’s quality changed",
+          "nl": "Kwaliteit van een sensor veranderd",
+          "de": "Qualität eines Sensors geändert",
+          "fr": "La qualité d’un capteur a changé",
+          "it": "La qualità di un sensore è cambiata",
+          "sv": "Kvaliteten för en sensor ändrades",
+          "no": "Kvaliteten til en sensor endret seg",
+          "es": "Cambió la calidad de un sensor",
+          "da": "Kvaliteten for en sensor ændrede sig",
+          "ru": "Качество по датчику изменилось",
+          "pl": "Zmieniła się jakość czujnika",
+          "ko": "센서 품질이 변경됨",
+          "ar": "تغيّرت جودة أحد المستشعرات"
+        },
+        "titleFormatted": {
+          "en": "A sensor’s quality changed",
+          "nl": "Kwaliteit van een sensor veranderd",
+          "de": "Qualität eines Sensors geändert",
+          "fr": "La qualité d’un capteur a changé",
+          "it": "La qualità di un sensore è cambiata",
+          "sv": "Kvaliteten för en sensor ändrades",
+          "no": "Kvaliteten til en sensor endret seg",
+          "es": "Cambió la calidad de un sensor",
+          "da": "Kvaliteten for en sensor ændrede sig",
+          "ru": "Качество по датчику изменилось",
+          "pl": "Zmieniła się jakość czujnika",
+          "ko": "센서 품질이 변경됨",
+          "ar": "تغيّرت جودة أحد المستشعرات"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=waves"
+          }
+        ],
+        "tokens": [
+          {
+            "name": "sensor",
+            "type": "string",
+            "title": {
+              "en": "Sensor",
+              "nl": "Sensor",
+              "de": "Sensor",
+              "fr": "Capteur",
+              "it": "Sensore",
+              "sv": "Sensor",
+              "no": "Sensor",
+              "es": "Sensor",
+              "da": "Sensor",
+              "ru": "Датчик",
+              "pl": "Czujnik",
+              "ko": "센서",
+              "ar": "المستشعر"
+            },
+            "example": {
+              "en": "Humidity"
+            }
+          },
+          {
+            "name": "level",
+            "type": "string",
+            "title": {
+              "en": "Quality",
+              "nl": "Kwaliteit",
+              "de": "Qualität",
+              "fr": "Qualité",
+              "it": "Qualità",
+              "sv": "Kvalitet",
+              "no": "Kvalitet",
+              "es": "Calidad",
+              "da": "Kvalitet",
+              "ru": "Качество",
+              "pl": "Jakość",
+              "ko": "품질",
+              "ar": "الجودة"
+            },
+            "example": {
+              "en": "Normal"
+            }
+          }
+        ],
+        "id": "waves_quality_changed"
       }
     ],
     "conditions": [
+      {
+        "title": {
+          "en": "Quality of a sensor is...",
+          "nl": "Kwaliteit van een sensor is...",
+          "de": "Qualität eines Sensors ist ...",
+          "fr": "La qualité d’un capteur est...",
+          "it": "La qualità di un sensore è...",
+          "sv": "Kvaliteten för en sensor är...",
+          "no": "Kvaliteten for en sensor er...",
+          "es": "La calidad de un sensor es...",
+          "da": "Kvaliteten for en sensor er...",
+          "ru": "Качество датчика...",
+          "pl": "Jakość czujnika to...",
+          "ko": "센서 품질이...",
+          "ar": "جودة المستشعر هي..."
+        },
+        "titleFormatted": {
+          "en": "Quality of [[sensor]] !{{is|is not}} [[level]]",
+          "nl": "Kwaliteit van [[sensor]] !{{is|is niet}} [[level]]",
+          "de": "Qualität von [[sensor]] !{{ist|ist nicht}} [[level]]",
+          "fr": "La qualité de [[sensor]] !{{est|n’est pas}} [[level]]",
+          "it": "La qualità di [[sensor]] !{{è|non è}} [[level]]",
+          "sv": "Kvaliteten för [[sensor]] !{{är|är inte}} [[level]]",
+          "no": "Kvaliteten for [[sensor]] !{{er|er ikke}} [[level]]",
+          "es": "La calidad de [[sensor]] !{{es|no es}} [[level]]",
+          "da": "Kvaliteten for [[sensor]] !{{er|er ikke}} [[level]]",
+          "ru": "Качество [[sensor]] !{{—|не}} [[level]]",
+          "pl": "Jakość [[sensor]] !{{to|to nie}} [[level]]",
+          "ko": "[[sensor]] 품질이 [[level]]!{{임|이(가) 아님}}",
+          "ar": "جودة [[sensor]] !{{هي|ليست}} [[level]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=sense"
+          },
+          {
+            "type": "dropdown",
+            "name": "sensor",
+            "title": {
+              "en": "Sensor",
+              "nl": "Sensor",
+              "de": "Sensor",
+              "fr": "Capteur",
+              "it": "Sensore",
+              "sv": "Sensor",
+              "no": "Sensor",
+              "es": "Sensor",
+              "da": "Sensor",
+              "ru": "Датчик",
+              "pl": "Czujnik",
+              "ko": "센서",
+              "ar": "المستشعر"
+            },
+            "values": [
+              {
+                "id": "rh",
+                "label": {
+                  "en": "Humidity",
+                  "nl": "Vocht",
+                  "de": "Feuchte",
+                  "fr": "Humidité",
+                  "it": "Umidità",
+                  "sv": "Fukt",
+                  "no": "Fukt",
+                  "es": "Humedad",
+                  "da": "Fugt",
+                  "ru": "Влажность",
+                  "pl": "Wilgotność",
+                  "ko": "습도",
+                  "ar": "الرطوبة"
+                }
+              },
+              {
+                "id": "temp",
+                "label": {
+                  "en": "Temperature",
+                  "nl": "Temperatuur",
+                  "de": "Temperatur",
+                  "fr": "Température",
+                  "it": "Temperatura",
+                  "sv": "Temperatur",
+                  "no": "Temperatur",
+                  "es": "Temperatura",
+                  "da": "Temperatur",
+                  "ru": "Температура",
+                  "pl": "Temperatura",
+                  "ko": "온도",
+                  "ar": "درجة الحرارة"
+                }
+              },
+              {
+                "id": "voc",
+                "label": {
+                  "en": "VOC",
+                  "nl": "VOC",
+                  "de": "VOC",
+                  "fr": "COV",
+                  "it": "COV",
+                  "sv": "VOC",
+                  "no": "VOC",
+                  "es": "COV",
+                  "da": "VOC",
+                  "ru": "ЛОС",
+                  "pl": "LZO",
+                  "ko": "VOC",
+                  "ar": "المركبات العضوية المتطايرة"
+                }
+              },
+              {
+                "id": "light",
+                "label": {
+                  "en": "Light",
+                  "nl": "Licht",
+                  "de": "Licht",
+                  "fr": "Lumière",
+                  "it": "Luce",
+                  "sv": "Ljus",
+                  "no": "Lys",
+                  "es": "Luz",
+                  "da": "Lys",
+                  "ru": "Свет",
+                  "pl": "Światło",
+                  "ko": "조도",
+                  "ar": "الإضاءة"
+                }
+              },
+              {
+                "id": "sound",
+                "label": {
+                  "en": "Noise",
+                  "nl": "Geluid",
+                  "de": "Lautstärke",
+                  "fr": "Bruit",
+                  "it": "Rumore",
+                  "sv": "Ljud",
+                  "no": "Støy",
+                  "es": "Ruido",
+                  "da": "Støj",
+                  "ru": "Шум",
+                  "pl": "Hałas",
+                  "ko": "소음",
+                  "ar": "الضوضاء"
+                }
+              },
+              {
+                "id": "comfort",
+                "label": {
+                  "en": "Comfort index",
+                  "nl": "Comfortindex",
+                  "de": "Komfortindex",
+                  "fr": "Indice de confort",
+                  "it": "Indice di comfort",
+                  "sv": "Komfortindex",
+                  "no": "Komfortindeks",
+                  "es": "Índice de confort",
+                  "da": "Komfortindeks",
+                  "ru": "Индекс комфорта",
+                  "pl": "Indeks komfortu",
+                  "ko": "쾌적 지수",
+                  "ar": "مؤشر الراحة"
+                }
+              }
+            ]
+          },
+          {
+            "type": "dropdown",
+            "name": "level",
+            "title": {
+              "en": "Quality",
+              "nl": "Kwaliteit",
+              "de": "Qualität",
+              "fr": "Qualité",
+              "it": "Qualità",
+              "sv": "Kvalitet",
+              "no": "Kvalitet",
+              "es": "Calidad",
+              "da": "Kvalitet",
+              "ru": "Качество",
+              "pl": "Jakość",
+              "ko": "품질",
+              "ar": "الجودة"
+            },
+            "values": [
+              {
+                "id": "too_low",
+                "label": {
+                  "en": "Too low",
+                  "nl": "Te laag",
+                  "de": "Zu niedrig",
+                  "fr": "Trop bas",
+                  "it": "Troppo basso",
+                  "sv": "För låg",
+                  "no": "For lav",
+                  "es": "Demasiado bajo",
+                  "da": "For lav",
+                  "ru": "Слишком низко",
+                  "pl": "Za nisko",
+                  "ko": "너무 낮음",
+                  "ar": "منخفض جدًا"
+                }
+              },
+              {
+                "id": "medium_low",
+                "label": {
+                  "en": "Medium low",
+                  "nl": "Medium laag",
+                  "de": "Mittel niedrig",
+                  "fr": "Moyen bas",
+                  "it": "Medio basso",
+                  "sv": "Medel låg",
+                  "no": "Middels lav",
+                  "es": "Medio bajo",
+                  "da": "Middel lav",
+                  "ru": "Ниже нормы",
+                  "pl": "Średnio niski",
+                  "ko": "다소 낮음",
+                  "ar": "منخفض قليلًا"
+                }
+              },
+              {
+                "id": "normal",
+                "label": {
+                  "en": "Normal",
+                  "nl": "Normaal",
+                  "de": "Normal",
+                  "fr": "Normal",
+                  "it": "Normale",
+                  "sv": "Normal",
+                  "no": "Normal",
+                  "es": "Normal",
+                  "da": "Normal",
+                  "ru": "Норма",
+                  "pl": "Normalny",
+                  "ko": "정상",
+                  "ar": "طبيعي"
+                }
+              },
+              {
+                "id": "medium_high",
+                "label": {
+                  "en": "Medium high",
+                  "nl": "Medium hoog",
+                  "de": "Mittel hoch",
+                  "fr": "Moyen haut",
+                  "it": "Medio alto",
+                  "sv": "Medel hög",
+                  "no": "Middels høy",
+                  "es": "Medio alto",
+                  "da": "Middel høj",
+                  "ru": "Выше нормы",
+                  "pl": "Średnio wysoki",
+                  "ko": "다소 높음",
+                  "ar": "مرتفع قليلًا"
+                }
+              },
+              {
+                "id": "too_high",
+                "label": {
+                  "en": "Too high",
+                  "nl": "Te hoog",
+                  "de": "Zu hoch",
+                  "fr": "Trop haut",
+                  "it": "Troppo alto",
+                  "sv": "För hög",
+                  "no": "For høy",
+                  "es": "Demasiado alto",
+                  "da": "For høj",
+                  "ru": "Слишком высоко",
+                  "pl": "Za wysoko",
+                  "ko": "너무 높음",
+                  "ar": "مرتفع جدًا"
+                }
+              },
+              {
+                "id": "low",
+                "label": {
+                  "en": "Low",
+                  "nl": "Laag",
+                  "de": "Niedrig",
+                  "fr": "Faible",
+                  "it": "Basso",
+                  "sv": "Låg",
+                  "no": "Lav",
+                  "es": "Bajo",
+                  "da": "Lav",
+                  "ru": "Низкий",
+                  "pl": "Niski",
+                  "ko": "낮음",
+                  "ar": "منخفض"
+                }
+              },
+              {
+                "id": "medium",
+                "label": {
+                  "en": "Medium",
+                  "nl": "Medium",
+                  "de": "Mittel",
+                  "fr": "Moyen",
+                  "it": "Medio",
+                  "sv": "Medel",
+                  "no": "Middels",
+                  "es": "Medio",
+                  "da": "Middel",
+                  "ru": "Средний",
+                  "pl": "Średni",
+                  "ko": "보통",
+                  "ar": "متوسط"
+                }
+              },
+              {
+                "id": "high",
+                "label": {
+                  "en": "High",
+                  "nl": "Hoog",
+                  "de": "Hoch",
+                  "fr": "Élevé",
+                  "it": "Alto",
+                  "sv": "Hög",
+                  "no": "Høy",
+                  "es": "Alto",
+                  "da": "Høj",
+                  "ru": "Высокий",
+                  "pl": "Wysoki",
+                  "ko": "높음",
+                  "ar": "مرتفع"
+                }
+              },
+              {
+                "id": "good",
+                "label": {
+                  "en": "Good",
+                  "nl": "Goed",
+                  "de": "Gut",
+                  "fr": "Bon",
+                  "it": "Buono",
+                  "sv": "Bra",
+                  "no": "Bra",
+                  "es": "Bueno",
+                  "da": "God",
+                  "ru": "Хорошо",
+                  "pl": "Dobry",
+                  "ko": "좋음",
+                  "ar": "جيد"
+                }
+              },
+              {
+                "id": "bad",
+                "label": {
+                  "en": "Bad",
+                  "nl": "Slecht",
+                  "de": "Schlecht",
+                  "fr": "Mauvais",
+                  "it": "Scarso",
+                  "sv": "Dålig",
+                  "no": "Dårlig",
+                  "es": "Malo",
+                  "da": "Dårlig",
+                  "ru": "Плохо",
+                  "pl": "Zły",
+                  "ko": "나쁨",
+                  "ar": "سيئ"
+                }
+              }
+            ]
+          }
+        ],
+        "id": "sense_quality_is"
+      },
       {
         "title": {
           "en": "Ventilation profile is...",
@@ -263,6 +809,214 @@
           }
         ],
         "id": "waves_profile_is"
+      },
+      {
+        "title": {
+          "en": "Quality of a sensor is...",
+          "nl": "Kwaliteit van een sensor is...",
+          "de": "Qualität eines Sensors ist ...",
+          "fr": "La qualité d’un capteur est...",
+          "it": "La qualità di un sensore è...",
+          "sv": "Kvaliteten för en sensor är...",
+          "no": "Kvaliteten for en sensor er...",
+          "es": "La calidad de un sensor es...",
+          "da": "Kvaliteten for en sensor er...",
+          "ru": "Качество датчика...",
+          "pl": "Jakość czujnika to...",
+          "ko": "센서 품질이...",
+          "ar": "جودة المستشعر هي..."
+        },
+        "titleFormatted": {
+          "en": "Quality of [[sensor]] !{{is|is not}} [[level]]",
+          "nl": "Kwaliteit van [[sensor]] !{{is|is niet}} [[level]]",
+          "de": "Qualität von [[sensor]] !{{ist|ist nicht}} [[level]]",
+          "fr": "La qualité de [[sensor]] !{{est|n’est pas}} [[level]]",
+          "it": "La qualità di [[sensor]] !{{è|non è}} [[level]]",
+          "sv": "Kvaliteten för [[sensor]] !{{är|är inte}} [[level]]",
+          "no": "Kvaliteten for [[sensor]] !{{er|er ikke}} [[level]]",
+          "es": "La calidad de [[sensor]] !{{es|no es}} [[level]]",
+          "da": "Kvaliteten for [[sensor]] !{{er|er ikke}} [[level]]",
+          "ru": "Качество [[sensor]] !{{—|не}} [[level]]",
+          "pl": "Jakość [[sensor]] !{{to|to nie}} [[level]]",
+          "ko": "[[sensor]] 품질이 [[level]]!{{임|이(가) 아님}}",
+          "ar": "جودة [[sensor]] !{{هي|ليست}} [[level]]"
+        },
+        "args": [
+          {
+            "type": "device",
+            "name": "device",
+            "filter": "driver_id=waves"
+          },
+          {
+            "type": "dropdown",
+            "name": "sensor",
+            "title": {
+              "en": "Sensor",
+              "nl": "Sensor",
+              "de": "Sensor",
+              "fr": "Capteur",
+              "it": "Sensore",
+              "sv": "Sensor",
+              "no": "Sensor",
+              "es": "Sensor",
+              "da": "Sensor",
+              "ru": "Датчик",
+              "pl": "Czujnik",
+              "ko": "센서",
+              "ar": "المستشعر"
+            },
+            "values": [
+              {
+                "id": "rh",
+                "label": {
+                  "en": "Humidity",
+                  "nl": "Vocht",
+                  "de": "Feuchte",
+                  "fr": "Humidité",
+                  "it": "Umidità",
+                  "sv": "Fukt",
+                  "no": "Fukt",
+                  "es": "Humedad",
+                  "da": "Fugt",
+                  "ru": "Влажность",
+                  "pl": "Wilgotność",
+                  "ko": "습도",
+                  "ar": "الرطوبة"
+                }
+              },
+              {
+                "id": "temp",
+                "label": {
+                  "en": "Temperature",
+                  "nl": "Temperatuur",
+                  "de": "Temperatur",
+                  "fr": "Température",
+                  "it": "Temperatura",
+                  "sv": "Temperatur",
+                  "no": "Temperatur",
+                  "es": "Temperatura",
+                  "da": "Temperatur",
+                  "ru": "Температура",
+                  "pl": "Temperatura",
+                  "ko": "온도",
+                  "ar": "درجة الحرارة"
+                }
+              }
+            ]
+          },
+          {
+            "type": "dropdown",
+            "name": "level",
+            "title": {
+              "en": "Quality",
+              "nl": "Kwaliteit",
+              "de": "Qualität",
+              "fr": "Qualité",
+              "it": "Qualità",
+              "sv": "Kvalitet",
+              "no": "Kvalitet",
+              "es": "Calidad",
+              "da": "Kvalitet",
+              "ru": "Качество",
+              "pl": "Jakość",
+              "ko": "품질",
+              "ar": "الجودة"
+            },
+            "values": [
+              {
+                "id": "too_low",
+                "label": {
+                  "en": "Too low",
+                  "nl": "Te laag",
+                  "de": "Zu niedrig",
+                  "fr": "Trop bas",
+                  "it": "Troppo basso",
+                  "sv": "För låg",
+                  "no": "For lav",
+                  "es": "Demasiado bajo",
+                  "da": "For lav",
+                  "ru": "Слишком низко",
+                  "pl": "Za nisko",
+                  "ko": "너무 낮음",
+                  "ar": "منخفض جدًا"
+                }
+              },
+              {
+                "id": "medium_low",
+                "label": {
+                  "en": "Medium low",
+                  "nl": "Medium laag",
+                  "de": "Mittel niedrig",
+                  "fr": "Moyen bas",
+                  "it": "Medio basso",
+                  "sv": "Medel låg",
+                  "no": "Middels lav",
+                  "es": "Medio bajo",
+                  "da": "Middel lav",
+                  "ru": "Ниже нормы",
+                  "pl": "Średnio niski",
+                  "ko": "다소 낮음",
+                  "ar": "منخفض قليلًا"
+                }
+              },
+              {
+                "id": "normal",
+                "label": {
+                  "en": "Normal",
+                  "nl": "Normaal",
+                  "de": "Normal",
+                  "fr": "Normal",
+                  "it": "Normale",
+                  "sv": "Normal",
+                  "no": "Normal",
+                  "es": "Normal",
+                  "da": "Normal",
+                  "ru": "Норма",
+                  "pl": "Normalny",
+                  "ko": "정상",
+                  "ar": "طبيعي"
+                }
+              },
+              {
+                "id": "medium_high",
+                "label": {
+                  "en": "Medium high",
+                  "nl": "Medium hoog",
+                  "de": "Mittel hoch",
+                  "fr": "Moyen haut",
+                  "it": "Medio alto",
+                  "sv": "Medel hög",
+                  "no": "Middels høy",
+                  "es": "Medio alto",
+                  "da": "Middel høj",
+                  "ru": "Выше нормы",
+                  "pl": "Średnio wysoki",
+                  "ko": "다소 높음",
+                  "ar": "مرتفع قليلًا"
+                }
+              },
+              {
+                "id": "too_high",
+                "label": {
+                  "en": "Too high",
+                  "nl": "Te hoog",
+                  "de": "Zu hoch",
+                  "fr": "Trop haut",
+                  "it": "Troppo alto",
+                  "sv": "För hög",
+                  "no": "For høy",
+                  "es": "Demasiado alto",
+                  "da": "For høj",
+                  "ru": "Слишком высоко",
+                  "pl": "Za wysoko",
+                  "ko": "너무 높음",
+                  "ar": "مرتفع جدًا"
+                }
+              }
+            ]
+          }
+        ],
+        "id": "waves_quality_is"
       }
     ],
     "actions": [
@@ -618,11 +1372,17 @@
         "level_co2",
         "measure_temperature",
         "measure_humidity",
-        "measure_voc_raw",
+        "measure_voc",
         "measure_luminance",
         "measure_noise",
         "measure_comfort",
-        "button.restart"
+        "button.restart",
+        "renson_quality_rh",
+        "renson_quality_temp",
+        "renson_quality_voc",
+        "renson_quality_light",
+        "renson_quality_sound",
+        "renson_quality_comfort"
       ],
       "images": {
         "small": "/drivers/sense/assets/images/small.png",
@@ -697,25 +1457,25 @@
           "type": "group",
           "id": "co2_thresholds",
           "label": {
-            "en": "CO₂ levels (EN 16798)",
-            "nl": "CO₂-niveaus (EN 16798)",
-            "de": "CO₂-Stufen (EN 16798)",
-            "fr": "Niveaux de CO₂ (EN 16798)",
-            "it": "Livelli di CO₂ (EN 16798)",
-            "sv": "CO₂-nivåer (EN 16798)",
-            "no": "CO₂-nivåer (EN 16798)",
-            "es": "Niveles de CO₂ (EN 16798)",
-            "da": "CO₂-niveauer (EN 16798)",
-            "ru": "Уровни CO₂ (EN 16798)",
-            "pl": "Poziomy CO₂ (EN 16798)",
-            "ko": "CO₂ 수준 (EN 16798)",
-            "ar": "مستويات CO₂ (EN 16798)"
+            "en": "CO₂ – limits (Renson)",
+            "nl": "CO₂ – grenzen (Renson)",
+            "de": "CO₂ – Grenzwerte (Renson)",
+            "fr": "CO₂ – seuils (Renson)",
+            "it": "CO₂ – soglie (Renson)",
+            "sv": "CO₂ – gränsvärden (Renson)",
+            "no": "CO₂ – grenseverdier (Renson)",
+            "es": "CO₂ – límites (Renson)",
+            "da": "CO₂ – grænseværdier (Renson)",
+            "ru": "CO₂ – пороги (Renson)",
+            "pl": "CO₂ – progi (Renson)",
+            "ko": "CO₂ – 기준값 (Renson)",
+            "ar": "CO₂ – الحدود (Renson)"
           },
           "children": [
             {
               "id": "co2_medium",
               "type": "number",
-              "value": 950,
+              "value": 900,
               "min": 400,
               "max": 5000,
               "units": "ppm",
@@ -735,25 +1495,25 @@
                 "ar": "متوسط من"
               },
               "hint": {
-                "en": "Category I up to 950 ppm.",
-                "nl": "Klasse I tot 950 ppm.",
-                "de": "Kategorie I bis 950 ppm.",
-                "fr": "Catégorie I jusqu’à 950 ppm.",
-                "it": "Categoria I fino a 950 ppm.",
-                "sv": "Kategori I upp till 950 ppm.",
-                "no": "Kategori I opptil 950 ppm.",
-                "es": "Categoría I hasta 950 ppm.",
-                "da": "Kategori I op til 950 ppm.",
-                "ru": "Категория I до 950 ppm.",
-                "pl": "Kategoria I do 950 ppm.",
-                "ko": "범주 I: 950 ppm까지.",
-                "ar": "الفئة I حتى 950 ppm."
+                "de": "Kohlendioxid ist ein farbloses, geruchloses Gas, das von Menschen und Tieren beim Ausatmen, sowie durch chemische Reaktionen, produziert wird. Die CO2-Konzentration (in ppm angegeben) muss niedrig gehalten werden, um Schwindel, Kopfschmerzen, Müdigkeit und eine nachlassende Konzentration zu vermeiden ... (CO2 ≠ CO!)",
+                "en": "Carbon dioxide is a colorless, odorless gas produced by animals and people breathing out, and by chemical reactions. CO2 concentration (expressed in parts per million - ppm) must remain low in order not to become dizzy, have a headache, fatigue, low concentration, ... (CO2 ≠ CO!)",
+                "fr": "Le dioxyde de carbone est un gaz incolore et inodore produit par les animaux et les hommes qui respirent et par des réactions chimiques.  La concentration de CO2 (exprimées en particules par million - ppm) doit rester faible pour éviter les vertiges, les maux de tête, la fatigue, la perte de concentration, ... (CO2≠ CO!)",
+                "nl": "Koolstofdioxide is een kleurloos, geurloos gas dat wordt geproduceerd door dieren en mensen die uitademen, en door chemische reacties. De CO2-concentratie (uitgedrukt in deeltjes per miljoen - ppm) moet laag blijven om duizeligheid, hoofdpijn, vermoeidheid, concentratieverlies, ... te vermijden. (CO2 ≠ CO!)",
+                "ru": "Углекислый газ — это бесцветный газ, не имеющий запаха, выделяется при дыхании человека и животных, и также образуется в результате химических реакций. Для того чтобы человек не испытывал неприятных симптомов: головокружения, головной боли, усталости, пониженной концентрации, содержание CO2 (обозначаемое в частицах на миллион, ppm) в помещении должно оставаться низким. (CO2 ≠ CO!)",
+                "it": "L’anidride carbonica è un gas incolore e inodore prodotto dall’espirazione di persone e animali e da reazioni chimiche. La concentrazione di CO2 (in parti per milione, ppm) deve rimanere bassa per evitare capogiri, mal di testa, stanchezza, scarsa concentrazione... (CO2 ≠ CO!)",
+                "sv": "Koldioxid är en färglös, luktfri gas som bildas när människor och djur andas ut och vid kemiska reaktioner. CO2-halten (i miljondelar, ppm) måste hållas låg för att undvika yrsel, huvudvärk, trötthet, koncentrationssvårigheter ... (CO2 ≠ CO!)",
+                "no": "Karbondioksid er en fargeløs, luktfri gass som dannes når mennesker og dyr puster ut, og ved kjemiske reaksjoner. CO2-konsentrasjonen (i milliondeler, ppm) må holdes lav for å unngå svimmelhet, hodepine, tretthet, dårlig konsentrasjon ... (CO2 ≠ CO!)",
+                "es": "El dióxido de carbono es un gas incoloro e inodoro que producen las personas y los animales al exhalar y las reacciones químicas. La concentración de CO2 (en partes por millón, ppm) debe mantenerse baja para evitar mareos, dolor de cabeza, cansancio, falta de concentración... (¡CO2 ≠ CO!)",
+                "da": "Kuldioxid er en farveløs, lugtfri gas, der dannes, når mennesker og dyr ånder ud, og ved kemiske reaktioner. CO2-koncentrationen (i milliontedele, ppm) skal holdes lav for at undgå svimmelhed, hovedpine, træthed, dårlig koncentration ... (CO2 ≠ CO!)",
+                "pl": "Dwutlenek węgla to bezbarwny i bezwonny gaz wytwarzany przy wydychaniu przez ludzi i zwierzęta oraz w reakcjach chemicznych. Stężenie CO2 (w częściach na milion, ppm) musi pozostać niskie, aby uniknąć zawrotów i bólu głowy, zmęczenia, braku koncentracji... (CO2 ≠ CO!)",
+                "ko": "이산화탄소는 사람과 동물이 숨을 내쉬거나 화학 반응으로 생기는 무색무취의 기체입니다. 어지럼증, 두통, 피로, 집중력 저하 등을 피하려면 CO2 농도(ppm, 백만분율)를 낮게 유지해야 합니다. (CO2 ≠ CO!)",
+                "ar": "ثاني أكسيد الكربون غاز عديم اللون والرائحة ينتج عن زفير الإنسان والحيوان وعن التفاعلات الكيميائية. يجب أن يبقى تركيزه (بالأجزاء في المليون ppm) منخفضًا لتجنب الدوار والصداع والتعب وضعف التركيز... (CO2 ≠ CO!)"
               }
             },
             {
               "id": "co2_high",
               "type": "number",
-              "value": 1200,
+              "value": 1300,
               "min": 400,
               "max": 5000,
               "units": "ppm",
@@ -773,25 +1533,25 @@
                 "ar": "مرتفع من (إنذار)"
               },
               "hint": {
-                "en": "1200 ppm: upper limit for acceptable indoor air quality. The CO₂ alarm switches on from here.",
-                "nl": "1200 ppm: bovengrens voor aanvaardbare binnenluchtkwaliteit. Vanaf hier gaat het CO₂-alarm aan.",
-                "de": "1200 ppm: Obergrenze für akzeptable Innenraumluftqualität. Ab hier schaltet sich der CO₂-Alarm ein.",
-                "fr": "1200 ppm : limite supérieure d’une qualité d’air intérieur acceptable. L’alarme CO₂ s’active à partir d’ici.",
-                "it": "1200 ppm: limite superiore per una qualità dell’aria interna accettabile. Da qui si attiva l’allarme CO₂.",
-                "sv": "1200 ppm: övre gräns för acceptabel inomhusluft. Härifrån slås CO₂-larmet på.",
-                "no": "1200 ppm: øvre grense for akseptabel inneluft. Herfra slås CO₂-alarmen på.",
-                "es": "1200 ppm: límite superior de una calidad del aire interior aceptable. A partir de aquí se activa la alarma de CO₂.",
-                "da": "1200 ppm: øvre grænse for acceptabel indeluft. Herfra slås CO₂-alarmen til.",
-                "ru": "1200 ppm: верхняя граница приемлемого качества воздуха в помещении. С этого уровня включается тревога CO₂.",
-                "pl": "1200 ppm: górna granica akceptowalnej jakości powietrza wewnętrznego. Od tego poziomu włącza się alarm CO₂.",
-                "ko": "1200 ppm: 허용 가능한 실내 공기질의 상한. 이 값부터 CO₂ 알람이 켜집니다.",
-                "ar": "1200 ppm: الحد الأعلى لجودة هواء داخلي مقبولة. من هنا يتم تشغيل إنذار CO₂."
+                "en": "From here the CO₂ alarm switches on.",
+                "nl": "Vanaf hier gaat het CO₂-alarm aan.",
+                "de": "Ab hier schaltet sich der CO₂-Alarm ein.",
+                "fr": "L’alarme CO₂ s’active à partir d’ici.",
+                "it": "Da qui si attiva l’allarme CO₂.",
+                "sv": "Härifrån slås CO₂-larmet på.",
+                "no": "Herfra slås CO₂-alarmen på.",
+                "es": "A partir de aquí se activa la alarma de CO₂.",
+                "da": "Herfra slås CO₂-alarmen til.",
+                "ru": "С этого уровня включается тревога CO₂.",
+                "pl": "Od tego poziomu włącza się alarm CO₂.",
+                "ko": "이 값부터 CO₂ 알람이 켜집니다.",
+                "ar": "من هنا يتم تشغيل إنذار CO₂."
               }
             },
             {
               "id": "co2_critical",
               "type": "number",
-              "value": 1750,
+              "value": 2000,
               "min": 400,
               "max": 10000,
               "units": "ppm",
@@ -811,19 +1571,569 @@
                 "ar": "حرج من"
               },
               "hint": {
-                "en": "Above 1750 ppm: category IV, low indoor air quality.",
-                "nl": "Boven 1750 ppm: klasse IV, lage binnenluchtkwaliteit.",
-                "de": "Über 1750 ppm: Kategorie IV, niedrige Innenraumluftqualität.",
-                "fr": "Au-delà de 1750 ppm : catégorie IV, faible qualité de l’air intérieur.",
-                "it": "Oltre 1750 ppm: categoria IV, bassa qualità dell’aria interna.",
-                "sv": "Över 1750 ppm: kategori IV, låg inomhusluftkvalitet.",
-                "no": "Over 1750 ppm: kategori IV, lav inneluftkvalitet.",
-                "es": "Por encima de 1750 ppm: categoría IV, baja calidad del aire interior.",
-                "da": "Over 1750 ppm: kategori IV, lav indeluftkvalitet.",
-                "ru": "Выше 1750 ppm: категория IV, низкое качество воздуха.",
-                "pl": "Powyżej 1750 ppm: kategoria IV, niska jakość powietrza.",
-                "ko": "1750 ppm 초과: 범주 IV, 낮은 실내 공기질.",
-                "ar": "أعلى من 1750 ppm: الفئة IV، جودة هواء داخلي منخفضة."
+                "en": "Extra level in Homey; the Renson app stops at High.",
+                "nl": "Extra trap in Homey; de Renson-app stopt bij Hoog.",
+                "de": "Zusätzliche Stufe in Homey; die Renson-App endet bei Hoch.",
+                "fr": "Niveau supplémentaire dans Homey ; l’app Renson s’arrête à Élevé.",
+                "it": "Livello aggiuntivo in Homey; l’app Renson si ferma ad Alto.",
+                "sv": "Extra nivå i Homey; Renson-appen slutar vid Hög.",
+                "no": "Ekstra nivå i Homey; Renson-appen stopper ved Høy.",
+                "es": "Nivel adicional en Homey; la app de Renson se detiene en Alto.",
+                "da": "Ekstra niveau i Homey; Renson-appen stopper ved Høj.",
+                "ru": "Дополнительный уровень в Homey; в приложении Renson шкала заканчивается на «Высокий».",
+                "pl": "Dodatkowy poziom w Homey; aplikacja Renson kończy się na Wysoki.",
+                "ko": "Homey의 추가 단계이며, Renson 앱은 높음까지만 있습니다.",
+                "ar": "مستوى إضافي في Homey؛ يتوقف تطبيق Renson عند «مرتفع»."
+              }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "q_rh",
+          "label": {
+            "en": "Humidity – limits (Renson)",
+            "nl": "Vocht – grenzen (Renson)",
+            "de": "Feuchte – Grenzwerte (Renson)",
+            "fr": "Humidité – seuils (Renson)",
+            "it": "Umidità – soglie (Renson)",
+            "sv": "Fukt – gränsvärden (Renson)",
+            "no": "Fukt – grenseverdier (Renson)",
+            "es": "Humedad – límites (Renson)",
+            "da": "Fugt – grænseværdier (Renson)",
+            "ru": "Влажность – пороги (Renson)",
+            "pl": "Wilgotność – progi (Renson)",
+            "ko": "습도 – 기준값 (Renson)",
+            "ar": "الرطوبة – الحدود (Renson)"
+          },
+          "children": [
+            {
+              "id": "q_rh_1",
+              "type": "number",
+              "value": 20,
+              "label": {
+                "en": "Medium low from",
+                "nl": "Medium laag vanaf",
+                "de": "Mittel niedrig ab",
+                "fr": "Moyen bas à partir de",
+                "it": "Medio basso da",
+                "sv": "Medel låg från",
+                "no": "Middels lav fra",
+                "es": "Medio bajo desde",
+                "da": "Middel lav fra",
+                "ru": "Ниже нормы от",
+                "pl": "Średnio niski od",
+                "ko": "다소 낮음 기준",
+                "ar": "منخفض قليلًا من"
+              },
+              "units": "%",
+              "hint": {
+                "de": "Die relative Luftfeuchtigkeit entspricht dem Verhältnis der in der Luft enthaltenen Feuchtigkeit. Die relative Luftfeuchtigkeit kann entweder zu niedrig oder zu hoch sein. Die relative Luftfeuchtigkeit kann für das Auftreten von Atemwegsinfektionen und Allergien eine Rolle spielen, und sie kann den Feuchtigkeitsgehalt in der Nähe von Wärmebrücken beeinflussen.",
+                "en": "Relative Humidity is the ratio of moisture that is contained in the air. RH can be either too low or too high. RH can affect the incidence of respiratory infections and allergies as well as moisture near thermal bridges.",
+                "fr": "L'humidité relative (HR) est la proportion d'humidité qui se trouve dans l'air. L'HR peut être trop élevée ou trop basse.  L'HR peut avoir une influence sur l'incidence d'infections des voies respiratoires et des allergies, de même que la condensation aux ponts thermiques.",
+                "nl": "Relatieve Vochtigheid (RV) is de verhouding van het vocht dat zich in de lucht bevindt. De RV kan te hoog of te laag zijn. De RV kan de incidentie van infecties van de luchtwegen en allergieën beïnvloeden, evenals condensatie bij koudebruggen.",
+                "ru": "Относительная влажность — это процентное содержание влаги в воздухе. ОВ также может быть как слишком низкой, так и слишком высокой. ОВ может способствовать распространению респираторных инфекций и аллергий, а также появлению влаги в районе термических мостов.",
+                "it": "L’umidità relativa (UR) è il rapporto dell’umidità contenuta nell’aria. L’UR può essere troppo bassa o troppo alta. L’UR può influire sull’incidenza di infezioni respiratorie e allergie, oltre che sulla condensa vicino ai ponti termici.",
+                "sv": "Relativ luftfuktighet (RH) är andelen fukt i luften. RH kan vara för låg eller för hög. RH kan påverka förekomsten av luftvägsinfektioner och allergier samt fukt vid köldbryggor.",
+                "no": "Relativ luftfuktighet (RF) er andelen fuktighet i luften. RF kan være for lav eller for høy. RF kan påvirke forekomsten av luftveisinfeksjoner og allergier, og fukt ved kuldebroer.",
+                "es": "La humedad relativa (HR) es la proporción de humedad contenida en el aire. La HR puede ser demasiado baja o demasiado alta. La HR puede influir en la incidencia de infecciones respiratorias y alergias, así como en la condensación junto a los puentes térmicos.",
+                "da": "Relativ luftfugtighed (RF) er andelen af fugt i luften. RF kan være for lav eller for høj. RF kan påvirke forekomsten af luftvejsinfektioner og allergier samt fugt ved kuldebroer.",
+                "pl": "Wilgotność względna (RH) to stosunek wilgoci zawartej w powietrzu. RH może być zbyt niska lub zbyt wysoka. RH może wpływać na częstość infekcji dróg oddechowych i alergii, a także na wilgoć przy mostkach termicznych.",
+                "ko": "상대습도(RH)는 공기 중에 포함된 수분의 비율입니다. 상대습도는 너무 낮거나 너무 높을 수 있습니다. 상대습도는 호흡기 감염과 알레르기 발생, 그리고 열교 부근의 결로에 영향을 줄 수 있습니다.",
+                "ar": "الرطوبة النسبية هي نسبة الرطوبة الموجودة في الهواء. قد تكون الرطوبة النسبية منخفضة جدًا أو مرتفعة جدًا، ويمكن أن تؤثر في الإصابة بالتهابات الجهاز التنفسي والحساسية، وكذلك في التكثف قرب الجسور الحرارية."
+              }
+            },
+            {
+              "id": "q_rh_2",
+              "type": "number",
+              "value": 25,
+              "label": {
+                "en": "Normal from",
+                "nl": "Normaal vanaf",
+                "de": "Normal ab",
+                "fr": "Normal à partir de",
+                "it": "Normale da",
+                "sv": "Normal från",
+                "no": "Normal fra",
+                "es": "Normal desde",
+                "da": "Normal fra",
+                "ru": "Норма от",
+                "pl": "Normalny od",
+                "ko": "정상 기준",
+                "ar": "طبيعي من"
+              },
+              "units": "%"
+            },
+            {
+              "id": "q_rh_3",
+              "type": "number",
+              "value": 60,
+              "label": {
+                "en": "Medium high from",
+                "nl": "Medium hoog vanaf",
+                "de": "Mittel hoch ab",
+                "fr": "Moyen haut à partir de",
+                "it": "Medio alto da",
+                "sv": "Medel hög från",
+                "no": "Middels høy fra",
+                "es": "Medio alto desde",
+                "da": "Middel høj fra",
+                "ru": "Выше нормы от",
+                "pl": "Średnio wysoki od",
+                "ko": "다소 높음 기준",
+                "ar": "مرتفع قليلًا من"
+              },
+              "units": "%"
+            },
+            {
+              "id": "q_rh_4",
+              "type": "number",
+              "value": 70,
+              "label": {
+                "en": "Too high from",
+                "nl": "Te hoog vanaf",
+                "de": "Zu hoch ab",
+                "fr": "Trop haut à partir de",
+                "it": "Troppo alto da",
+                "sv": "För hög från",
+                "no": "For høy fra",
+                "es": "Demasiado alto desde",
+                "da": "For høj fra",
+                "ru": "Слишком высоко от",
+                "pl": "Za wysoko od",
+                "ko": "너무 높음 기준",
+                "ar": "مرتفع جدًا من"
+              },
+              "units": "%"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "q_temp",
+          "label": {
+            "en": "Temperature – limits (Renson)",
+            "nl": "Temperatuur – grenzen (Renson)",
+            "de": "Temperatur – Grenzwerte (Renson)",
+            "fr": "Température – seuils (Renson)",
+            "it": "Temperatura – soglie (Renson)",
+            "sv": "Temperatur – gränsvärden (Renson)",
+            "no": "Temperatur – grenseverdier (Renson)",
+            "es": "Temperatura – límites (Renson)",
+            "da": "Temperatur – grænseværdier (Renson)",
+            "ru": "Температура – пороги (Renson)",
+            "pl": "Temperatura – progi (Renson)",
+            "ko": "온도 – 기준값 (Renson)",
+            "ar": "درجة الحرارة – الحدود (Renson)"
+          },
+          "children": [
+            {
+              "id": "q_temp_1",
+              "type": "number",
+              "value": 18,
+              "label": {
+                "en": "Medium low from",
+                "nl": "Medium laag vanaf",
+                "de": "Mittel niedrig ab",
+                "fr": "Moyen bas à partir de",
+                "it": "Medio basso da",
+                "sv": "Medel låg från",
+                "no": "Middels lav fra",
+                "es": "Medio bajo desde",
+                "da": "Middel lav fra",
+                "ru": "Ниже нормы от",
+                "pl": "Średnio niski od",
+                "ko": "다소 낮음 기준",
+                "ar": "منخفض قليلًا من"
+              },
+              "units": "°C",
+              "hint": {
+                "de": "Wärme- oder Kältemessung Wenn die Innentemperatur steigt, steigt die Herzfrequenz des Menschen und die Gefäße dehnen sich aus, um mehr Blut in die äußeren Hautschichten zu bringen, wo die Wärme abgegeben wird. Wenn mehr Blut zur Kühlung auf die Körperoberfläche gelangt, steht für die Versorgung der Muskeln, des Gehirns und anderer innerer Organe weniger Blut zur Verfügung.",
+                "en": "A measure of how hot or cold it is. When the internal temperature rises, people’s heart rate increases and vessels expand to bring more blood to the outer layers of skin, where the heat is released. When more blood goes toward the body surface for cooling, less is available to serve the muscles, brain and other internal organs.",
+                "fr": "Une mesure de la chaleur ou du froid. Quand la température intérieure augmente, la fréquence cardiaque des personnes augmente et les vaisseaux sanguins se dilatent pour laisser aller davantage de sang vers les couches extérieures de la peau, où la chaleur peut s'échapper. Lorsque davantage de sang circule à la surface du corps pour rafraîchir, il y en a moins de disponible pour alimenter les muscles, le cerveau et les organes internes.",
+                "nl": "Een maat voor hoe warm of koud het is. Wanneer de interne temperatuur stijgt, neemt de hartfrequentie van mensen toe en zetten de bloedvaten uit om meer bloed naar de buitenste huidlagen te brengen, waar de warmte vrijkomt. Wanneer er meer bloed naar het lichaamsoppervlak stroomt om af te koelen, is er minder beschikbaar om de spieren, de hersenen en andere inwendige organen van bloed te voorzien.",
+                "ru": "Показатель того, насколько жарко или холодно. Когда внутренняя температура повышается, сердцебиение человека учащается, а сосуды расширяются, чтобы доставить больше крови к внешним слоям кожи, где происходит отдача тепла. Чем больше крови направляется к поверхности тела для охлаждения, тем меньше остается для мышц, мозга и других внутренних органов.",
+                "it": "Una misura di quanto fa caldo o freddo. Quando la temperatura interna sale, il battito cardiaco aumenta e i vasi si dilatano per portare più sangue negli strati esterni della pelle, dove il calore viene rilasciato. Quando più sangue va verso la superficie del corpo per raffreddarlo, ne resta meno per muscoli, cervello e altri organi interni.",
+                "sv": "Ett mått på hur varmt eller kallt det är. När inomhustemperaturen stiger ökar pulsen och kärlen vidgas för att föra mer blod till hudens yttre lager, där värmen avges. När mer blod går till kroppsytan för att kyla, finns mindre kvar för musklerna, hjärnan och andra inre organ.",
+                "no": "Et mål på hvor varmt eller kaldt det er. Når innetemperaturen stiger, øker pulsen og blodårene utvider seg for å føre mer blod til de ytre hudlagene, der varmen avgis. Når mer blod går til kroppsoverflaten for avkjøling, blir det mindre igjen til musklene, hjernen og andre indre organer.",
+                "es": "Una medida de cuánto calor o frío hace. Cuando sube la temperatura interior, el ritmo cardíaco aumenta y los vasos se dilatan para llevar más sangre a las capas externas de la piel, donde se libera el calor. Cuando más sangre va a la superficie del cuerpo para enfriarlo, queda menos para los músculos, el cerebro y otros órganos internos.",
+                "da": "Et mål for hvor varmt eller koldt det er. Når indetemperaturen stiger, øges pulsen, og blodkarrene udvider sig for at føre mere blod til hudens ydre lag, hvor varmen afgives. Når mere blod går til kroppens overflade for at køle, er der mindre tilbage til musklerne, hjernen og andre indre organer.",
+                "pl": "Miara tego, jak jest ciepło lub zimno. Gdy temperatura wewnątrz rośnie, przyspiesza tętno, a naczynia rozszerzają się, aby doprowadzić więcej krwi do zewnętrznych warstw skóry, gdzie oddawane jest ciepło. Gdy więcej krwi płynie do powierzchni ciała w celu chłodzenia, mniej jej trafia do mięśni, mózgu i innych narządów wewnętrznych.",
+                "ko": "덥거나 추운 정도를 나타내는 척도입니다. 실내 온도가 오르면 심박수가 증가하고 혈관이 확장되어 열이 방출되는 피부 바깥층으로 더 많은 혈액이 흐릅니다. 냉각을 위해 몸 표면으로 혈액이 더 많이 가면 근육, 뇌 및 기타 내부 장기에 공급되는 혈액은 줄어듭니다.",
+                "ar": "مقياس لمدى الحرارة أو البرودة. عندما ترتفع درجة الحرارة الداخلية، يزداد معدل ضربات القلب وتتوسع الأوعية لنقل مزيد من الدم إلى الطبقات الخارجية من الجلد حيث تُطلق الحرارة. وعندما يتجه مزيد من الدم إلى سطح الجسم للتبريد، يقل ما يتوفر للعضلات والدماغ والأعضاء الداخلية الأخرى."
+              }
+            },
+            {
+              "id": "q_temp_2",
+              "type": "number",
+              "value": 20,
+              "label": {
+                "en": "Normal from",
+                "nl": "Normaal vanaf",
+                "de": "Normal ab",
+                "fr": "Normal à partir de",
+                "it": "Normale da",
+                "sv": "Normal från",
+                "no": "Normal fra",
+                "es": "Normal desde",
+                "da": "Normal fra",
+                "ru": "Норма от",
+                "pl": "Normalny od",
+                "ko": "정상 기준",
+                "ar": "طبيعي من"
+              },
+              "units": "°C"
+            },
+            {
+              "id": "q_temp_3",
+              "type": "number",
+              "value": 27,
+              "label": {
+                "en": "Medium high from",
+                "nl": "Medium hoog vanaf",
+                "de": "Mittel hoch ab",
+                "fr": "Moyen haut à partir de",
+                "it": "Medio alto da",
+                "sv": "Medel hög från",
+                "no": "Middels høy fra",
+                "es": "Medio alto desde",
+                "da": "Middel høj fra",
+                "ru": "Выше нормы от",
+                "pl": "Średnio wysoki od",
+                "ko": "다소 높음 기준",
+                "ar": "مرتفع قليلًا من"
+              },
+              "units": "°C"
+            },
+            {
+              "id": "q_temp_4",
+              "type": "number",
+              "value": 28,
+              "label": {
+                "en": "Too high from",
+                "nl": "Te hoog vanaf",
+                "de": "Zu hoch ab",
+                "fr": "Trop haut à partir de",
+                "it": "Troppo alto da",
+                "sv": "För hög från",
+                "no": "For høy fra",
+                "es": "Demasiado alto desde",
+                "da": "For høj fra",
+                "ru": "Слишком высоко от",
+                "pl": "Za wysoko od",
+                "ko": "너무 높음 기준",
+                "ar": "مرتفع جدًا من"
+              },
+              "units": "°C"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "q_voc",
+          "label": {
+            "en": "VOC – limits (Renson)",
+            "nl": "VOC – grenzen (Renson)",
+            "de": "VOC – Grenzwerte (Renson)",
+            "fr": "COV – seuils (Renson)",
+            "it": "COV – soglie (Renson)",
+            "sv": "VOC – gränsvärden (Renson)",
+            "no": "VOC – grenseverdier (Renson)",
+            "es": "COV – límites (Renson)",
+            "da": "VOC – grænseværdier (Renson)",
+            "ru": "ЛОС – пороги (Renson)",
+            "pl": "LZO – progi (Renson)",
+            "ko": "VOC – 기준값 (Renson)",
+            "ar": "المركبات العضوية المتطايرة – الحدود (Renson)"
+          },
+          "children": [
+            {
+              "id": "q_voc_1",
+              "type": "number",
+              "value": 1250,
+              "label": {
+                "en": "Medium from",
+                "nl": "Medium vanaf",
+                "de": "Mittel ab",
+                "fr": "Moyen à partir de",
+                "it": "Medio da",
+                "sv": "Medel från",
+                "no": "Middels fra",
+                "es": "Medio desde",
+                "da": "Middel fra",
+                "ru": "Средний от",
+                "pl": "Średni od",
+                "ko": "보통 기준",
+                "ar": "متوسط من"
+              },
+              "units": "ppm",
+              "hint": {
+                "de": "Flüchtige organische Verbindungen (engl. VOC) sind organische Verbindungen, die leicht zu Dämpfen oder Gasen werden; diese können sich auf die Gesundheit negativ auswirken und z.B. Kopfschmerzen, Konzentrationsverlust, Müdigkeit und Energiemangel verursachen. VOC-Konzentrationen sind im Innenbereich konstant höher als im Außenbereich. Einige VOCs erzeugen einen gewissen Geruch, andere nicht, weshalb es wichtig ist, sie zu messen und ausreichend zu lüften.",
+                "en": "Volatile Organic Compounds are organic compounds that easily become vapors or gases, which may have adverse health effects such as headaches, loss of concentration, sleepiness and low energy. VOC concentrations are consistently higher indoors than outdoors. Some VOC’s generate a certain smell, while others don’t, which is why it is important to measure them and ventilate appropriately.",
+                "fr": "Les Composés Organiques Volatiles sont des composés organiques qui se transforment facilement en vapeur ou gaz.  Ils peuvent avoir des effets néfastes pour la santé, tels que maux de tête, perte de concentration, somnolence et manque d'énergie.  Les concentrations de COV sont supérieures à l'intérieur qu'à l'extérieur. Certains COV dégagent une odeur particulière, tandis que d'autres non.  C'est pourquoi il est important de les mesurer afin de ventiler correctement. ",
+                "nl": "Vluchtige Organische Componenten zijn organische verbindingen die gemakkelijk overgaan in dampvormige of gasvormige toestand. Dit kan nadelige gezondheidseffecten hebben, zoals hoofdpijn, concentratieverlies, slaperigheid en een laag energieniveau. De VOC-concentraties zijn consequent hoger binnen dan buiten. Sommige VOC's geven een bepaalde geur af, terwijl andere dat niet doen. Daarom is het belangrijk om ze te meten en op de juiste wijze weg te ventileren.",
+                "ru": "Летучие органические соединения — органические вещества, легко превращающиеся в пар или газ и оказывающие негативное влияние на здоровье человека, приводя к головным болям, снижению концентрации, сонливости и потере энергии. Концентрация ЛОС в помещении всегда выше, чем на улице. Некоторые ЛОС имеют характерный запах, в то время как другие не пахнут; именно поэтому важно надлежащим образом измерять уровень их содержания в воздухе и вентилировать помещение.",
+                "it": "I composti organici volatili (COV) sono composti organici che diventano facilmente vapori o gas e possono avere effetti negativi sulla salute, come mal di testa, perdita di concentrazione, sonnolenza e poca energia. Le concentrazioni di COV sono sempre più alte all’interno che all’esterno. Alcuni COV hanno un odore, altri no: per questo è importante misurarli e ventilare in modo adeguato.",
+                "sv": "Flyktiga organiska föreningar (VOC) är organiska ämnen som lätt blir ånga eller gas och kan ge hälsoeffekter som huvudvärk, koncentrationssvårigheter, trötthet och låg energi. VOC-halterna är alltid högre inomhus än utomhus. Vissa VOC luktar, andra inte – därför är det viktigt att mäta dem och ventilera rätt.",
+                "no": "Flyktige organiske forbindelser (VOC) er organiske stoffer som lett blir damp eller gass og kan gi helseplager som hodepine, konsentrasjonsvansker, søvnighet og lite energi. VOC-nivåene er alltid høyere innendørs enn utendørs. Noen VOC lukter, andre ikke – derfor er det viktig å måle dem og ventilere riktig.",
+                "es": "Los compuestos orgánicos volátiles (COV) son compuestos orgánicos que se convierten fácilmente en vapor o gas y pueden tener efectos negativos para la salud, como dolor de cabeza, falta de concentración, somnolencia y poca energía. Las concentraciones de COV son siempre más altas en interiores que en exteriores. Algunos COV huelen y otros no, por eso es importante medirlos y ventilar adecuadamente.",
+                "da": "Flygtige organiske forbindelser (VOC) er organiske stoffer, der let bliver til damp eller gas og kan give helbredsgener som hovedpine, koncentrationsbesvær, søvnighed og lav energi. VOC-niveauet er altid højere indendørs end udendørs. Nogle VOC lugter, andre ikke – derfor er det vigtigt at måle dem og ventilere korrekt.",
+                "pl": "Lotne związki organiczne (LZO) to związki organiczne, które łatwo przechodzą w parę lub gaz i mogą szkodzić zdrowiu, powodując bóle głowy, utratę koncentracji, senność i brak energii. Stężenia LZO są zawsze wyższe w pomieszczeniach niż na zewnątrz. Niektóre LZO mają zapach, inne nie, dlatego ważne jest, aby je mierzyć i odpowiednio wentylować.",
+                "ko": "휘발성 유기 화합물(VOC)은 쉽게 증기나 기체가 되는 유기 화합물로, 두통, 집중력 저하, 졸음, 무기력 등 건강에 나쁜 영향을 줄 수 있습니다. VOC 농도는 항상 실외보다 실내에서 더 높습니다. 냄새가 나는 VOC도 있고 그렇지 않은 VOC도 있으므로 측정하고 적절히 환기하는 것이 중요합니다.",
+                "ar": "المركبات العضوية المتطايرة مركبات عضوية تتحول بسهولة إلى بخار أو غاز، وقد تسبب آثارًا صحية سلبية مثل الصداع وضعف التركيز والنعاس وانخفاض الطاقة. تكون تركيزاتها دائمًا أعلى في الداخل منها في الخارج. بعضها له رائحة وبعضها لا، لذا من المهم قياسها والتهوية بشكل مناسب."
+              }
+            },
+            {
+              "id": "q_voc_2",
+              "type": "number",
+              "value": 2000,
+              "label": {
+                "en": "High from",
+                "nl": "Hoog vanaf",
+                "de": "Hoch ab",
+                "fr": "Élevé à partir de",
+                "it": "Alto da",
+                "sv": "Hög från",
+                "no": "Høy fra",
+                "es": "Alto desde",
+                "da": "Høj fra",
+                "ru": "Высокий от",
+                "pl": "Wysoki od",
+                "ko": "높음 기준",
+                "ar": "مرتفع من"
+              },
+              "units": "ppm"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "q_light",
+          "label": {
+            "en": "Light – limits (Renson)",
+            "nl": "Licht – grenzen (Renson)",
+            "de": "Licht – Grenzwerte (Renson)",
+            "fr": "Lumière – seuils (Renson)",
+            "it": "Luce – soglie (Renson)",
+            "sv": "Ljus – gränsvärden (Renson)",
+            "no": "Lys – grenseverdier (Renson)",
+            "es": "Luz – límites (Renson)",
+            "da": "Lys – grænseværdier (Renson)",
+            "ru": "Свет – пороги (Renson)",
+            "pl": "Światło – progi (Renson)",
+            "ko": "조도 – 기준값 (Renson)",
+            "ar": "الإضاءة – الحدود (Renson)"
+          },
+          "children": [
+            {
+              "id": "q_light_1",
+              "type": "number",
+              "value": 6500,
+              "label": {
+                "en": "Medium from",
+                "nl": "Medium vanaf",
+                "de": "Mittel ab",
+                "fr": "Moyen à partir de",
+                "it": "Medio da",
+                "sv": "Medel från",
+                "no": "Middels fra",
+                "es": "Medio desde",
+                "da": "Middel fra",
+                "ru": "Средний от",
+                "pl": "Średni od",
+                "ko": "보통 기준",
+                "ar": "متوسط من"
+              },
+              "units": "lux",
+              "hint": {
+                "de": "Diese Aspekte beeinträchtigen das Wohlbefinden von Personen, spielen aber auch in der Umgebung eine wichtige Rolle.\nGeeignete Beleuchtung ist Voraussetzung für effektives Arbeiten, Motivation und eine positive/kreative Atmosphäre.\n\nIntensives Licht kann zu müden Augen und Migräne führen, was sich auf die Produktivität und Konzentration auswirkt.",
+                "en": "These aspects affect a person's wellbeing, but their use in the environment is also important.\nThe right lighting are needed to carry out work tasks, to motivate and to create a positive/creative atmosphere.\n\nLight intensity can lead to eye fatigue and migraine, which can hamper productivity and focus.",
+                "fr": "Ces aspects affectent le bien-être d’une personne, mais leur utilisation dans l’environnement est également importante.\nUn bon éclairage est nécessaire pour effectuer des tâches, motiver et créer une atmosphère positive/créative.\n\nL'intensité lumineuse peut entraîner une fatigue oculaire et des migraines, ce qui peut entraver la productivité et la concentration.",
+                "nl": "Deze aspecten zijn van invloed op het welzijn van een persoon, maar ook het gebruik ervan in de omgeving is belangrijk. De juiste verlichting is nodig om werktaken uit te voeren, te motiveren en een positieve/creatieve sfeer te creëren. Lichtintensiteit kan leiden tot vermoeidheid van de ogen en migraine, wat de productiviteit en concentratie kan belemmeren.",
+                "ru": "Эти аспекты влияют на самочувствие человека, но их использование в окружающей среде также важно.\nПравильное освещение необходимо для выполнения рабочих задач, мотивации и создания позитивной/творческой атмосферы.\n\nИнтенсивность света может привести к усталости глаз и мигрени, что может помешать продуктивности и концентрации внимания.",
+                "it": "Questi aspetti influiscono sul benessere di una persona, ma è importante anche il loro uso nell’ambiente.\nUna giusta illuminazione serve per svolgere le attività, motivare e creare un’atmosfera positiva e creativa.\n\nL’intensità della luce può causare affaticamento degli occhi ed emicrania, riducendo produttività e concentrazione.",
+                "sv": "Dessa aspekter påverkar en persons välbefinnande, men även hur de används i miljön är viktigt.\nRätt belysning behövs för att utföra arbetsuppgifter, motivera och skapa en positiv och kreativ stämning.\n\nLjusintensitet kan leda till trötta ögon och migrän, vilket kan försämra produktivitet och fokus.",
+                "no": "Disse aspektene påvirker en persons velvære, men også hvordan de brukes i omgivelsene er viktig.\nRiktig belysning trengs for å utføre arbeidsoppgaver, motivere og skape en positiv og kreativ stemning.\n\nLysintensitet kan føre til slitne øyne og migrene, noe som kan svekke produktivitet og fokus.",
+                "es": "Estos aspectos afectan al bienestar de una persona, pero también es importante su uso en el entorno.\nUna iluminación adecuada es necesaria para realizar tareas, motivar y crear un ambiente positivo y creativo.\n\nLa intensidad de la luz puede provocar fatiga visual y migraña, lo que puede reducir la productividad y la concentración.",
+                "da": "Disse aspekter påvirker en persons velvære, men det er også vigtigt, hvordan de bruges i omgivelserne.\nDen rette belysning er nødvendig for at udføre arbejdsopgaver, motivere og skabe en positiv og kreativ stemning.\n\nLysintensitet kan føre til trætte øjne og migræne, hvilket kan hæmme produktivitet og fokus.",
+                "pl": "Te aspekty wpływają na samopoczucie człowieka, ale ważne jest też ich wykorzystanie w otoczeniu.\nOdpowiednie oświetlenie jest potrzebne do wykonywania pracy, motywowania i tworzenia pozytywnej, twórczej atmosfery.\n\nNatężenie światła może prowadzić do zmęczenia oczu i migreny, co obniża wydajność i koncentrację.",
+                "ko": "이러한 요소는 사람의 웰빙에 영향을 주며, 환경에서의 사용 방식도 중요합니다.\n업무를 수행하고 동기를 부여하며 긍정적이고 창의적인 분위기를 만들려면 적절한 조명이 필요합니다.\n\n빛의 세기는 눈의 피로와 편두통을 일으켜 생산성과 집중력을 떨어뜨릴 수 있습니다.",
+                "ar": "تؤثر هذه الجوانب في راحة الإنسان، كما أن طريقة استخدامها في المكان مهمة أيضًا.\nالإضاءة المناسبة ضرورية لأداء المهام وللتحفيز ولخلق أجواء إيجابية ومبدعة.\n\nقد تؤدي شدة الضوء إلى إجهاد العين والصداع النصفي، مما قد يضعف الإنتاجية والتركيز."
+              }
+            },
+            {
+              "id": "q_light_2",
+              "type": "number",
+              "value": 30000,
+              "label": {
+                "en": "High from",
+                "nl": "Hoog vanaf",
+                "de": "Hoch ab",
+                "fr": "Élevé à partir de",
+                "it": "Alto da",
+                "sv": "Hög från",
+                "no": "Høy fra",
+                "es": "Alto desde",
+                "da": "Høj fra",
+                "ru": "Высокий от",
+                "pl": "Wysoki od",
+                "ko": "높음 기준",
+                "ar": "مرتفع من"
+              },
+              "units": "lux"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "q_sound",
+          "label": {
+            "en": "Noise – limits (Renson)",
+            "nl": "Geluid – grenzen (Renson)",
+            "de": "Lautstärke – Grenzwerte (Renson)",
+            "fr": "Bruit – seuils (Renson)",
+            "it": "Rumore – soglie (Renson)",
+            "sv": "Ljud – gränsvärden (Renson)",
+            "no": "Støy – grenseverdier (Renson)",
+            "es": "Ruido – límites (Renson)",
+            "da": "Støj – grænseværdier (Renson)",
+            "ru": "Шум – пороги (Renson)",
+            "pl": "Hałas – progi (Renson)",
+            "ko": "소음 – 기준값 (Renson)",
+            "ar": "الضوضاء – الحدود (Renson)"
+          },
+          "children": [
+            {
+              "id": "q_sound_1",
+              "type": "number",
+              "value": 75,
+              "label": {
+                "en": "Medium from",
+                "nl": "Medium vanaf",
+                "de": "Mittel ab",
+                "fr": "Moyen à partir de",
+                "it": "Medio da",
+                "sv": "Medel från",
+                "no": "Middels fra",
+                "es": "Medio desde",
+                "da": "Middel fra",
+                "ru": "Средний от",
+                "pl": "Średni od",
+                "ko": "보통 기준",
+                "ar": "متوسط من"
+              },
+              "units": "dB",
+              "hint": {
+                "de": "Intensive Geräusche oder gar Lärm können sich auf unseren Alltag und unser Wohlbefinden auswirken. Mithilfe dieses Sensors kann das Gerät den Schallpegel (in dB) bestimmen, den das menschliche Ohr wahrnimmt. Dadurch wird der akustische Komfort jederzeit sichergestellt.\n\nNur Geräusche, die wir hören möchten, sollen optimiert und ausgeglichen werden!",
+                "en": "The intensity of sound and noise pollution affects our lifestyle. Its quality can affect our state of happiness. For that reason, this sensor enables the device to determine the sound level (in dB) the human ear is sensitive to, thus ensuring the acoustic comfort at all times.\n\nWe only want to optimise and balance the sounds we do want to hear!",
+                "fr": "L’intensité du son et la pollution sonore affectent notre mode de vie. Sa qualité peut affecter notre état de bonheur. C’est pourquoi ce détecteur permet à l’appareil de déterminer le niveau sonore (en dB) auquel l’oreille humaine est sensible, assurant ainsi un confort acoustique à tout moment.\n\nNous voulons seulement optimiser et équilibrer les sons que nous voulons entendre !",
+                "nl": "De intensiteit van geluid en geluidsoverlast beïnvloedt onze levensstijl. De kwaliteit ervan kan onze staat van geluk beïnvloeden. Daarom kan het apparaat met deze sensor het geluidsniveau (in dB) bepalen waarvoor het menselijk oor gevoelig is, zodat het akoestische comfort te allen tijde gewaarborgd is. Wij willen alleen de geluiden optimaliseren en in balans brengen die we wel willen horen!",
+                "ru": "Интенсивность звукового и шумового загрязнения влияет на наш образ жизни. Его качество может повлиять на наше состояние счастья. По этой причине данный датчик позволяет устройству определять уровень звука (в дБ), к которому чувствительно человеческое ухо, обеспечивая тем самым акустический комфорт в любое время.\n\nМы хотим оптимизировать и сбалансировать звуки, которые мы хотим слышать!",
+                "it": "L’intensità del suono e l’inquinamento acustico influenzano il nostro stile di vita e possono incidere sul nostro benessere. Per questo il sensore permette al dispositivo di misurare il livello sonoro (in dB) a cui l’orecchio umano è sensibile, garantendo sempre il comfort acustico.\n\nVogliamo solo ottimizzare ed equilibrare i suoni che vogliamo sentire!",
+                "sv": "Ljudnivå och bullerstörningar påverkar vår livsstil och kan påverka hur vi mår. Därför låter sensorn enheten mäta ljudnivån (i dB) som det mänskliga örat är känsligt för, så att den akustiska komforten alltid säkras.\n\nVi vill bara optimera och balansera de ljud vi faktiskt vill höra!",
+                "no": "Lydnivå og støyforurensning påvirker livsstilen vår og kan påvirke hvordan vi har det. Derfor lar sensoren enheten måle lydnivået (i dB) som det menneskelige øret er følsomt for, slik at den akustiske komforten alltid ivaretas.\n\nVi vil bare optimalisere og balansere lydene vi faktisk vil høre!",
+                "es": "La intensidad del sonido y la contaminación acústica afectan a nuestro estilo de vida y pueden influir en nuestro bienestar. Por eso este sensor permite al dispositivo medir el nivel sonoro (en dB) al que es sensible el oído humano, garantizando en todo momento el confort acústico.\n\n¡Solo queremos optimizar y equilibrar los sonidos que sí queremos oír!",
+                "da": "Lydniveau og støjforurening påvirker vores livsstil og kan påvirke, hvordan vi har det. Derfor lader sensoren enheden måle det lydniveau (i dB), som det menneskelige øre er følsomt for, så den akustiske komfort altid sikres.\n\nVi vil kun optimere og balancere de lyde, vi faktisk vil høre!",
+                "pl": "Natężenie dźwięku i hałas wpływają na nasz styl życia i samopoczucie. Dlatego ten czujnik pozwala urządzeniu mierzyć poziom dźwięku (w dB), na który wrażliwe jest ludzkie ucho, zapewniając stały komfort akustyczny.\n\nChcemy tylko optymalizować i równoważyć dźwięki, które naprawdę chcemy słyszeć!",
+                "ko": "소리의 세기와 소음 공해는 우리의 생활 방식과 행복감에 영향을 줍니다. 그래서 이 센서로 기기는 사람의 귀가 민감하게 반응하는 소음 수준(dB)을 측정하여 언제나 음향적 쾌적함을 보장합니다.\n\n우리는 듣고 싶은 소리만 최적화하고 균형을 맞추고자 합니다!",
+                "ar": "تؤثر شدة الصوت والتلوث الضوضائي في نمط حياتنا وقد تؤثر في شعورنا بالسعادة. لذلك يتيح هذا المستشعر للجهاز قياس مستوى الصوت (بالديسيبل) الذي تتحسس له الأذن البشرية، لضمان الراحة الصوتية في جميع الأوقات.\n\nنريد فقط تحسين الأصوات التي نرغب في سماعها وموازنتها!"
+              }
+            },
+            {
+              "id": "q_sound_2",
+              "type": "number",
+              "value": 85,
+              "label": {
+                "en": "Too high from",
+                "nl": "Te hoog vanaf",
+                "de": "Zu hoch ab",
+                "fr": "Trop haut à partir de",
+                "it": "Troppo alto da",
+                "sv": "För hög från",
+                "no": "For høy fra",
+                "es": "Demasiado alto desde",
+                "da": "For høj fra",
+                "ru": "Слишком высоко от",
+                "pl": "Za wysoko od",
+                "ko": "너무 높음 기준",
+                "ar": "مرتفع جدًا من"
+              },
+              "units": "dB"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "q_comfort",
+          "label": {
+            "en": "Comfort index – limits (Renson)",
+            "nl": "Comfortindex – grenzen (Renson)",
+            "de": "Komfortindex – Grenzwerte (Renson)",
+            "fr": "Indice de confort – seuils (Renson)",
+            "it": "Indice di comfort – soglie (Renson)",
+            "sv": "Komfortindex – gränsvärden (Renson)",
+            "no": "Komfortindeks – grenseverdier (Renson)",
+            "es": "Índice de confort – límites (Renson)",
+            "da": "Komfortindeks – grænseværdier (Renson)",
+            "ru": "Индекс комфорта – пороги (Renson)",
+            "pl": "Indeks komfortu – progi (Renson)",
+            "ko": "쾌적 지수 – 기준값 (Renson)",
+            "ar": "مؤشر الراحة – الحدود (Renson)"
+          },
+          "children": [
+            {
+              "id": "q_comfort_1",
+              "type": "number",
+              "value": 60,
+              "label": {
+                "en": "Medium from",
+                "nl": "Medium vanaf",
+                "de": "Mittel ab",
+                "fr": "Moyen à partir de",
+                "it": "Medio da",
+                "sv": "Medel från",
+                "no": "Middels fra",
+                "es": "Medio desde",
+                "da": "Middel fra",
+                "ru": "Средний от",
+                "pl": "Średni od",
+                "ko": "보통 기준",
+                "ar": "متوسط من"
+              },
+              "hint": {
+                "de": "Dies ist eine allgemeine Berechnung für verschiedene Sensorablesungen, die alle 30 Sekunden stattfinden.\nBei diesen Ablesungen werden bestimmte Klassen berücksichtigt, und wenn eine Klasse die zugehörigen Grenzwerte überschreitet, wird eine andere Farbe angezeigt.\nDie drei festen Farben bleiben jedoch Blau, Orange und Rot.",
+                "en": "This is a general calculation of different sensor readings occurring every 30 seconds.\nThese readings operate according to certain classes, and if a class exceeds its limit values, it will show a different color.\nHowever, the three fixed colors remain: blue, orange and red.",
+                "fr": "Il s’agit d’un calcul général de différents relevés de détecteurs qui sont réalisés toutes les 30 secondes.\nCes relevés fonctionnent selon certaines classes, et si une classe dépasse ses valeurs limites, elle affichera une couleur différente.\nLes trois couleurs fixes restent toutefois : bleu, orange et rouge.",
+                "nl": "Dit is een algemene berekening van verschillende sensoruitlezingen die om de 30 seconden plaatsvinden. Deze uitlezingen werken volgens bepaalde klassen, en als een klasse haar grenswaarden overschrijdt, zal zij een andere kleur tonen. De drie vaste kleuren blijven echter: blauw, oranje en rood.",
+                "ru": "Это общий расчет различных показаний датчиков, происходящий каждые 30 секунд. Значения показаний распределены по определенным классам, и если они превышают установленные предельные значения, это отображается цветом.\nВсего фиксированных цвета три: синий, оранжевый и красный.",
+                "it": "È un calcolo generale di diverse letture dei sensori eseguito ogni 30 secondi.\nLe letture funzionano per classi: se una classe supera i propri valori limite, viene mostrato un colore diverso.\nI tre colori fissi restano comunque: blu, arancione e rosso.",
+                "sv": "Detta är en samlad beräkning av olika sensoravläsningar som görs var 30:e sekund.\nAvläsningarna delas in i klasser, och om en klass överskrider sina gränsvärden visas en annan färg.\nDe tre fasta färgerna är dock alltid blå, orange och röd.",
+                "no": "Dette er en samlet beregning av ulike sensoravlesninger som gjøres hvert 30. sekund.\nAvlesningene deles inn i klasser, og hvis en klasse overskrider grenseverdiene sine, vises en annen farge.\nDe tre faste fargene er likevel alltid blå, oransje og rød.",
+                "es": "Es un cálculo general de distintas lecturas de sensores que se realiza cada 30 segundos.\nLas lecturas funcionan por clases y, si una clase supera sus valores límite, se muestra otro color.\nAun así, los tres colores fijos siguen siendo azul, naranja y rojo.",
+                "da": "Dette er en samlet beregning af forskellige sensoraflæsninger, der foretages hvert 30. sekund.\nAflæsningerne inddeles i klasser, og hvis en klasse overskrider sine grænseværdier, vises en anden farve.\nDe tre faste farver er dog altid blå, orange og rød.",
+                "pl": "To ogólne obliczenie różnych odczytów czujników wykonywane co 30 sekund.\nOdczyty działają według klas – jeśli klasa przekroczy swoje wartości graniczne, pokazywany jest inny kolor.\nTrzy stałe kolory pozostają jednak takie same: niebieski, pomarańczowy i czerwony.",
+                "ko": "30초마다 이루어지는 여러 센서 측정값의 종합 계산입니다.\n측정값은 등급별로 구분되며, 어떤 등급이 한계값을 넘으면 다른 색으로 표시됩니다.\n다만 세 가지 고정 색상은 파랑, 주황, 빨강입니다.",
+                "ar": "هذا حساب عام لقراءات مستشعرات مختلفة يتم كل 30 ثانية.\nتعمل القراءات وفق فئات، وإذا تجاوزت فئة قيمها الحدية يظهر لون مختلف.\nومع ذلك تبقى الألوان الثلاثة الثابتة: الأزرق والبرتقالي والأحمر."
+              }
+            },
+            {
+              "id": "q_comfort_2",
+              "type": "number",
+              "value": 80,
+              "label": {
+                "en": "Good from",
+                "nl": "Goed vanaf",
+                "de": "Gut ab",
+                "fr": "Bon à partir de",
+                "it": "Buono da",
+                "sv": "Bra från",
+                "no": "Bra fra",
+                "es": "Bueno desde",
+                "da": "God fra",
+                "ru": "Хорошо от",
+                "pl": "Dobry od",
+                "ko": "좋음 기준",
+                "ar": "جيد من"
               }
             }
           ]
@@ -1154,7 +2464,9 @@
         "measure_temperature",
         "measure_humidity",
         "measure_voc_raw",
-        "button.restart"
+        "button.restart",
+        "renson_quality_rh",
+        "renson_quality_temp"
       ],
       "images": {
         "small": "/drivers/waves/assets/images/small.png",
@@ -1426,19 +2738,19 @@
                 "ar": "الحد الأدنى للتهوية"
               },
               "hint": {
-                "en": "Percentage of the nominal air flow of this room.",
-                "nl": "Percentage van het nominale debiet van deze ruimte.",
-                "de": "Prozentsatz der Nennluftmenge dieses Raums.",
-                "fr": "Pourcentage du débit nominal de cette pièce.",
-                "it": "Percentuale della portata nominale di questa stanza.",
-                "sv": "Procent av rummets nominella luftflöde.",
-                "no": "Prosent av rommets nominelle luftmengde.",
-                "es": "Porcentaje del caudal nominal de esta estancia.",
-                "da": "Procent af rummets nominelle luftmængde.",
-                "ru": "Процент от номинального расхода воздуха этого помещения.",
-                "pl": "Procent nominalnego przepływu powietrza w tym pomieszczeniu.",
-                "ko": "이 공간의 정격 풍량 대비 백분율.",
-                "ar": "نسبة مئوية من التدفق الاسمي لهذه الغرفة."
+                "en": "Percentage of the nominal air flow of this room.\n\nThe extraction flow is fully automatic depending on the measured air quality using a demand-controlled process. If the air in a room is still of good quality, then the extraction in that room is reduced, ensuring maximum energy savings.",
+                "nl": "Percentage van het nominale debiet van deze ruimte.\n\nHet afvoerdebiet wordt volautomatisch bijgestuurd in functie van de gemeten luchtkwaliteit door middel van vraagsturing. Is de lucht in een ruimte nog van goede kwaliteit, dan wordt het afvoerdebiet in die ruimte verlaagd om zoveel mogelijk energie te besparen.",
+                "de": "Prozentsatz der Nennluftmenge dieses Raums.\n\nDer Abluftvolumenstrom ist bedarfsabhängig. Wird eine schlechte Luftqualität in einem Raum gemessen, wird nur in dem Raum mit einem höheren Luftwechsel gefahren, bis die Luftqualität wieder gut ist. Dann geht die Anlage wieder überall in den reduzierten Luftwechsel (Grundlüftung). Durch diese vollautomatische Anpassung kann viel Energie gespart werden, weil immer nur da stärker gelüftet wird, wo es auch tatsächlich notwendig ist.",
+                "fr": "Pourcentage du débit nominal de cette pièce.\n\nLe débit d'extraction est entièrement réglé en fonction de la qualité de l'air mesurée au moyen de la commande à la demande. Si la qualité de l'air dans une pièce est bonne, le débit d'extraction est diminué dans cette pièce pour économiser au maximum l'énergie.",
+                "it": "Percentuale della portata nominale di questa stanza.\n\nLa portata di estrazione è regolata in modo completamente automatico in base alla qualità dell’aria misurata (ventilazione a richiesta). Se l’aria in una stanza è ancora di buona qualità, l’estrazione in quella stanza viene ridotta per risparmiare il più possibile energia.",
+                "sv": "Procent av rummets nominella luftflöde.\n\nFrånluftsflödet regleras helt automatiskt utifrån den uppmätta luftkvaliteten (behovsstyrning). Om luften i ett rum fortfarande är bra minskas frånluften där för att spara så mycket energi som möjligt.",
+                "no": "Prosent av rommets nominelle luftmengde.\n\nAvtrekksmengden reguleres helt automatisk ut fra den målte luftkvaliteten (behovsstyring). Hvis luften i et rom fortsatt er god, reduseres avtrekket der for å spare mest mulig energi.",
+                "es": "Porcentaje del caudal nominal de esta estancia.\n\nEl caudal de extracción se regula de forma totalmente automática según la calidad del aire medida (ventilación por demanda). Si el aire de una estancia sigue siendo de buena calidad, se reduce la extracción en ella para ahorrar la máxima energía.",
+                "da": "Procent af rummets nominelle luftmængde.\n\nUdsugningen reguleres helt automatisk ud fra den målte luftkvalitet (behovsstyring). Hvis luften i et rum stadig er god, reduceres udsugningen dér for at spare mest mulig energi.",
+                "ru": "Процент от номинального расхода воздуха этого помещения.\n\nУровень вентиляции и объем удаляемого воздуха регулируются в полностью автоматическом режиме, в соответствии с реальными потребностями в вентиляции. Если воздух в помещении хорошего качества, уровень вентиляции в данном помещении уменьшается, что позволяет обеспечить максимальную экономию энергии.",
+                "pl": "Procent nominalnego przepływu powietrza w tym pomieszczeniu.\n\nPrzepływ wywiewu jest regulowany w pełni automatycznie na podstawie zmierzonej jakości powietrza (wentylacja na żądanie). Jeśli powietrze w pomieszczeniu jest nadal dobrej jakości, wywiew w tym pomieszczeniu jest zmniejszany, aby maksymalnie oszczędzać energię.",
+                "ko": "이 공간의 정격 풍량 대비 백분율.\n\n배기 풍량은 측정된 공기질에 따라 완전 자동으로 조절됩니다(수요 제어). 방의 공기가 아직 좋으면 그 방의 배기량을 줄여 에너지를 최대한 절약합니다.",
+                "ar": "نسبة مئوية من التدفق الاسمي لهذه الغرفة.\n\nيُضبط تدفق الشفط تلقائيًا بالكامل حسب جودة الهواء المقيسة (تهوية حسب الطلب). إذا كان الهواء في الغرفة لا يزال جيدًا، يُخفَّض الشفط فيها لتوفير أكبر قدر من الطاقة."
               }
             },
             {
@@ -1483,6 +2795,246 @@
                 "ko": "Breeze 실내 온도 기준",
                 "ar": "Breeze بدءًا من درجة الحرارة الداخلية"
               }
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "q_rh",
+          "label": {
+            "en": "Humidity – limits (Renson)",
+            "nl": "Vocht – grenzen (Renson)",
+            "de": "Feuchte – Grenzwerte (Renson)",
+            "fr": "Humidité – seuils (Renson)",
+            "it": "Umidità – soglie (Renson)",
+            "sv": "Fukt – gränsvärden (Renson)",
+            "no": "Fukt – grenseverdier (Renson)",
+            "es": "Humedad – límites (Renson)",
+            "da": "Fugt – grænseværdier (Renson)",
+            "ru": "Влажность – пороги (Renson)",
+            "pl": "Wilgotność – progi (Renson)",
+            "ko": "습도 – 기준값 (Renson)",
+            "ar": "الرطوبة – الحدود (Renson)"
+          },
+          "children": [
+            {
+              "id": "q_rh_1",
+              "type": "number",
+              "value": 20,
+              "label": {
+                "en": "Medium low from",
+                "nl": "Medium laag vanaf",
+                "de": "Mittel niedrig ab",
+                "fr": "Moyen bas à partir de",
+                "it": "Medio basso da",
+                "sv": "Medel låg från",
+                "no": "Middels lav fra",
+                "es": "Medio bajo desde",
+                "da": "Middel lav fra",
+                "ru": "Ниже нормы от",
+                "pl": "Średnio niski od",
+                "ko": "다소 낮음 기준",
+                "ar": "منخفض قليلًا من"
+              },
+              "units": "%",
+              "hint": {
+                "de": "Die relative Luftfeuchtigkeit entspricht dem Verhältnis der in der Luft enthaltenen Feuchtigkeit. Die relative Luftfeuchtigkeit kann entweder zu niedrig oder zu hoch sein. Die relative Luftfeuchtigkeit kann für das Auftreten von Atemwegsinfektionen und Allergien eine Rolle spielen, und sie kann den Feuchtigkeitsgehalt in der Nähe von Wärmebrücken beeinflussen.",
+                "en": "Relative Humidity is the ratio of moisture that is contained in the air. RH can be either too low or too high. RH can affect the incidence of respiratory infections and allergies as well as moisture near thermal bridges.",
+                "fr": "L'humidité relative (HR) est la proportion d'humidité qui se trouve dans l'air. L'HR peut être trop élevée ou trop basse.  L'HR peut avoir une influence sur l'incidence d'infections des voies respiratoires et des allergies, de même que la condensation aux ponts thermiques.",
+                "nl": "Relatieve Vochtigheid (RV) is de verhouding van het vocht dat zich in de lucht bevindt. De RV kan te hoog of te laag zijn. De RV kan de incidentie van infecties van de luchtwegen en allergieën beïnvloeden, evenals condensatie bij koudebruggen.",
+                "ru": "Относительная влажность — это процентное содержание влаги в воздухе. ОВ также может быть как слишком низкой, так и слишком высокой. ОВ может способствовать распространению респираторных инфекций и аллергий, а также появлению влаги в районе термических мостов.",
+                "it": "L’umidità relativa (UR) è il rapporto dell’umidità contenuta nell’aria. L’UR può essere troppo bassa o troppo alta. L’UR può influire sull’incidenza di infezioni respiratorie e allergie, oltre che sulla condensa vicino ai ponti termici.",
+                "sv": "Relativ luftfuktighet (RH) är andelen fukt i luften. RH kan vara för låg eller för hög. RH kan påverka förekomsten av luftvägsinfektioner och allergier samt fukt vid köldbryggor.",
+                "no": "Relativ luftfuktighet (RF) er andelen fuktighet i luften. RF kan være for lav eller for høy. RF kan påvirke forekomsten av luftveisinfeksjoner og allergier, og fukt ved kuldebroer.",
+                "es": "La humedad relativa (HR) es la proporción de humedad contenida en el aire. La HR puede ser demasiado baja o demasiado alta. La HR puede influir en la incidencia de infecciones respiratorias y alergias, así como en la condensación junto a los puentes térmicos.",
+                "da": "Relativ luftfugtighed (RF) er andelen af fugt i luften. RF kan være for lav eller for høj. RF kan påvirke forekomsten af luftvejsinfektioner og allergier samt fugt ved kuldebroer.",
+                "pl": "Wilgotność względna (RH) to stosunek wilgoci zawartej w powietrzu. RH może być zbyt niska lub zbyt wysoka. RH może wpływać na częstość infekcji dróg oddechowych i alergii, a także na wilgoć przy mostkach termicznych.",
+                "ko": "상대습도(RH)는 공기 중에 포함된 수분의 비율입니다. 상대습도는 너무 낮거나 너무 높을 수 있습니다. 상대습도는 호흡기 감염과 알레르기 발생, 그리고 열교 부근의 결로에 영향을 줄 수 있습니다.",
+                "ar": "الرطوبة النسبية هي نسبة الرطوبة الموجودة في الهواء. قد تكون الرطوبة النسبية منخفضة جدًا أو مرتفعة جدًا، ويمكن أن تؤثر في الإصابة بالتهابات الجهاز التنفسي والحساسية، وكذلك في التكثف قرب الجسور الحرارية."
+              }
+            },
+            {
+              "id": "q_rh_2",
+              "type": "number",
+              "value": 30,
+              "label": {
+                "en": "Normal from",
+                "nl": "Normaal vanaf",
+                "de": "Normal ab",
+                "fr": "Normal à partir de",
+                "it": "Normale da",
+                "sv": "Normal från",
+                "no": "Normal fra",
+                "es": "Normal desde",
+                "da": "Normal fra",
+                "ru": "Норма от",
+                "pl": "Normalny od",
+                "ko": "정상 기준",
+                "ar": "طبيعي من"
+              },
+              "units": "%"
+            },
+            {
+              "id": "q_rh_3",
+              "type": "number",
+              "value": 70,
+              "label": {
+                "en": "Medium high from",
+                "nl": "Medium hoog vanaf",
+                "de": "Mittel hoch ab",
+                "fr": "Moyen haut à partir de",
+                "it": "Medio alto da",
+                "sv": "Medel hög från",
+                "no": "Middels høy fra",
+                "es": "Medio alto desde",
+                "da": "Middel høj fra",
+                "ru": "Выше нормы от",
+                "pl": "Średnio wysoki od",
+                "ko": "다소 높음 기준",
+                "ar": "مرتفع قليلًا من"
+              },
+              "units": "%"
+            },
+            {
+              "id": "q_rh_4",
+              "type": "number",
+              "value": 80,
+              "label": {
+                "en": "Too high from",
+                "nl": "Te hoog vanaf",
+                "de": "Zu hoch ab",
+                "fr": "Trop haut à partir de",
+                "it": "Troppo alto da",
+                "sv": "För hög från",
+                "no": "For høy fra",
+                "es": "Demasiado alto desde",
+                "da": "For høj fra",
+                "ru": "Слишком высоко от",
+                "pl": "Za wysoko od",
+                "ko": "너무 높음 기준",
+                "ar": "مرتفع جدًا من"
+              },
+              "units": "%"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "id": "q_temp",
+          "label": {
+            "en": "Temperature – limits (Renson)",
+            "nl": "Temperatuur – grenzen (Renson)",
+            "de": "Temperatur – Grenzwerte (Renson)",
+            "fr": "Température – seuils (Renson)",
+            "it": "Temperatura – soglie (Renson)",
+            "sv": "Temperatur – gränsvärden (Renson)",
+            "no": "Temperatur – grenseverdier (Renson)",
+            "es": "Temperatura – límites (Renson)",
+            "da": "Temperatur – grænseværdier (Renson)",
+            "ru": "Температура – пороги (Renson)",
+            "pl": "Temperatura – progi (Renson)",
+            "ko": "온도 – 기준값 (Renson)",
+            "ar": "درجة الحرارة – الحدود (Renson)"
+          },
+          "children": [
+            {
+              "id": "q_temp_1",
+              "type": "number",
+              "value": 18,
+              "label": {
+                "en": "Medium low from",
+                "nl": "Medium laag vanaf",
+                "de": "Mittel niedrig ab",
+                "fr": "Moyen bas à partir de",
+                "it": "Medio basso da",
+                "sv": "Medel låg från",
+                "no": "Middels lav fra",
+                "es": "Medio bajo desde",
+                "da": "Middel lav fra",
+                "ru": "Ниже нормы от",
+                "pl": "Średnio niski od",
+                "ko": "다소 낮음 기준",
+                "ar": "منخفض قليلًا من"
+              },
+              "units": "°C",
+              "hint": {
+                "de": "Wärme- oder Kältemessung Wenn die Innentemperatur steigt, steigt die Herzfrequenz des Menschen und die Gefäße dehnen sich aus, um mehr Blut in die äußeren Hautschichten zu bringen, wo die Wärme abgegeben wird. Wenn mehr Blut zur Kühlung auf die Körperoberfläche gelangt, steht für die Versorgung der Muskeln, des Gehirns und anderer innerer Organe weniger Blut zur Verfügung.",
+                "en": "A measure of how hot or cold it is. When the internal temperature rises, people’s heart rate increases and vessels expand to bring more blood to the outer layers of skin, where the heat is released. When more blood goes toward the body surface for cooling, less is available to serve the muscles, brain and other internal organs.",
+                "fr": "Une mesure de la chaleur ou du froid. Quand la température intérieure augmente, la fréquence cardiaque des personnes augmente et les vaisseaux sanguins se dilatent pour laisser aller davantage de sang vers les couches extérieures de la peau, où la chaleur peut s'échapper. Lorsque davantage de sang circule à la surface du corps pour rafraîchir, il y en a moins de disponible pour alimenter les muscles, le cerveau et les organes internes.",
+                "nl": "Een maat voor hoe warm of koud het is. Wanneer de interne temperatuur stijgt, neemt de hartfrequentie van mensen toe en zetten de bloedvaten uit om meer bloed naar de buitenste huidlagen te brengen, waar de warmte vrijkomt. Wanneer er meer bloed naar het lichaamsoppervlak stroomt om af te koelen, is er minder beschikbaar om de spieren, de hersenen en andere inwendige organen van bloed te voorzien.",
+                "ru": "Показатель того, насколько жарко или холодно. Когда внутренняя температура повышается, сердцебиение человека учащается, а сосуды расширяются, чтобы доставить больше крови к внешним слоям кожи, где происходит отдача тепла. Чем больше крови направляется к поверхности тела для охлаждения, тем меньше остается для мышц, мозга и других внутренних органов.",
+                "it": "Una misura di quanto fa caldo o freddo. Quando la temperatura interna sale, il battito cardiaco aumenta e i vasi si dilatano per portare più sangue negli strati esterni della pelle, dove il calore viene rilasciato. Quando più sangue va verso la superficie del corpo per raffreddarlo, ne resta meno per muscoli, cervello e altri organi interni.",
+                "sv": "Ett mått på hur varmt eller kallt det är. När inomhustemperaturen stiger ökar pulsen och kärlen vidgas för att föra mer blod till hudens yttre lager, där värmen avges. När mer blod går till kroppsytan för att kyla, finns mindre kvar för musklerna, hjärnan och andra inre organ.",
+                "no": "Et mål på hvor varmt eller kaldt det er. Når innetemperaturen stiger, øker pulsen og blodårene utvider seg for å føre mer blod til de ytre hudlagene, der varmen avgis. Når mer blod går til kroppsoverflaten for avkjøling, blir det mindre igjen til musklene, hjernen og andre indre organer.",
+                "es": "Una medida de cuánto calor o frío hace. Cuando sube la temperatura interior, el ritmo cardíaco aumenta y los vasos se dilatan para llevar más sangre a las capas externas de la piel, donde se libera el calor. Cuando más sangre va a la superficie del cuerpo para enfriarlo, queda menos para los músculos, el cerebro y otros órganos internos.",
+                "da": "Et mål for hvor varmt eller koldt det er. Når indetemperaturen stiger, øges pulsen, og blodkarrene udvider sig for at føre mere blod til hudens ydre lag, hvor varmen afgives. Når mere blod går til kroppens overflade for at køle, er der mindre tilbage til musklerne, hjernen og andre indre organer.",
+                "pl": "Miara tego, jak jest ciepło lub zimno. Gdy temperatura wewnątrz rośnie, przyspiesza tętno, a naczynia rozszerzają się, aby doprowadzić więcej krwi do zewnętrznych warstw skóry, gdzie oddawane jest ciepło. Gdy więcej krwi płynie do powierzchni ciała w celu chłodzenia, mniej jej trafia do mięśni, mózgu i innych narządów wewnętrznych.",
+                "ko": "덥거나 추운 정도를 나타내는 척도입니다. 실내 온도가 오르면 심박수가 증가하고 혈관이 확장되어 열이 방출되는 피부 바깥층으로 더 많은 혈액이 흐릅니다. 냉각을 위해 몸 표면으로 혈액이 더 많이 가면 근육, 뇌 및 기타 내부 장기에 공급되는 혈액은 줄어듭니다.",
+                "ar": "مقياس لمدى الحرارة أو البرودة. عندما ترتفع درجة الحرارة الداخلية، يزداد معدل ضربات القلب وتتوسع الأوعية لنقل مزيد من الدم إلى الطبقات الخارجية من الجلد حيث تُطلق الحرارة. وعندما يتجه مزيد من الدم إلى سطح الجسم للتبريد، يقل ما يتوفر للعضلات والدماغ والأعضاء الداخلية الأخرى."
+              }
+            },
+            {
+              "id": "q_temp_2",
+              "type": "number",
+              "value": 20,
+              "label": {
+                "en": "Normal from",
+                "nl": "Normaal vanaf",
+                "de": "Normal ab",
+                "fr": "Normal à partir de",
+                "it": "Normale da",
+                "sv": "Normal från",
+                "no": "Normal fra",
+                "es": "Normal desde",
+                "da": "Normal fra",
+                "ru": "Норма от",
+                "pl": "Normalny od",
+                "ko": "정상 기준",
+                "ar": "طبيعي من"
+              },
+              "units": "°C"
+            },
+            {
+              "id": "q_temp_3",
+              "type": "number",
+              "value": 27,
+              "label": {
+                "en": "Medium high from",
+                "nl": "Medium hoog vanaf",
+                "de": "Mittel hoch ab",
+                "fr": "Moyen haut à partir de",
+                "it": "Medio alto da",
+                "sv": "Medel hög från",
+                "no": "Middels høy fra",
+                "es": "Medio alto desde",
+                "da": "Middel høj fra",
+                "ru": "Выше нормы от",
+                "pl": "Średnio wysoki od",
+                "ko": "다소 높음 기준",
+                "ar": "مرتفع قليلًا من"
+              },
+              "units": "°C"
+            },
+            {
+              "id": "q_temp_4",
+              "type": "number",
+              "value": 28,
+              "label": {
+                "en": "Too high from",
+                "nl": "Te hoog vanaf",
+                "de": "Zu hoch ab",
+                "fr": "Trop haut à partir de",
+                "it": "Troppo alto da",
+                "sv": "För hög från",
+                "no": "For høy fra",
+                "es": "Demasiado alto desde",
+                "da": "For høj fra",
+                "ru": "Слишком высоко от",
+                "pl": "Za wysoko od",
+                "ko": "너무 높음 기준",
+                "ar": "مرتفع جدًا من"
+              },
+              "units": "°C"
             }
           ]
         },
@@ -2073,6 +3625,33 @@
       "icon": "/assets/cap/rpm.svg",
       "insights": true
     },
+    "measure_voc": {
+      "type": "number",
+      "title": {
+        "en": "VOC",
+        "nl": "VOC",
+        "de": "VOC",
+        "fr": "COV",
+        "it": "COV",
+        "sv": "VOC",
+        "no": "VOC",
+        "es": "COV",
+        "da": "VOC",
+        "ru": "ЛОС",
+        "pl": "LZO",
+        "ko": "VOC",
+        "ar": "المركبات العضوية المتطايرة"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "units": {
+        "en": "ppm"
+      },
+      "decimals": 0,
+      "insights": true,
+      "icon": "/assets/cap/voc.svg"
+    },
     "measure_voc_raw": {
       "type": "number",
       "title": {
@@ -2224,6 +3803,546 @@
             "pl": "Intensywny",
             "ko": "강력",
             "ar": "مكثف"
+          }
+        }
+      ]
+    },
+    "renson_quality_comfort": {
+      "type": "enum",
+      "title": {
+        "en": "Comfort index – quality",
+        "nl": "Comfortindex – kwaliteit",
+        "de": "Komfortindex – Qualität",
+        "fr": "Indice de confort – qualité",
+        "it": "Indice di comfort – qualità",
+        "sv": "Komfortindex – kvalitet",
+        "no": "Komfortindeks – kvalitet",
+        "es": "Índice de confort – calidad",
+        "da": "Komfortindeks – kvalitet",
+        "ru": "Индекс комфорта – качество",
+        "pl": "Indeks komfortu – jakość",
+        "ko": "쾌적 지수 품질",
+        "ar": "مؤشر الراحة – الجودة"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/cap/comfort.svg",
+      "values": [
+        {
+          "id": "bad",
+          "title": {
+            "en": "Bad",
+            "nl": "Slecht",
+            "de": "Schlecht",
+            "fr": "Mauvais",
+            "it": "Scarso",
+            "sv": "Dålig",
+            "no": "Dårlig",
+            "es": "Malo",
+            "da": "Dårlig",
+            "ru": "Плохо",
+            "pl": "Zły",
+            "ko": "나쁨",
+            "ar": "سيئ"
+          }
+        },
+        {
+          "id": "medium",
+          "title": {
+            "en": "Medium",
+            "nl": "Medium",
+            "de": "Mittel",
+            "fr": "Moyen",
+            "it": "Medio",
+            "sv": "Medel",
+            "no": "Middels",
+            "es": "Medio",
+            "da": "Middel",
+            "ru": "Средний",
+            "pl": "Średni",
+            "ko": "보통",
+            "ar": "متوسط"
+          }
+        },
+        {
+          "id": "good",
+          "title": {
+            "en": "Good",
+            "nl": "Goed",
+            "de": "Gut",
+            "fr": "Bon",
+            "it": "Buono",
+            "sv": "Bra",
+            "no": "Bra",
+            "es": "Bueno",
+            "da": "God",
+            "ru": "Хорошо",
+            "pl": "Dobry",
+            "ko": "좋음",
+            "ar": "جيد"
+          }
+        }
+      ]
+    },
+    "renson_quality_light": {
+      "type": "enum",
+      "title": {
+        "en": "Light – quality",
+        "nl": "Licht – kwaliteit",
+        "de": "Licht – Qualität",
+        "fr": "Lumière – qualité",
+        "it": "Luce – qualità",
+        "sv": "Ljus – kvalitet",
+        "no": "Lys – kvalitet",
+        "es": "Luz – calidad",
+        "da": "Lys – kvalitet",
+        "ru": "Свет – качество",
+        "pl": "Światło – jakość",
+        "ko": "조도 품질",
+        "ar": "الإضاءة – الجودة"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/cap/comfort.svg",
+      "values": [
+        {
+          "id": "good",
+          "title": {
+            "en": "Good",
+            "nl": "Goed",
+            "de": "Gut",
+            "fr": "Bon",
+            "it": "Buono",
+            "sv": "Bra",
+            "no": "Bra",
+            "es": "Bueno",
+            "da": "God",
+            "ru": "Хорошо",
+            "pl": "Dobry",
+            "ko": "좋음",
+            "ar": "جيد"
+          }
+        },
+        {
+          "id": "medium",
+          "title": {
+            "en": "Medium",
+            "nl": "Medium",
+            "de": "Mittel",
+            "fr": "Moyen",
+            "it": "Medio",
+            "sv": "Medel",
+            "no": "Middels",
+            "es": "Medio",
+            "da": "Middel",
+            "ru": "Средний",
+            "pl": "Średni",
+            "ko": "보통",
+            "ar": "متوسط"
+          }
+        },
+        {
+          "id": "high",
+          "title": {
+            "en": "High",
+            "nl": "Hoog",
+            "de": "Hoch",
+            "fr": "Élevé",
+            "it": "Alto",
+            "sv": "Hög",
+            "no": "Høy",
+            "es": "Alto",
+            "da": "Høj",
+            "ru": "Высокий",
+            "pl": "Wysoki",
+            "ko": "높음",
+            "ar": "مرتفع"
+          }
+        }
+      ]
+    },
+    "renson_quality_rh": {
+      "type": "enum",
+      "title": {
+        "en": "Humidity – quality",
+        "nl": "Vocht – kwaliteit",
+        "de": "Feuchte – Qualität",
+        "fr": "Humidité – qualité",
+        "it": "Umidità – qualità",
+        "sv": "Fukt – kvalitet",
+        "no": "Fukt – kvalitet",
+        "es": "Humedad – calidad",
+        "da": "Fugt – kvalitet",
+        "ru": "Влажность – качество",
+        "pl": "Wilgotność – jakość",
+        "ko": "습도 품질",
+        "ar": "الرطوبة – الجودة"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/cap/flow.svg",
+      "values": [
+        {
+          "id": "too_low",
+          "title": {
+            "en": "Too low",
+            "nl": "Te laag",
+            "de": "Zu niedrig",
+            "fr": "Trop bas",
+            "it": "Troppo basso",
+            "sv": "För låg",
+            "no": "For lav",
+            "es": "Demasiado bajo",
+            "da": "For lav",
+            "ru": "Слишком низко",
+            "pl": "Za nisko",
+            "ko": "너무 낮음",
+            "ar": "منخفض جدًا"
+          }
+        },
+        {
+          "id": "medium_low",
+          "title": {
+            "en": "Medium low",
+            "nl": "Medium laag",
+            "de": "Mittel niedrig",
+            "fr": "Moyen bas",
+            "it": "Medio basso",
+            "sv": "Medel låg",
+            "no": "Middels lav",
+            "es": "Medio bajo",
+            "da": "Middel lav",
+            "ru": "Ниже нормы",
+            "pl": "Średnio niski",
+            "ko": "다소 낮음",
+            "ar": "منخفض قليلًا"
+          }
+        },
+        {
+          "id": "normal",
+          "title": {
+            "en": "Normal",
+            "nl": "Normaal",
+            "de": "Normal",
+            "fr": "Normal",
+            "it": "Normale",
+            "sv": "Normal",
+            "no": "Normal",
+            "es": "Normal",
+            "da": "Normal",
+            "ru": "Норма",
+            "pl": "Normalny",
+            "ko": "정상",
+            "ar": "طبيعي"
+          }
+        },
+        {
+          "id": "medium_high",
+          "title": {
+            "en": "Medium high",
+            "nl": "Medium hoog",
+            "de": "Mittel hoch",
+            "fr": "Moyen haut",
+            "it": "Medio alto",
+            "sv": "Medel hög",
+            "no": "Middels høy",
+            "es": "Medio alto",
+            "da": "Middel høj",
+            "ru": "Выше нормы",
+            "pl": "Średnio wysoki",
+            "ko": "다소 높음",
+            "ar": "مرتفع قليلًا"
+          }
+        },
+        {
+          "id": "too_high",
+          "title": {
+            "en": "Too high",
+            "nl": "Te hoog",
+            "de": "Zu hoch",
+            "fr": "Trop haut",
+            "it": "Troppo alto",
+            "sv": "För hög",
+            "no": "For høy",
+            "es": "Demasiado alto",
+            "da": "For høj",
+            "ru": "Слишком высоко",
+            "pl": "Za wysoko",
+            "ko": "너무 높음",
+            "ar": "مرتفع جدًا"
+          }
+        }
+      ]
+    },
+    "renson_quality_sound": {
+      "type": "enum",
+      "title": {
+        "en": "Noise – quality",
+        "nl": "Geluid – kwaliteit",
+        "de": "Lautstärke – Qualität",
+        "fr": "Bruit – qualité",
+        "it": "Rumore – qualità",
+        "sv": "Ljud – kvalitet",
+        "no": "Støy – kvalitet",
+        "es": "Ruido – calidad",
+        "da": "Støj – kvalitet",
+        "ru": "Шум – качество",
+        "pl": "Hałas – jakość",
+        "ko": "소음 품질",
+        "ar": "الضوضاء – الجودة"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/cap/noise.svg",
+      "values": [
+        {
+          "id": "good",
+          "title": {
+            "en": "Good",
+            "nl": "Goed",
+            "de": "Gut",
+            "fr": "Bon",
+            "it": "Buono",
+            "sv": "Bra",
+            "no": "Bra",
+            "es": "Bueno",
+            "da": "God",
+            "ru": "Хорошо",
+            "pl": "Dobry",
+            "ko": "좋음",
+            "ar": "جيد"
+          }
+        },
+        {
+          "id": "medium",
+          "title": {
+            "en": "Medium",
+            "nl": "Medium",
+            "de": "Mittel",
+            "fr": "Moyen",
+            "it": "Medio",
+            "sv": "Medel",
+            "no": "Middels",
+            "es": "Medio",
+            "da": "Middel",
+            "ru": "Средний",
+            "pl": "Średni",
+            "ko": "보통",
+            "ar": "متوسط"
+          }
+        },
+        {
+          "id": "too_high",
+          "title": {
+            "en": "Too high",
+            "nl": "Te hoog",
+            "de": "Zu hoch",
+            "fr": "Trop haut",
+            "it": "Troppo alto",
+            "sv": "För hög",
+            "no": "For høy",
+            "es": "Demasiado alto",
+            "da": "For høj",
+            "ru": "Слишком высоко",
+            "pl": "Za wysoko",
+            "ko": "너무 높음",
+            "ar": "مرتفع جدًا"
+          }
+        }
+      ]
+    },
+    "renson_quality_temp": {
+      "type": "enum",
+      "title": {
+        "en": "Temperature – quality",
+        "nl": "Temperatuur – kwaliteit",
+        "de": "Temperatur – Qualität",
+        "fr": "Température – qualité",
+        "it": "Temperatura – qualità",
+        "sv": "Temperatur – kvalitet",
+        "no": "Temperatur – kvalitet",
+        "es": "Temperatura – calidad",
+        "da": "Temperatur – kvalitet",
+        "ru": "Температура – качество",
+        "pl": "Temperatura – jakość",
+        "ko": "온도 품질",
+        "ar": "درجة الحرارة – الجودة"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/cap/comfort.svg",
+      "values": [
+        {
+          "id": "too_low",
+          "title": {
+            "en": "Too low",
+            "nl": "Te laag",
+            "de": "Zu niedrig",
+            "fr": "Trop bas",
+            "it": "Troppo basso",
+            "sv": "För låg",
+            "no": "For lav",
+            "es": "Demasiado bajo",
+            "da": "For lav",
+            "ru": "Слишком низко",
+            "pl": "Za nisko",
+            "ko": "너무 낮음",
+            "ar": "منخفض جدًا"
+          }
+        },
+        {
+          "id": "medium_low",
+          "title": {
+            "en": "Medium low",
+            "nl": "Medium laag",
+            "de": "Mittel niedrig",
+            "fr": "Moyen bas",
+            "it": "Medio basso",
+            "sv": "Medel låg",
+            "no": "Middels lav",
+            "es": "Medio bajo",
+            "da": "Middel lav",
+            "ru": "Ниже нормы",
+            "pl": "Średnio niski",
+            "ko": "다소 낮음",
+            "ar": "منخفض قليلًا"
+          }
+        },
+        {
+          "id": "normal",
+          "title": {
+            "en": "Normal",
+            "nl": "Normaal",
+            "de": "Normal",
+            "fr": "Normal",
+            "it": "Normale",
+            "sv": "Normal",
+            "no": "Normal",
+            "es": "Normal",
+            "da": "Normal",
+            "ru": "Норма",
+            "pl": "Normalny",
+            "ko": "정상",
+            "ar": "طبيعي"
+          }
+        },
+        {
+          "id": "medium_high",
+          "title": {
+            "en": "Medium high",
+            "nl": "Medium hoog",
+            "de": "Mittel hoch",
+            "fr": "Moyen haut",
+            "it": "Medio alto",
+            "sv": "Medel hög",
+            "no": "Middels høy",
+            "es": "Medio alto",
+            "da": "Middel høj",
+            "ru": "Выше нормы",
+            "pl": "Średnio wysoki",
+            "ko": "다소 높음",
+            "ar": "مرتفع قليلًا"
+          }
+        },
+        {
+          "id": "too_high",
+          "title": {
+            "en": "Too high",
+            "nl": "Te hoog",
+            "de": "Zu hoch",
+            "fr": "Trop haut",
+            "it": "Troppo alto",
+            "sv": "För hög",
+            "no": "For høy",
+            "es": "Demasiado alto",
+            "da": "For høj",
+            "ru": "Слишком высоко",
+            "pl": "Za wysoko",
+            "ko": "너무 높음",
+            "ar": "مرتفع جدًا"
+          }
+        }
+      ]
+    },
+    "renson_quality_voc": {
+      "type": "enum",
+      "title": {
+        "en": "VOC – quality",
+        "nl": "VOC – kwaliteit",
+        "de": "VOC – Qualität",
+        "fr": "COV – qualité",
+        "it": "COV – qualità",
+        "sv": "VOC – kvalitet",
+        "no": "VOC – kvalitet",
+        "es": "COV – calidad",
+        "da": "VOC – kvalitet",
+        "ru": "ЛОС – качество",
+        "pl": "LZO – jakość",
+        "ko": "VOC 품질",
+        "ar": "المركبات العضوية المتطايرة – الجودة"
+      },
+      "getable": true,
+      "setable": false,
+      "uiComponent": "sensor",
+      "icon": "/assets/cap/voc.svg",
+      "values": [
+        {
+          "id": "low",
+          "title": {
+            "en": "Low",
+            "nl": "Laag",
+            "de": "Niedrig",
+            "fr": "Faible",
+            "it": "Basso",
+            "sv": "Låg",
+            "no": "Lav",
+            "es": "Bajo",
+            "da": "Lav",
+            "ru": "Низкий",
+            "pl": "Niski",
+            "ko": "낮음",
+            "ar": "منخفض"
+          }
+        },
+        {
+          "id": "medium",
+          "title": {
+            "en": "Medium",
+            "nl": "Medium",
+            "de": "Mittel",
+            "fr": "Moyen",
+            "it": "Medio",
+            "sv": "Medel",
+            "no": "Middels",
+            "es": "Medio",
+            "da": "Middel",
+            "ru": "Средний",
+            "pl": "Średni",
+            "ko": "보통",
+            "ar": "متوسط"
+          }
+        },
+        {
+          "id": "high",
+          "title": {
+            "en": "High",
+            "nl": "Hoog",
+            "de": "Hoch",
+            "fr": "Élevé",
+            "it": "Alto",
+            "sv": "Hög",
+            "no": "Høy",
+            "es": "Alto",
+            "da": "Høj",
+            "ru": "Высокий",
+            "pl": "Wysoki",
+            "ko": "높음",
+            "ar": "مرتفع"
           }
         }
       ]

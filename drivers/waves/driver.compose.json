@@ -23,7 +23,9 @@
     "measure_temperature",
     "measure_humidity",
     "measure_voc_raw",
-    "button.restart"
+    "button.restart",
+    "renson_quality_rh",
+    "renson_quality_temp"
   ],
   "images": {
     "small": "/drivers/waves/assets/images/small.png",
@@ -295,19 +297,19 @@
             "ar": "الحد الأدنى للتهوية"
           },
           "hint": {
-            "en": "Percentage of the nominal air flow of this room.",
-            "nl": "Percentage van het nominale debiet van deze ruimte.",
-            "de": "Prozentsatz der Nennluftmenge dieses Raums.",
-            "fr": "Pourcentage du débit nominal de cette pièce.",
-            "it": "Percentuale della portata nominale di questa stanza.",
-            "sv": "Procent av rummets nominella luftflöde.",
-            "no": "Prosent av rommets nominelle luftmengde.",
-            "es": "Porcentaje del caudal nominal de esta estancia.",
-            "da": "Procent af rummets nominelle luftmængde.",
-            "ru": "Процент от номинального расхода воздуха этого помещения.",
-            "pl": "Procent nominalnego przepływu powietrza w tym pomieszczeniu.",
-            "ko": "이 공간의 정격 풍량 대비 백분율.",
-            "ar": "نسبة مئوية من التدفق الاسمي لهذه الغرفة."
+            "en": "Percentage of the nominal air flow of this room.\n\nThe extraction flow is fully automatic depending on the measured air quality using a demand-controlled process. If the air in a room is still of good quality, then the extraction in that room is reduced, ensuring maximum energy savings.",
+            "nl": "Percentage van het nominale debiet van deze ruimte.\n\nHet afvoerdebiet wordt volautomatisch bijgestuurd in functie van de gemeten luchtkwaliteit door middel van vraagsturing. Is de lucht in een ruimte nog van goede kwaliteit, dan wordt het afvoerdebiet in die ruimte verlaagd om zoveel mogelijk energie te besparen.",
+            "de": "Prozentsatz der Nennluftmenge dieses Raums.\n\nDer Abluftvolumenstrom ist bedarfsabhängig. Wird eine schlechte Luftqualität in einem Raum gemessen, wird nur in dem Raum mit einem höheren Luftwechsel gefahren, bis die Luftqualität wieder gut ist. Dann geht die Anlage wieder überall in den reduzierten Luftwechsel (Grundlüftung). Durch diese vollautomatische Anpassung kann viel Energie gespart werden, weil immer nur da stärker gelüftet wird, wo es auch tatsächlich notwendig ist.",
+            "fr": "Pourcentage du débit nominal de cette pièce.\n\nLe débit d'extraction est entièrement réglé en fonction de la qualité de l'air mesurée au moyen de la commande à la demande. Si la qualité de l'air dans une pièce est bonne, le débit d'extraction est diminué dans cette pièce pour économiser au maximum l'énergie.",
+            "it": "Percentuale della portata nominale di questa stanza.\n\nLa portata di estrazione è regolata in modo completamente automatico in base alla qualità dell’aria misurata (ventilazione a richiesta). Se l’aria in una stanza è ancora di buona qualità, l’estrazione in quella stanza viene ridotta per risparmiare il più possibile energia.",
+            "sv": "Procent av rummets nominella luftflöde.\n\nFrånluftsflödet regleras helt automatiskt utifrån den uppmätta luftkvaliteten (behovsstyrning). Om luften i ett rum fortfarande är bra minskas frånluften där för att spara så mycket energi som möjligt.",
+            "no": "Prosent av rommets nominelle luftmengde.\n\nAvtrekksmengden reguleres helt automatisk ut fra den målte luftkvaliteten (behovsstyring). Hvis luften i et rom fortsatt er god, reduseres avtrekket der for å spare mest mulig energi.",
+            "es": "Porcentaje del caudal nominal de esta estancia.\n\nEl caudal de extracción se regula de forma totalmente automática según la calidad del aire medida (ventilación por demanda). Si el aire de una estancia sigue siendo de buena calidad, se reduce la extracción en ella para ahorrar la máxima energía.",
+            "da": "Procent af rummets nominelle luftmængde.\n\nUdsugningen reguleres helt automatisk ud fra den målte luftkvalitet (behovsstyring). Hvis luften i et rum stadig er god, reduceres udsugningen dér for at spare mest mulig energi.",
+            "ru": "Процент от номинального расхода воздуха этого помещения.\n\nУровень вентиляции и объем удаляемого воздуха регулируются в полностью автоматическом режиме, в соответствии с реальными потребностями в вентиляции. Если воздух в помещении хорошего качества, уровень вентиляции в данном помещении уменьшается, что позволяет обеспечить максимальную экономию энергии.",
+            "pl": "Procent nominalnego przepływu powietrza w tym pomieszczeniu.\n\nPrzepływ wywiewu jest regulowany w pełni automatycznie na podstawie zmierzonej jakości powietrza (wentylacja na żądanie). Jeśli powietrze w pomieszczeniu jest nadal dobrej jakości, wywiew w tym pomieszczeniu jest zmniejszany, aby maksymalnie oszczędzać energię.",
+            "ko": "이 공간의 정격 풍량 대비 백분율.\n\n배기 풍량은 측정된 공기질에 따라 완전 자동으로 조절됩니다(수요 제어). 방의 공기가 아직 좋으면 그 방의 배기량을 줄여 에너지를 최대한 절약합니다.",
+            "ar": "نسبة مئوية من التدفق الاسمي لهذه الغرفة.\n\nيُضبط تدفق الشفط تلقائيًا بالكامل حسب جودة الهواء المقيسة (تهوية حسب الطلب). إذا كان الهواء في الغرفة لا يزال جيدًا، يُخفَّض الشفط فيها لتوفير أكبر قدر من الطاقة."
           }
         },
         {
@@ -352,6 +354,246 @@
             "ko": "Breeze 실내 온도 기준",
             "ar": "Breeze بدءًا من درجة الحرارة الداخلية"
           }
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "q_rh",
+      "label": {
+        "en": "Humidity – limits (Renson)",
+        "nl": "Vocht – grenzen (Renson)",
+        "de": "Feuchte – Grenzwerte (Renson)",
+        "fr": "Humidité – seuils (Renson)",
+        "it": "Umidità – soglie (Renson)",
+        "sv": "Fukt – gränsvärden (Renson)",
+        "no": "Fukt – grenseverdier (Renson)",
+        "es": "Humedad – límites (Renson)",
+        "da": "Fugt – grænseværdier (Renson)",
+        "ru": "Влажность – пороги (Renson)",
+        "pl": "Wilgotność – progi (Renson)",
+        "ko": "습도 – 기준값 (Renson)",
+        "ar": "الرطوبة – الحدود (Renson)"
+      },
+      "children": [
+        {
+          "id": "q_rh_1",
+          "type": "number",
+          "value": 20,
+          "label": {
+            "en": "Medium low from",
+            "nl": "Medium laag vanaf",
+            "de": "Mittel niedrig ab",
+            "fr": "Moyen bas à partir de",
+            "it": "Medio basso da",
+            "sv": "Medel låg från",
+            "no": "Middels lav fra",
+            "es": "Medio bajo desde",
+            "da": "Middel lav fra",
+            "ru": "Ниже нормы от",
+            "pl": "Średnio niski od",
+            "ko": "다소 낮음 기준",
+            "ar": "منخفض قليلًا من"
+          },
+          "units": "%",
+          "hint": {
+            "de": "Die relative Luftfeuchtigkeit entspricht dem Verhältnis der in der Luft enthaltenen Feuchtigkeit. Die relative Luftfeuchtigkeit kann entweder zu niedrig oder zu hoch sein. Die relative Luftfeuchtigkeit kann für das Auftreten von Atemwegsinfektionen und Allergien eine Rolle spielen, und sie kann den Feuchtigkeitsgehalt in der Nähe von Wärmebrücken beeinflussen.",
+            "en": "Relative Humidity is the ratio of moisture that is contained in the air. RH can be either too low or too high. RH can affect the incidence of respiratory infections and allergies as well as moisture near thermal bridges.",
+            "fr": "L'humidité relative (HR) est la proportion d'humidité qui se trouve dans l'air. L'HR peut être trop élevée ou trop basse.  L'HR peut avoir une influence sur l'incidence d'infections des voies respiratoires et des allergies, de même que la condensation aux ponts thermiques.",
+            "nl": "Relatieve Vochtigheid (RV) is de verhouding van het vocht dat zich in de lucht bevindt. De RV kan te hoog of te laag zijn. De RV kan de incidentie van infecties van de luchtwegen en allergieën beïnvloeden, evenals condensatie bij koudebruggen.",
+            "ru": "Относительная влажность — это процентное содержание влаги в воздухе. ОВ также может быть как слишком низкой, так и слишком высокой. ОВ может способствовать распространению респираторных инфекций и аллергий, а также появлению влаги в районе термических мостов.",
+            "it": "L’umidità relativa (UR) è il rapporto dell’umidità contenuta nell’aria. L’UR può essere troppo bassa o troppo alta. L’UR può influire sull’incidenza di infezioni respiratorie e allergie, oltre che sulla condensa vicino ai ponti termici.",
+            "sv": "Relativ luftfuktighet (RH) är andelen fukt i luften. RH kan vara för låg eller för hög. RH kan påverka förekomsten av luftvägsinfektioner och allergier samt fukt vid köldbryggor.",
+            "no": "Relativ luftfuktighet (RF) er andelen fuktighet i luften. RF kan være for lav eller for høy. RF kan påvirke forekomsten av luftveisinfeksjoner og allergier, og fukt ved kuldebroer.",
+            "es": "La humedad relativa (HR) es la proporción de humedad contenida en el aire. La HR puede ser demasiado baja o demasiado alta. La HR puede influir en la incidencia de infecciones respiratorias y alergias, así como en la condensación junto a los puentes térmicos.",
+            "da": "Relativ luftfugtighed (RF) er andelen af fugt i luften. RF kan være for lav eller for høj. RF kan påvirke forekomsten af luftvejsinfektioner og allergier samt fugt ved kuldebroer.",
+            "pl": "Wilgotność względna (RH) to stosunek wilgoci zawartej w powietrzu. RH może być zbyt niska lub zbyt wysoka. RH może wpływać na częstość infekcji dróg oddechowych i alergii, a także na wilgoć przy mostkach termicznych.",
+            "ko": "상대습도(RH)는 공기 중에 포함된 수분의 비율입니다. 상대습도는 너무 낮거나 너무 높을 수 있습니다. 상대습도는 호흡기 감염과 알레르기 발생, 그리고 열교 부근의 결로에 영향을 줄 수 있습니다.",
+            "ar": "الرطوبة النسبية هي نسبة الرطوبة الموجودة في الهواء. قد تكون الرطوبة النسبية منخفضة جدًا أو مرتفعة جدًا، ويمكن أن تؤثر في الإصابة بالتهابات الجهاز التنفسي والحساسية، وكذلك في التكثف قرب الجسور الحرارية."
+          }
+        },
+        {
+          "id": "q_rh_2",
+          "type": "number",
+          "value": 30,
+          "label": {
+            "en": "Normal from",
+            "nl": "Normaal vanaf",
+            "de": "Normal ab",
+            "fr": "Normal à partir de",
+            "it": "Normale da",
+            "sv": "Normal från",
+            "no": "Normal fra",
+            "es": "Normal desde",
+            "da": "Normal fra",
+            "ru": "Норма от",
+            "pl": "Normalny od",
+            "ko": "정상 기준",
+            "ar": "طبيعي من"
+          },
+          "units": "%"
+        },
+        {
+          "id": "q_rh_3",
+          "type": "number",
+          "value": 70,
+          "label": {
+            "en": "Medium high from",
+            "nl": "Medium hoog vanaf",
+            "de": "Mittel hoch ab",
+            "fr": "Moyen haut à partir de",
+            "it": "Medio alto da",
+            "sv": "Medel hög från",
+            "no": "Middels høy fra",
+            "es": "Medio alto desde",
+            "da": "Middel høj fra",
+            "ru": "Выше нормы от",
+            "pl": "Średnio wysoki od",
+            "ko": "다소 높음 기준",
+            "ar": "مرتفع قليلًا من"
+          },
+          "units": "%"
+        },
+        {
+          "id": "q_rh_4",
+          "type": "number",
+          "value": 80,
+          "label": {
+            "en": "Too high from",
+            "nl": "Te hoog vanaf",
+            "de": "Zu hoch ab",
+            "fr": "Trop haut à partir de",
+            "it": "Troppo alto da",
+            "sv": "För hög från",
+            "no": "For høy fra",
+            "es": "Demasiado alto desde",
+            "da": "For høj fra",
+            "ru": "Слишком высоко от",
+            "pl": "Za wysoko od",
+            "ko": "너무 높음 기준",
+            "ar": "مرتفع جدًا من"
+          },
+          "units": "%"
+        }
+      ]
+    },
+    {
+      "type": "group",
+      "id": "q_temp",
+      "label": {
+        "en": "Temperature – limits (Renson)",
+        "nl": "Temperatuur – grenzen (Renson)",
+        "de": "Temperatur – Grenzwerte (Renson)",
+        "fr": "Température – seuils (Renson)",
+        "it": "Temperatura – soglie (Renson)",
+        "sv": "Temperatur – gränsvärden (Renson)",
+        "no": "Temperatur – grenseverdier (Renson)",
+        "es": "Temperatura – límites (Renson)",
+        "da": "Temperatur – grænseværdier (Renson)",
+        "ru": "Температура – пороги (Renson)",
+        "pl": "Temperatura – progi (Renson)",
+        "ko": "온도 – 기준값 (Renson)",
+        "ar": "درجة الحرارة – الحدود (Renson)"
+      },
+      "children": [
+        {
+          "id": "q_temp_1",
+          "type": "number",
+          "value": 18,
+          "label": {
+            "en": "Medium low from",
+            "nl": "Medium laag vanaf",
+            "de": "Mittel niedrig ab",
+            "fr": "Moyen bas à partir de",
+            "it": "Medio basso da",
+            "sv": "Medel låg från",
+            "no": "Middels lav fra",
+            "es": "Medio bajo desde",
+            "da": "Middel lav fra",
+            "ru": "Ниже нормы от",
+            "pl": "Średnio niski od",
+            "ko": "다소 낮음 기준",
+            "ar": "منخفض قليلًا من"
+          },
+          "units": "°C",
+          "hint": {
+            "de": "Wärme- oder Kältemessung Wenn die Innentemperatur steigt, steigt die Herzfrequenz des Menschen und die Gefäße dehnen sich aus, um mehr Blut in die äußeren Hautschichten zu bringen, wo die Wärme abgegeben wird. Wenn mehr Blut zur Kühlung auf die Körperoberfläche gelangt, steht für die Versorgung der Muskeln, des Gehirns und anderer innerer Organe weniger Blut zur Verfügung.",
+            "en": "A measure of how hot or cold it is. When the internal temperature rises, people’s heart rate increases and vessels expand to bring more blood to the outer layers of skin, where the heat is released. When more blood goes toward the body surface for cooling, less is available to serve the muscles, brain and other internal organs.",
+            "fr": "Une mesure de la chaleur ou du froid. Quand la température intérieure augmente, la fréquence cardiaque des personnes augmente et les vaisseaux sanguins se dilatent pour laisser aller davantage de sang vers les couches extérieures de la peau, où la chaleur peut s'échapper. Lorsque davantage de sang circule à la surface du corps pour rafraîchir, il y en a moins de disponible pour alimenter les muscles, le cerveau et les organes internes.",
+            "nl": "Een maat voor hoe warm of koud het is. Wanneer de interne temperatuur stijgt, neemt de hartfrequentie van mensen toe en zetten de bloedvaten uit om meer bloed naar de buitenste huidlagen te brengen, waar de warmte vrijkomt. Wanneer er meer bloed naar het lichaamsoppervlak stroomt om af te koelen, is er minder beschikbaar om de spieren, de hersenen en andere inwendige organen van bloed te voorzien.",
+            "ru": "Показатель того, насколько жарко или холодно. Когда внутренняя температура повышается, сердцебиение человека учащается, а сосуды расширяются, чтобы доставить больше крови к внешним слоям кожи, где происходит отдача тепла. Чем больше крови направляется к поверхности тела для охлаждения, тем меньше остается для мышц, мозга и других внутренних органов.",
+            "it": "Una misura di quanto fa caldo o freddo. Quando la temperatura interna sale, il battito cardiaco aumenta e i vasi si dilatano per portare più sangue negli strati esterni della pelle, dove il calore viene rilasciato. Quando più sangue va verso la superficie del corpo per raffreddarlo, ne resta meno per muscoli, cervello e altri organi interni.",
+            "sv": "Ett mått på hur varmt eller kallt det är. När inomhustemperaturen stiger ökar pulsen och kärlen vidgas för att föra mer blod till hudens yttre lager, där värmen avges. När mer blod går till kroppsytan för att kyla, finns mindre kvar för musklerna, hjärnan och andra inre organ.",
+            "no": "Et mål på hvor varmt eller kaldt det er. Når innetemperaturen stiger, øker pulsen og blodårene utvider seg for å føre mer blod til de ytre hudlagene, der varmen avgis. Når mer blod går til kroppsoverflaten for avkjøling, blir det mindre igjen til musklene, hjernen og andre indre organer.",
+            "es": "Una medida de cuánto calor o frío hace. Cuando sube la temperatura interior, el ritmo cardíaco aumenta y los vasos se dilatan para llevar más sangre a las capas externas de la piel, donde se libera el calor. Cuando más sangre va a la superficie del cuerpo para enfriarlo, queda menos para los músculos, el cerebro y otros órganos internos.",
+            "da": "Et mål for hvor varmt eller koldt det er. Når indetemperaturen stiger, øges pulsen, og blodkarrene udvider sig for at føre mere blod til hudens ydre lag, hvor varmen afgives. Når mere blod går til kroppens overflade for at køle, er der mindre tilbage til musklerne, hjernen og andre indre organer.",
+            "pl": "Miara tego, jak jest ciepło lub zimno. Gdy temperatura wewnątrz rośnie, przyspiesza tętno, a naczynia rozszerzają się, aby doprowadzić więcej krwi do zewnętrznych warstw skóry, gdzie oddawane jest ciepło. Gdy więcej krwi płynie do powierzchni ciała w celu chłodzenia, mniej jej trafia do mięśni, mózgu i innych narządów wewnętrznych.",
+            "ko": "덥거나 추운 정도를 나타내는 척도입니다. 실내 온도가 오르면 심박수가 증가하고 혈관이 확장되어 열이 방출되는 피부 바깥층으로 더 많은 혈액이 흐릅니다. 냉각을 위해 몸 표면으로 혈액이 더 많이 가면 근육, 뇌 및 기타 내부 장기에 공급되는 혈액은 줄어듭니다.",
+            "ar": "مقياس لمدى الحرارة أو البرودة. عندما ترتفع درجة الحرارة الداخلية، يزداد معدل ضربات القلب وتتوسع الأوعية لنقل مزيد من الدم إلى الطبقات الخارجية من الجلد حيث تُطلق الحرارة. وعندما يتجه مزيد من الدم إلى سطح الجسم للتبريد، يقل ما يتوفر للعضلات والدماغ والأعضاء الداخلية الأخرى."
+          }
+        },
+        {
+          "id": "q_temp_2",
+          "type": "number",
+          "value": 20,
+          "label": {
+            "en": "Normal from",
+            "nl": "Normaal vanaf",
+            "de": "Normal ab",
+            "fr": "Normal à partir de",
+            "it": "Normale da",
+            "sv": "Normal från",
+            "no": "Normal fra",
+            "es": "Normal desde",
+            "da": "Normal fra",
+            "ru": "Норма от",
+            "pl": "Normalny od",
+            "ko": "정상 기준",
+            "ar": "طبيعي من"
+          },
+          "units": "°C"
+        },
+        {
+          "id": "q_temp_3",
+          "type": "number",
+          "value": 27,
+          "label": {
+            "en": "Medium high from",
+            "nl": "Medium hoog vanaf",
+            "de": "Mittel hoch ab",
+            "fr": "Moyen haut à partir de",
+            "it": "Medio alto da",
+            "sv": "Medel hög från",
+            "no": "Middels høy fra",
+            "es": "Medio alto desde",
+            "da": "Middel høj fra",
+            "ru": "Выше нормы от",
+            "pl": "Średnio wysoki od",
+            "ko": "다소 높음 기준",
+            "ar": "مرتفع قليلًا من"
+          },
+          "units": "°C"
+        },
+        {
+          "id": "q_temp_4",
+          "type": "number",
+          "value": 28,
+          "label": {
+            "en": "Too high from",
+            "nl": "Te hoog vanaf",
+            "de": "Zu hoch ab",
+            "fr": "Trop haut à partir de",
+            "it": "Troppo alto da",
+            "sv": "För hög från",
+            "no": "For høy fra",
+            "es": "Demasiado alto desde",
+            "da": "For høj fra",
+            "ru": "Слишком высоко от",
+            "pl": "Za wysoko od",
+            "ko": "너무 높음 기준",
+            "ar": "مرتفع جدًا من"
+          },
+          "units": "°C"
         }
       ]
     },

@@ -15,7 +15,15 @@
     "links_none": "— not linked —",
     "links_hint": "Boost level and duration come from the Waves’ own settings.",
     "links_saved": "Saved",
-    "links_no_sense": "No Sense added yet."
+    "links_no_sense": "No Sense added yet.",
+    "tab_devices": "Devices",
+    "tab_settings": "Settings",
+    "devices_none": "No devices added yet.",
+    "online": "Online",
+    "offline": "Offline",
+    "on": "On",
+    "off": "Off",
+    "flow": "Air flow"
   },
   "widget": {
     "no_waves": "No Waves added yet",
@@ -55,5 +63,23 @@
     "silent_from": "Silent from",
     "silent_until": "Silent until",
     "nominal_unknown": "Nominal air flow unknown, please try again later"
+  },
+  "quality": {
+    "sensor_rh": "Humidity",
+    "sensor_temp": "Temperature",
+    "sensor_voc": "VOC",
+    "sensor_light": "Light",
+    "sensor_sound": "Noise",
+    "sensor_comfort": "Comfort index",
+    "level_too_low": "Too low",
+    "level_medium_low": "Medium low",
+    "level_normal": "Normal",
+    "level_medium_high": "Medium high",
+    "level_too_high": "Too high",
+    "level_low": "Low",
+    "level_medium": "Medium",
+    "level_high": "High",
+    "level_good": "Good",
+    "level_bad": "Bad"
   }
 }

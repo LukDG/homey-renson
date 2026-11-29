@@ -15,7 +15,15 @@
     "links_none": "— 연결 안 됨 —",
     "links_hint": "부스트 레벨과 지속 시간은 Waves 자체 설정을 따릅니다.",
     "links_saved": "저장됨",
-    "links_no_sense": "아직 추가된 Sense가 없습니다."
+    "links_no_sense": "아직 추가된 Sense가 없습니다.",
+    "tab_devices": "기기",
+    "tab_settings": "설정",
+    "devices_none": "아직 추가된 기기가 없습니다.",
+    "online": "온라인",
+    "offline": "오프라인",
+    "on": "켜짐",
+    "off": "꺼짐",
+    "flow": "풍량"
   },
   "widget": {
     "no_waves": "아직 추가된 Waves가 없습니다",
@@ -55,5 +63,23 @@
     "silent_from": "저소음 시작",
     "silent_until": "저소음 종료",
     "nominal_unknown": "정격 풍량을 알 수 없습니다. 나중에 다시 시도하세요"
+  },
+  "quality": {
+    "sensor_rh": "습도",
+    "sensor_temp": "온도",
+    "sensor_voc": "VOC",
+    "sensor_light": "조도",
+    "sensor_sound": "소음",
+    "sensor_comfort": "쾌적 지수",
+    "level_too_low": "너무 낮음",
+    "level_medium_low": "다소 낮음",
+    "level_normal": "정상",
+    "level_medium_high": "다소 높음",
+    "level_too_high": "너무 높음",
+    "level_low": "낮음",
+    "level_medium": "보통",
+    "level_high": "높음",
+    "level_good": "좋음",
+    "level_bad": "나쁨"
   }
 }

@@ -24,11 +24,11 @@ module.exports = {
       humidity: v('measure_humidity'),
       noise: v('measure_noise'),
       luminance: v('measure_luminance'),
-      voc: v('measure_voc_raw'),
+      voc: v('measure_voc'),
       limits: {
-        medium: d.getSetting('co2_medium') || 950,
-        high: d.getSetting('co2_high') || 1200,
-        critical: d.getSetting('co2_critical') || 1750,
+        medium: d.getSetting('co2_medium') || 900,
+        high: d.getSetting('co2_high') || 1300,
+        critical: d.getSetting('co2_critical') || 2000,
       },
     };
   },

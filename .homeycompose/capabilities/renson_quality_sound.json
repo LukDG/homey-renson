@@ -1,0 +1,78 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "Noise – quality",
+    "nl": "Geluid – kwaliteit",
+    "de": "Lautstärke – Qualität",
+    "fr": "Bruit – qualité",
+    "it": "Rumore – qualità",
+    "sv": "Ljud – kvalitet",
+    "no": "Støy – kvalitet",
+    "es": "Ruido – calidad",
+    "da": "Støj – kvalitet",
+    "ru": "Шум – качество",
+    "pl": "Hałas – jakość",
+    "ko": "소음 품질",
+    "ar": "الضوضاء – الجودة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/cap/noise.svg",
+  "values": [
+    {
+      "id": "good",
+      "title": {
+        "en": "Good",
+        "nl": "Goed",
+        "de": "Gut",
+        "fr": "Bon",
+        "it": "Buono",
+        "sv": "Bra",
+        "no": "Bra",
+        "es": "Bueno",
+        "da": "God",
+        "ru": "Хорошо",
+        "pl": "Dobry",
+        "ko": "좋음",
+        "ar": "جيد"
+      }
+    },
+    {
+      "id": "medium",
+      "title": {
+        "en": "Medium",
+        "nl": "Medium",
+        "de": "Mittel",
+        "fr": "Moyen",
+        "it": "Medio",
+        "sv": "Medel",
+        "no": "Middels",
+        "es": "Medio",
+        "da": "Middel",
+        "ru": "Средний",
+        "pl": "Średni",
+        "ko": "보통",
+        "ar": "متوسط"
+      }
+    },
+    {
+      "id": "too_high",
+      "title": {
+        "en": "Too high",
+        "nl": "Te hoog",
+        "de": "Zu hoch",
+        "fr": "Trop haut",
+        "it": "Troppo alto",
+        "sv": "För hög",
+        "no": "For høy",
+        "es": "Demasiado alto",
+        "da": "For høj",
+        "ru": "Слишком высоко",
+        "pl": "Za wysoko",
+        "ko": "너무 높음",
+        "ar": "مرتفع جدًا"
+      }
+    }
+  ]
+}

@@ -15,7 +15,15 @@
     "links_none": "— inte kopplad —",
     "links_hint": "Boostnivå och varaktighet hämtas från Waves egna inställningar.",
     "links_saved": "Sparat",
-    "links_no_sense": "Ingen Sense tillagd ännu."
+    "links_no_sense": "Ingen Sense tillagd ännu.",
+    "tab_devices": "Enheter",
+    "tab_settings": "Inställningar",
+    "devices_none": "Inga enheter tillagda ännu.",
+    "online": "Online",
+    "offline": "Offline",
+    "on": "På",
+    "off": "Av",
+    "flow": "Luftflöde"
   },
   "widget": {
     "no_waves": "Ingen Waves tillagd ännu",
@@ -55,5 +63,23 @@
     "silent_from": "Tyst från",
     "silent_until": "Tyst till",
     "nominal_unknown": "Nominellt luftflöde okänt, försök igen senare"
+  },
+  "quality": {
+    "sensor_rh": "Fukt",
+    "sensor_temp": "Temperatur",
+    "sensor_voc": "VOC",
+    "sensor_light": "Ljus",
+    "sensor_sound": "Ljud",
+    "sensor_comfort": "Komfortindex",
+    "level_too_low": "För låg",
+    "level_medium_low": "Medel låg",
+    "level_normal": "Normal",
+    "level_medium_high": "Medel hög",
+    "level_too_high": "För hög",
+    "level_low": "Låg",
+    "level_medium": "Medel",
+    "level_high": "Hög",
+    "level_good": "Bra",
+    "level_bad": "Dålig"
   }
 }

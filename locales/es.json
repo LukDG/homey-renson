@@ -15,7 +15,15 @@
     "links_none": "— sin vincular —",
     "links_hint": "El nivel y la duración del boost vienen de los ajustes del propio Waves.",
     "links_saved": "Guardado",
-    "links_no_sense": "Aún no se ha añadido ningún Sense."
+    "links_no_sense": "Aún no se ha añadido ningún Sense.",
+    "tab_devices": "Dispositivos",
+    "tab_settings": "Ajustes",
+    "devices_none": "Aún no se ha añadido ningún dispositivo.",
+    "online": "En línea",
+    "offline": "Sin conexión",
+    "on": "Activado",
+    "off": "Desactivado",
+    "flow": "Caudal de aire"
   },
   "widget": {
     "no_waves": "Aún no se ha añadido ningún Waves",
@@ -55,5 +63,23 @@
     "silent_from": "Silencioso desde",
     "silent_until": "Silencioso hasta",
     "nominal_unknown": "Caudal nominal desconocido, inténtalo más tarde"
+  },
+  "quality": {
+    "sensor_rh": "Humedad",
+    "sensor_temp": "Temperatura",
+    "sensor_voc": "COV",
+    "sensor_light": "Luz",
+    "sensor_sound": "Ruido",
+    "sensor_comfort": "Índice de confort",
+    "level_too_low": "Demasiado bajo",
+    "level_medium_low": "Medio bajo",
+    "level_normal": "Normal",
+    "level_medium_high": "Medio alto",
+    "level_too_high": "Demasiado alto",
+    "level_low": "Bajo",
+    "level_medium": "Medio",
+    "level_high": "Alto",
+    "level_good": "Bueno",
+    "level_bad": "Malo"
   }
 }

@@ -1,0 +1,85 @@
+{
+  "title": {
+    "en": "A sensor’s quality changed",
+    "nl": "Kwaliteit van een sensor veranderd",
+    "de": "Qualität eines Sensors geändert",
+    "fr": "La qualité d’un capteur a changé",
+    "it": "La qualità di un sensore è cambiata",
+    "sv": "Kvaliteten för en sensor ändrades",
+    "no": "Kvaliteten til en sensor endret seg",
+    "es": "Cambió la calidad de un sensor",
+    "da": "Kvaliteten for en sensor ændrede sig",
+    "ru": "Качество по датчику изменилось",
+    "pl": "Zmieniła się jakość czujnika",
+    "ko": "센서 품질이 변경됨",
+    "ar": "تغيّرت جودة أحد المستشعرات"
+  },
+  "titleFormatted": {
+    "en": "A sensor’s quality changed",
+    "nl": "Kwaliteit van een sensor veranderd",
+    "de": "Qualität eines Sensors geändert",
+    "fr": "La qualité d’un capteur a changé",
+    "it": "La qualità di un sensore è cambiata",
+    "sv": "Kvaliteten för en sensor ändrades",
+    "no": "Kvaliteten til en sensor endret seg",
+    "es": "Cambió la calidad de un sensor",
+    "da": "Kvaliteten for en sensor ændrede sig",
+    "ru": "Качество по датчику изменилось",
+    "pl": "Zmieniła się jakość czujnika",
+    "ko": "센서 품질이 변경됨",
+    "ar": "تغيّرت جودة أحد المستشعرات"
+  },
+  "args": [
+    {
+      "type": "device",
+      "name": "device",
+      "filter": "driver_id=waves"
+    }
+  ],
+  "tokens": [
+    {
+      "name": "sensor",
+      "type": "string",
+      "title": {
+        "en": "Sensor",
+        "nl": "Sensor",
+        "de": "Sensor",
+        "fr": "Capteur",
+        "it": "Sensore",
+        "sv": "Sensor",
+        "no": "Sensor",
+        "es": "Sensor",
+        "da": "Sensor",
+        "ru": "Датчик",
+        "pl": "Czujnik",
+        "ko": "센서",
+        "ar": "المستشعر"
+      },
+      "example": {
+        "en": "Humidity"
+      }
+    },
+    {
+      "name": "level",
+      "type": "string",
+      "title": {
+        "en": "Quality",
+        "nl": "Kwaliteit",
+        "de": "Qualität",
+        "fr": "Qualité",
+        "it": "Qualità",
+        "sv": "Kvalitet",
+        "no": "Kvalitet",
+        "es": "Calidad",
+        "da": "Kvalitet",
+        "ru": "Качество",
+        "pl": "Jakość",
+        "ko": "품질",
+        "ar": "الجودة"
+      },
+      "example": {
+        "en": "Normal"
+      }
+    }
+  ]
+}

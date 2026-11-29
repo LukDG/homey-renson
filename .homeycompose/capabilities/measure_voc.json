@@ -1,0 +1,27 @@
+{
+  "type": "number",
+  "title": {
+    "en": "VOC",
+    "nl": "VOC",
+    "de": "VOC",
+    "fr": "COV",
+    "it": "COV",
+    "sv": "VOC",
+    "no": "VOC",
+    "es": "COV",
+    "da": "VOC",
+    "ru": "ЛОС",
+    "pl": "LZO",
+    "ko": "VOC",
+    "ar": "المركبات العضوية المتطايرة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "units": {
+    "en": "ppm"
+  },
+  "decimals": 0,
+  "insights": true,
+  "icon": "/assets/cap/voc.svg"
+}

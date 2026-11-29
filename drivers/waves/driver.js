@@ -4,6 +4,9 @@ const RensonApi = require('../../lib/RensonApi');
 
 class WavesDriver extends Homey.Driver {
   async onInit() {
+    this.homey.flow.getConditionCard('waves_quality_is').registerRunListener(async (args) => (
+      args.device.getCapabilityValue(`renson_quality_${args.sensor}`) === args.level
+    ));
     this.homey.flow.getActionCard('waves_restart').registerRunListener(async (args) => args.device.restartDevice());
     this._boostAction = this.homey.flow.getActionCard('waves_set_boost');
     this._boostAction.registerRunListener(async (args) => {

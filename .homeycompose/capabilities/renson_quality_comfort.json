@@ -1,0 +1,78 @@
+{
+  "type": "enum",
+  "title": {
+    "en": "Comfort index – quality",
+    "nl": "Comfortindex – kwaliteit",
+    "de": "Komfortindex – Qualität",
+    "fr": "Indice de confort – qualité",
+    "it": "Indice di comfort – qualità",
+    "sv": "Komfortindex – kvalitet",
+    "no": "Komfortindeks – kvalitet",
+    "es": "Índice de confort – calidad",
+    "da": "Komfortindeks – kvalitet",
+    "ru": "Индекс комфорта – качество",
+    "pl": "Indeks komfortu – jakość",
+    "ko": "쾌적 지수 품질",
+    "ar": "مؤشر الراحة – الجودة"
+  },
+  "getable": true,
+  "setable": false,
+  "uiComponent": "sensor",
+  "icon": "/assets/cap/comfort.svg",
+  "values": [
+    {
+      "id": "bad",
+      "title": {
+        "en": "Bad",
+        "nl": "Slecht",
+        "de": "Schlecht",
+        "fr": "Mauvais",
+        "it": "Scarso",
+        "sv": "Dålig",
+        "no": "Dårlig",
+        "es": "Malo",
+        "da": "Dårlig",
+        "ru": "Плохо",
+        "pl": "Zły",
+        "ko": "나쁨",
+        "ar": "سيئ"
+      }
+    },
+    {
+      "id": "medium",
+      "title": {
+        "en": "Medium",
+        "nl": "Medium",
+        "de": "Mittel",
+        "fr": "Moyen",
+        "it": "Medio",
+        "sv": "Medel",
+        "no": "Middels",
+        "es": "Medio",
+        "da": "Middel",
+        "ru": "Средний",
+        "pl": "Średni",
+        "ko": "보통",
+        "ar": "متوسط"
+      }
+    },
+    {
+      "id": "good",
+      "title": {
+        "en": "Good",
+        "nl": "Goed",
+        "de": "Gut",
+        "fr": "Bon",
+        "it": "Buono",
+        "sv": "Bra",
+        "no": "Bra",
+        "es": "Bueno",
+        "da": "God",
+        "ru": "Хорошо",
+        "pl": "Dobry",
+        "ko": "좋음",
+        "ar": "جيد"
+      }
+    }
+  ]
+}
